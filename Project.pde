@@ -59,6 +59,10 @@ void writeProject(String path, boolean creatingExample) {
   File dir = new File(path).getParentFile();
   if (j.hasKey("svg")) j.getJSONObject("svg").setString("relative", relative(dir, j.getJSONObject("svg").getString("file")));
   if (j.hasKey("image")) j.setString("imageRelative", relative(dir, j.getString("image")));
+  // artwork in the project's own folder: only the relative path is kept (no full path of this
+  // computer inside the file, and the folder can be moved or shared as it is)
+  if (j.hasKey("svg")) { JSONObject s = j.getJSONObject("svg"); String r = s.getString("relative", ""); if (inside(r)) s.setString("file", r); }
+  if (j.hasKey("image") && inside(j.getString("imageRelative", ""))) j.setString("image", j.getString("imageRelative"));
   if (!creatingExample && samplePath(path)) { status = L("Choose a destination outside Examples"); return; }
   if (!atomicProject(j, path)) return;
   projectPath = path;
@@ -68,6 +72,7 @@ void writeProject(String path, boolean creatingExample) {
   updateTitle();
 }
 
+boolean inside(String rel) { return rel.length() > 0 && !rel.startsWith("..") && !new File(rel).isAbsolute() && !rel.equals("composition"); }
 String relative(File dir, String file) {
   try { return dir.toPath().relativize(new File(file).toPath()).toString(); } catch (Exception e) { return file; }
 }

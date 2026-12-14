@@ -6,3 +6,7 @@ prefs.json
 .stitchlab-*
 # macOS
 .DS_Store
+# your own projects and saved styles stay on this computer
+SANTI_PROJECTS/
+styles.json
+favourites.json

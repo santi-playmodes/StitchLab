@@ -305,12 +305,12 @@ void collectCopy() {
       JSONObject s=j.getJSONObject("svg");
       File f=new File(s.getString("file"));
       java.nio.file.Files.copy(f.toPath(),new File(dir,f.getName()).toPath());
-      s.setString("file",new File(dir,f.getName()).getAbsolutePath()); s.setString("relative",f.getName());
+      s.setString("file",f.getName()); s.setString("relative",f.getName());      // beside the project: no full path
     }
     if(j.hasKey("image")) {
       File f=new File(j.getString("image"));
       java.nio.file.Files.copy(f.toPath(),new File(dir,f.getName()).toPath());
-      j.setString("image",new File(dir,f.getName()).getAbsolutePath()); j.setString("imageRelative",f.getName());
+      j.setString("image",f.getName()); j.setString("imageRelative",f.getName());
     }
     j.setBoolean("collected",true);
     if(atomicProject(j,new File(dir,base+".stitchlab").getAbsolutePath())) status=L("Saved project ")+dir.getAbsolutePath();
@@ -318,11 +318,13 @@ void collectCopy() {
 }
 
 String resolveArtwork(File dir,String path,String relative,boolean localFirst) {
-  if(path.equals("composition") || path.length()==0) return path;
+  if(path.equals("composition")) return path;
   File sibling=relative==null?null:new File(dir,relative);
+  if(!new File(path).isAbsolute() && new File(dir,path).isFile()) return new File(dir,path).getAbsolutePath();   // stored relative to the project
   if(localFirst && sibling!=null && sibling.isFile()) return sibling.getAbsolutePath();
   if(new File(path).isFile()) return path;
   if(sibling!=null && sibling.isFile()) return sibling.getAbsolutePath();
+  if(path.length()==0) return path;
   if(!selftesting && shot==null) {
     java.awt.FileDialog d=new java.awt.FileDialog((java.awt.Frame)null,L("Locate missing artwork")+" · "+new File(path).getName(),java.awt.FileDialog.LOAD);
     d.setDirectory(dir.getAbsolutePath()); d.setVisible(true);
