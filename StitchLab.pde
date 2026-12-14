@@ -73,7 +73,7 @@ void setup() {
   };
   generators = new Generator[] {
     new SamplerGen(), new RibbonsGen(), new BlendFieldGen(), new RingsGen(), new SvgGen(), new HatchStudyGen(),
-    new TartanGen(), new AutomataGen(), new CurvesGen(), new LaceGen(), new ImageGen(), new CompositionGen(),new CardGen(),new LetterGen(),new RailGen()
+    new TartanGen(), new AutomataGen(), new CurvesGen(), new LaceGen(), new ImageGen(), new CompositionGen(),new CardGen(),new LetterGen(),new RailGen(), new CalibrationGen()
   };
   P = new Params();
   IMAGE_GEN = 10;
@@ -1466,7 +1466,8 @@ void makeExamples() {
     {"30_guided_lines", "gen.type=12 fill.mode=20 hatch.spacing=1.1 guide.1=-3 guide.3=3"},
     {"31_turning_satin", "gen.type=14 satin.spacing=0.45"},
     {"32_curved_letters", "gen.type=13 gen.scale=146 letter.bow=18 fill.texture=1"},
-    {"33_tatami_card", "gen.type=12 fill.mode=0 fill.texture=3 fill.spacing=0.45"}
+    {"33_tatami_card", "gen.type=12 fill.mode=0 fill.texture=3 fill.spacing=0.45"},
+    {"34_calibration_sample", "gen.type=15"}
   };
   boolean all = false;
   if (args != null) for (String a : args) if (a.equals("all")) all = true;
@@ -2694,6 +2695,20 @@ int prepTests(String tmp) {
   boolean exOk=galleryTest(button);
   if (!exOk) fails++;
   resetEverything(); projectPath = null; rebuild();
+
+  // calibration sample: fits the smallest hoop, and the measurements give the right settings
+  resetEverything(); P.set("gen.type", CAL_GEN); rebuild();
+  boolean calFits = report.stitches > 2000 && report.maxX - report.minX < 130 && report.maxY - report.minY < 130 && plan.problems.isEmpty();
+  float sp0 = P.f("fill.spacing"), sat0 = P.f("satin.pull"), fp0 = P.f("fill.pull");
+  P.set("cal.best", 4); P.set("cal.sqw", 38.6f); P.set("cal.sqh", 39.2f); P.set("cal.sat3", 2.6f);
+  int lines = calSuggestions().length;
+  calApply(); rebuild();
+  boolean calMath = lines == 4 && abs(P.f("fill.spacing") - sp0 / 1.1f) < 0.011f && abs(P.f("satin.pull") - (sat0 + 0.2f)) < 0.051f
+    && abs(P.f("fill.pull") - (fp0 + 0.7f)) < 0.051f && abs(P.f("tap.shrink") - 2) < 0.051f && P.f("cal.sqw") == 0;
+  boolean calOk = calFits && calMath;
+  println("[calibration] sample " + nf(report.maxX - report.minX, 1, 1) + " x " + nf(report.maxY - report.minY, 1, 1) + " mm, fits every hoop " + calFits + ", suggestions applied right " + calMath + (calOk ? "  OK" : "  FAIL"));
+  if (!calOk) fails++;
+  resetEverything(); rebuild();
 
   // ALL IN ONE page: the stitch tiles pick, the type's own settings follow
   gui.goTo("EASY"); gui.sel.clear(); gui.draw();

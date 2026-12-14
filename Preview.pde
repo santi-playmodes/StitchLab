@@ -650,6 +650,16 @@ class Gui {
       text(L("On the preview: drag inside the box to move, a corner to scale,\nthe round handle to rotate (Shift: 15 degree steps)."), x0, y + 42);
       y += 66;
     }
+    if (g.equals("DESIGN") && P.i("gen.type") == CAL_GEN) {
+      // the calibration sample: how to use it, what the measurements say, and apply
+      fill(200, 214, 210); textSize(12);
+      text(L("Sew this sample on the cloth and with the thread of your piece, with a stabiliser. Then measure it with a ruler and type the numbers above: the suggestions appear here."), x0, y + 4, w, 50);
+      y += 52;
+      String[] sug = calSuggestions();
+      fill(255, 214, 150); textSize(12);
+      for (String sline : sug) { text(sline, x0, y + 4, w, 34); y += 34; }
+      if (sug.length > 0) { button(x0, y, w, 26, L("APPLY THESE SETTINGS"), true, () -> calApply()); tag("calapply"); y += 34; }
+    }
     if (g.equals("DESIGN") && P.i("gen.type") == COMP_GEN) {
       fill(171, 183, 181); textSize(11);
       text(L("The shapes behave like an SVG: click them to give them their own settings;\nthe SVG and GRADIENTS tabs list their layers, colours and gradients."), x0, y + 12);
@@ -720,7 +730,7 @@ class Gui {
     if (paletteFor != NO_PAINT && t != null && !(t.equals("fabric") || t.equals("keepcolour") || t.equals("threadscope"))) t = null;
     if (t == null || !t.equals(hoverTag)) { hoverTag = t; hoverSince = millis(); return; }
     if (millis() - hoverSince < 450) return;
-    String id = t.startsWith("style:") ? "ui:styles" : t.startsWith("dial:") ? t.substring(5) : t.startsWith("tile:") ? "fill.mode" : t.startsWith("linetile:") ? "svg.strokeas" : t.startsWith("param:") ? t.substring(6) : t.startsWith("gparam:") ? t.substring(7) : t.startsWith("tab:") || t.startsWith("step:") || t.equals("search") || t.equals("moreopts") ? t : t.startsWith("check:") || t.startsWith("layer:") ? "ui:layers" : t.startsWith("colour:") ? "ui:colours" : t.equals("fabric") || t.equals("keepcolour") || t.equals("threadscope") || t.equals("ui:lang") || t.equals("fithoop") || t.equals("centrehoop") || t.equals("measure") || t.equals("autohoop") || t.equals("worksheet") || t.equals("split") || t.equals("printbg") || t.equals("showall") || t.equals("easygo") || t.equals("tapexport") || t.equals("tapon") || t.equals("file:EXAMPLES ▾") ? t : t.startsWith("eye:") ? "eye" : null;
+    String id = t.startsWith("style:") ? "ui:styles" : t.startsWith("dial:") ? t.substring(5) : t.startsWith("tile:") ? "fill.mode" : t.startsWith("linetile:") ? "svg.strokeas" : t.startsWith("param:") ? t.substring(6) : t.startsWith("gparam:") ? t.substring(7) : t.startsWith("tab:") || t.startsWith("step:") || t.equals("search") || t.equals("moreopts") ? t : t.startsWith("check:") || t.startsWith("layer:") ? "ui:layers" : t.startsWith("colour:") ? "ui:colours" : t.equals("fabric") || t.equals("keepcolour") || t.equals("threadscope") || t.equals("ui:lang") || t.equals("fithoop") || t.equals("centrehoop") || t.equals("measure") || t.equals("autohoop") || t.equals("worksheet") || t.equals("split") || t.equals("printbg") || t.equals("showall") || t.equals("easygo") || t.equals("tapexport") || t.equals("tapon") || t.equals("file:EXAMPLES ▾") || t.equals("calapply") ? t : t.startsWith("eye:") ? "eye" : null;
     if (id == null) return;
     String text = helpFor(id);
     if (text.length() == 0) return;
@@ -1748,6 +1758,7 @@ class Gui {
         return true;
       }
       if (id.startsWith("comp.")) return gname.equals("Composition");
+      if (id.startsWith("cal.")) return P.i("gen.type") == CAL_GEN;      // the calibration sample's measurements
       if(P.i("gen.type")>=CARD_GEN) return id.equals("gen.type") || id.equals("gen.palette") || (P.i("gen.type")==TYPE_GEN && id.equals("gen.scale"));
       if (gname.equals("Composition")) return !id.equals("gen.width") && !id.equals("gen.palette");
       if (gname.equals("SVG file") || gname.equals("Image")) return id.equals("gen.type") || id.equals("gen.seed") || (gname.equals("Image") && id.equals("gen.scale"));

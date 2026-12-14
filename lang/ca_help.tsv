@@ -293,3 +293,8 @@ guide.1	Desplaçament al 25% de la fila. Les cinc alçades defineixen la guia.
 guide.2	Desplaçament al 50% de la fila. Les cinc alçades defineixen la guia.
 guide.3	Desplaçament al 75% de la fila. Les cinc alçades defineixen la guia.
 guide.4	Desplaçament al 100% de la fila. Les cinc alçades defineixen la guia.
+cal.best	Quin dels cinc quadrets de densitat (1 a 5 ratlletes a sota) cobreix millor la tela sense quedar rígid. 0: cap.
+cal.sqw	El quadrat gran fa 40 mm d'ample al dibuix; mesura'l a la mostra cosida, en el sentit de les puntades (d'esquerra a dreta). 0: sense mesurar.
+cal.sqh	El quadrat gran fa 40 mm d'alt al dibuix; mesura'l a la mostra cosida (de dalt a baix). 0: sense mesurar.
+cal.sat3	La columna de satí del mig fa 3 mm d'ample al dibuix; mesura-la a la mostra cosida. 0: sense mesurar.
+calapply	Posa els valors proposats als ajustos (densitat, compensació d'estirada, encongiment del tapís) i esborra les mesures. Desfés ho torna enrere.

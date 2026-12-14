@@ -978,3 +978,23 @@ LONG & SHORT: BREAKING THE RINGS
   size side by side (the petals of a flower) do not line them up into a ring.
 
 Use the CLI argument reviewtest for the focused UI, stitch and export checks.
+
+CALIBRATION SAMPLE (1 DESIGN > Generator: Calibration sample; example 34)
+  A test of about 115 x 125 mm (fits every hoop) sewn with the settings as they
+  are, on the cloth and thread of the real piece:
+  - top: five tatami squares at 80, 90, 100, 110 and 120 % of the density,
+    numbered by 1 to 5 small bars under each;
+  - middle: satin columns 1, 2, 3, 4 and 6 mm wide, 40 mm long;
+  - bottom left: a 40 x 40 mm square, rows across, with two 40 mm rulers;
+  - bottom right: a square with a satin border, to see gaps between them.
+  Measure it and type on the DESIGN page: the square that covers best, the big
+  square's width (along the stitches) and height, and the 3 mm column's width.
+  It suggests row spacing (current / 0.8..1.2), fill pull compensation (+ half
+  the width lost), satin pull compensation (+ half the width lost) and the
+  tapestry shrink (% lost in height, up to 3 %). APPLY THESE SETTINGS sets them
+  as one undo step and clears the measurements.
+
+VERSION CONTROL (git)
+  The folder is a git repository. exports/, recovery/ and prefs.json are left
+  out (.gitignore). "git log" lists the versions; "git diff" shows what changed
+  since the last one.

@@ -7,7 +7,12 @@ final int T_SLIDER = 0, T_TOGGLE = 1, T_CHOICE = 2;
 
 void defineParams() {
   // --- artwork (generators read these however they like)
-  P.choice("DESIGN", "gen.type", "Generator", 0, "Sampler", "Ribbons", "Blend field", "Rings", "SVG file", "Hatch study", "Tartan", "Automata sampler", "Curves", "Lace", "Image", "Composition", "Swatch sheet","Lettering","Turning satin");
+  P.choice("DESIGN", "gen.type", "Generator", 0, "Sampler", "Ribbons", "Blend field", "Rings", "SVG file", "Hatch study", "Tartan", "Automata sampler", "Curves", "Lace", "Image", "Composition", "Swatch sheet","Lettering","Turning satin", "Calibration sample");
+  // calibration sample: what you measured on the sewn sample (0 = not measured)
+  P.slider("DESIGN", "cal.best", "Best-covered density square (1-5, 0 = not chosen)", 0, 0, 5, 1);
+  P.slider("DESIGN", "cal.sqw", "Big square measured width (mm, 0 = not measured)", 0, 0, 50, 0.1f);
+  P.slider("DESIGN", "cal.sqh", "Big square measured height (mm, 0 = not measured)", 0, 0, 50, 0.1f);
+  P.slider("DESIGN", "cal.sat3", "3 mm satin column measured width (mm, 0 = not measured)", 0, 0, 8, 0.1f);
   P.choice("DESIGN","letter.font","Font family",0,"Sans serif","Serif","Monospaced");
   P.toggle("DESIGN","letter.bold","Bold letters",true);
   P.slider("DESIGN","letter.bow","Baseline curve (mm)",0,-30,30,.5f);

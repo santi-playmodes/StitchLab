@@ -271,6 +271,11 @@ void fillHelp() {
   h("ls.shaperand", "Each shape moves its shade edges a little, so shapes of the same size side by side (the petals of a flower) do not line them up into a ring.");
   h("tab:NOTES", "Notes of the project: a description, how it was made, what to try. The example projects explain themselves here.");
   h("file:EXAMPLES ▾", "Open one of the example projects: each one shows something StitchLab can do, and explains itself in 1 DESIGN > NOTES.");
+  h("cal.best", "Which of the five density squares (1 to 5 bars under it) covers the cloth best without being stiff. 0: not chosen.");
+  h("cal.sqw", "The big square is drawn 40 mm wide; measure it on the sewn sample, along the stitches (left to right). 0: not measured.");
+  h("cal.sqh", "The big square is drawn 40 mm high; measure it on the sewn sample (top to bottom). 0: not measured.");
+  h("cal.sat3", "The middle satin column is drawn 3 mm wide; measure it on the sewn sample. 0: not measured.");
+  h("calapply", "Puts the suggested values in the settings (density, pull compensation, tapestry shrinking) and clears the measurements. Undo takes it back.");
   h("step:0", "Step 1: where the design comes from: a pattern maker, a composition, your SVG drawing or a picture.");
   h("step:1", "Step 2: the threads: how thick they are, and which real thread sews each colour.");
   h("step:2", "Step 3: the kind of stitches: fill, satin, running stitch, hatching, raised volume.");
