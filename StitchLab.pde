@@ -94,6 +94,7 @@ void setup() {
   String startSvg = null;
   if (args != null) for (String a : args) if (a.startsWith("svg=")) startSvg = a.substring(4);
   if (args != null) for (String a : args) if (a.equals("makeexamples")) { makeExamples(); exit(); return; }
+  if (args != null) for (String a : args) if (a.equals("makethumbs")) { makeThumbs(); exit(); return; }
   if(args!=null) for(String a:args) if(a.equals("reviewtest")) { reviewTest(); exit(); return; }
   if (args != null) for (String a : args) if (a.equals("selftest")) {
     lang = "en";                      // the tests read English labels (not saved)
@@ -1424,6 +1425,31 @@ int newFeatureTests() {
   svgDoc = null; for (Param p : P.map.values()) p.v = p.def; projectPath = null;
   rebuild();
   return fails;
+}
+
+// ---- Pictures for the README (--run makethumbs) ----------------------------------
+// Every example in thread view, framed tightly on the design (not the whole hoop),
+// saved as docs/img/<example>.jpg, 640 px square.
+void makeThumbs() {
+  selftesting = true;
+  new File(sketchPath("docs/img")).mkdirs();
+  File[] fs = new File(sketchPath("examples")).listFiles();
+  java.util.Arrays.sort(fs);
+  for (File f : fs) if (f.getName().endsWith(".stitchlab")) {
+    openProject(f.getAbsolutePath());
+    rebuild();
+    P.set("view.mode", 0);
+    float w = report.maxX - report.minX, h = report.maxY - report.minY;
+    preview.scale = (CANVAS - 50) / max(1, max(w, h));
+    preview.ox = CANVAS / 2 - (report.minX + report.maxX) / 2 * preview.scale;
+    preview.oy = CANVAS / 2 - (report.minY + report.maxY) / 2 * preview.scale;
+    preview.invalidate();
+    preview.renderAll();
+    PImage img = preview.pg.get();
+    img.resize(640, 640);
+    img.save(sketchPath("docs/img/" + f.getName().replace(".stitchlab", ".jpg")));
+    println("[thumbs] " + f.getName());
+  }
 }
 
 // ---- Example projects ----------------------------------------------------------
