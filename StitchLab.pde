@@ -2794,6 +2794,14 @@ int prepTests(String tmp) {
   println("[pattern fills]" + patLog + (patOk ? "  OK" : "  FAIL"));
   if (!patOk) fails++;
 
+  // the stitch-type filters (All, Solid, Open lines, Texture, Shading, favourites) all draw,
+  // and every fill type has a family
+  gui.goTo("FILL"); boolean filtersOk = gui.fillFamily.length >= gui.FILL_SHORT.length;
+  try { for (int f = 0; f < gui.fillFilters.length; f++) { gui.fillFilter = f; gui.draw(); } } catch (Exception e) { filtersOk = false; e.printStackTrace(); }
+  gui.fillFilter = 0;
+  println("[stitch filters] every filter draws, " + gui.fillFamily.length + " families for " + gui.FILL_SHORT.length + " fill types" + (filtersOk ? "  OK" : "  FAIL"));
+  if (!filtersOk) fails++;
+
   // ALL IN ONE page: the stitch tiles pick, the type's own settings follow
   gui.goTo("EASY"); gui.sel.clear(); gui.draw();
   boolean easyTile = gui.click("tile:16") && round(P.f("fill.mode")) == 16;

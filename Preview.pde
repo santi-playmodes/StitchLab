@@ -1269,7 +1269,9 @@ class Gui {
   float clipTop, clipBottom;
   int fillFilter;
   final String[] fillFilters={"All","Solid","Open lines","Texture","Shading","★"};
-  final int[] fillFamily={1,1,3,2,2,2,2,2,2,2,2,4,4,1,3,3,4,4,2,3,2};
+  // the filter family of each fill type (1 solid, 2 open lines, 3 texture, 4 shading), by fill.mode
+  final int[] fillFamily={1,1,3,2,2,2,2,2,2,2,2,4,4,1,3,3,4,4,2,3,2, 3,2,2,2};    // 21 pebbles, 22 sashiko, 23 scales, 24 Truchet
+  int familyOf(int mode) { return mode < fillFamily.length ? fillFamily[mode] : 2; }    // a type added later without a family: open lines
   float stitchTiles(float y) {
     fill(141, 170, 172); textSize(11);
     text(L(picks().isEmpty() ? (editLayer() != null ? "Stitch type of this layer's fills" : "Stitch type of the fills") : "Stitch type of the selected shapes"), x0, y + 10);
@@ -1287,7 +1289,7 @@ class Gui {
     float tw = (w - (cols - 1) * 6) / cols, th = 64;
     for (int i = 0; i < FILL_SHORT.length; i++) {
       final int k = i;
-      if(fillFilter!=0 && (fillFilter==5?!favourite(i):fillFamily[i]!=fillFilter)) continue;
+      if(fillFilter!=0 && (fillFilter==5?!favourite(i):familyOf(i)!=fillFilter)) continue;
       float tx=x0+(pos%cols)*(tw+6),ty=y+(pos/cols)*(th+6);
       pos++;
       tile(tx, ty, tw, th, k, false, k == cur, (favourite(i)?"★ ":"")+L(FILL_SHORT[i]), () -> { commitPreview(); apply(P.get("fill.mode"), k); });
