@@ -998,3 +998,17 @@ VERSION CONTROL (git)
   The folder is a git repository. exports/, recovery/ and prefs.json are left
   out (.gitignore). "git log" lists the versions; "git diff" shows what changed
   since the last one.
+
+FEWER THREAD CUTS (6 SEW > MACHINE, or ALL IN ONE > Whole design)
+  Off by default (files stay exactly as they were). When on, instead of cutting
+  the thread to reach the next piece of the same colour, the needle travels in
+  running stitch along a route that stitches still to come will cover: a 0.5 mm
+  grid counts, per thread, the stitches still to be sewn through each cell; a
+  route may only use cells crossed later by a thread no lighter than the one
+  travelling (a dark travel under a light fill could show). A* search, at most
+  three times the straight distance, then straightened. The pieces themselves
+  are sewn exactly as before. The report says how many cuts were avoided.
+  Measured: flowers (example 18) 199 -> 124 cuts, 44 -> 35 min; woodblock
+  landscape (05) 98 -> 57 cuts, 48 -> 43 min. Pieces separated by bare cloth
+  keep their cuts (nothing can hide the thread there). The self-test checks
+  that every travel stitch lies under a later stitch.

@@ -298,3 +298,4 @@ cal.sqw	El quadrat gran fa 40 mm d'ample al dibuix; mesura'l a la mostra cosida,
 cal.sqh	El quadrat gran fa 40 mm d'alt al dibuix; mesura'l a la mostra cosida (de dalt a baix). 0: sense mesurar.
 cal.sat3	La columna de satí del mig fa 3 mm d'ample al dibuix; mesura-la a la mostra cosida. 0: sense mesurar.
 calapply	Posa els valors proposats als ajustos (densitat, compensació d'estirada, encongiment del tapís) i esborra les mesures. Desfés ho torna enrere.
+m.fewtrims	En lloc de tallar el fil per anar a la peça següent del mateix color, l'agulla es desplaça amb punt recte per un camí que les puntades posteriors cobriran (mai sota un fil més clar). Menys talls i nusos, menys temps. El dibuix visible no canvia; l'informe diu quants talls s'han estalviat.

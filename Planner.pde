@@ -18,6 +18,7 @@ class StitchPlan {
   IntList spools = new IntList();     // thread index of each colour block, in sewing order
   ArrayList<IntList> spoolObjs = new ArrayList<IntList>();   // the design objects sewn in each colour block
   ArrayList<String> problems = new ArrayList<String>();   // anything here blocks export
+  int travelsHidden;       // cuts avoided by hidden travel (MACHINE > Fewer thread cuts)
   StitchPlan(Design d) { threads = d.threads; }
 }
 
@@ -63,8 +64,12 @@ class Planner {
     }
     if (bad > 0) pl.problems.add(bad + L(" stitch block(s) had invalid coordinates and were left out"));
     blocks = order(blocks);
+    // MACHINE > Fewer thread cuts: what is still to be sewn, to hide travel under it
+    CoverGrid cover = P.b("m.fewtrims") && !blocks.isEmpty() ? new CoverGrid(blocks, d.threads) : null;
     int lastObj = -1;
     for (StitchBlock b : blocks) {
+      // (this block still counts as cover until it is sewn: it covers a travel that ends at its start)
+
       curWeight = b.weight;
       PVector s = b.pts.get(0);
       // a stop asked for before this object: a colour change to the same thread
@@ -76,7 +81,20 @@ class Planner {
       if (sewing && !newThread && (b.join || gap <= connect)) {
         for (PVector p : b.pts) sew(p, b.thread, b.kind);
         noteObj(pl, b.obj);
+        if (cover != null) cover.mark(b, -1);
         continue;
+      }
+      // a cut (or a loose jump) avoided: travel hidden under what is still to be sewn
+      if (cover != null && sewing && !newThread && gap > connect) {
+        ArrayList<PVector> route = cover.route(last, s, thread);
+        if (route != null) {
+          for (PVector p : runStitch(route, min(2.5f, maxStitch))) sew(p, thread, K_TRAVEL);
+          for (PVector p : b.pts) sew(p, b.thread, b.kind);
+          noteObj(pl, b.obj);
+          pl.travelsHidden++;
+          cover.mark(b, -1);
+          continue;
+        }
       }
       // Knots only where the thread is cut (a colour change or a trim); over a
       // short jump the thread stays attached and needs none.
@@ -97,6 +115,7 @@ class Planner {
         sew(s, thread, K_LOCK); sew(q, thread, K_LOCK); sew(s, thread, K_LOCK);
       }
       for (PVector p : b.pts) sew(p, thread, b.kind);
+      if (cover != null) cover.mark(b, -1);
     }
     if (sewing) tieOff();
     // MACHINE > Finish at the centre: the hoop goes back to the middle (ready for the next piece)
@@ -316,6 +335,7 @@ class Validator {
     }
     r.lines.add(tl);
     r.lines.add(timeEstimate(pl, r));
+    if (pl.travelsHidden > 0) r.lines.add(pl.travelsHidden + L(" thread cuts avoided: the needle travels hidden under stitches sewn later"));
     boolean[] usedW = new boolean[4];
     for (Cmd c : pl.cmds) if (c.type == C_STITCH) usedW[weightIndex(c.weight)] = true;
     String wl = "";

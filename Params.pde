@@ -272,6 +272,7 @@ void defineParams() {
   P.slider("MACHINE", "m.minstitch", "Shortest stitch (mm)", 0.4f, 0.1f, 1, 0.05f);
   P.slider("MACHINE", "m.connect", "Sew across gaps up to (mm)", 1.2f, 0, 4, 0.1f);
   P.slider("MACHINE", "m.trim", "Trim jumps longer than (mm)", 3, 1, 20, 0.5f);
+  P.toggle("MACHINE", "m.fewtrims", "Fewer thread cuts (travel hidden under later stitches)", false);
   P.toggle("MACHINE", "m.lock", "Tie-in / tie-off stitches", true);
   P.slider("MACHINE", "m.locklen", "Tie stitch length (mm)", 0.6f, 0.4f, 1.2f, 0.05f);
   P.toggle("MACHINE", "m.trimcmd", "Write trim records (test first)", false);

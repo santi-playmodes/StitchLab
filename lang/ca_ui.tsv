@@ -411,3 +411,4 @@ Best-covered density square (1-5, 0 = not chosen)	Quadret de densitat que cobrei
 Big square measured width (mm, 0 = not measured)	Amplada mesurada del quadrat gran (mm, 0 = sense mesurar)
 Big square measured height (mm, 0 = not measured)	Alçada mesurada del quadrat gran (mm, 0 = sense mesurar)
 3 mm satin column measured width (mm, 0 = not measured)	Amplada mesurada de la columna de satí de 3 mm (mm, 0 = sense mesurar)
+Fewer thread cuts (travel hidden under later stitches)	Menys talls de fil (desplaçament amagat sota puntades posteriors)

@@ -155,6 +155,10 @@ void setup() {
   if (shotZoom > 1) preview.zoom(shotZoom, CANVAS / 2, CANVAS * 0.42f);
   if (tapExportAtStart) tapestryExport();
   if (args != null) for (String a : args) if (a.startsWith("project=")) openProject(a.substring(8));   // open a project at start (screenshots)
+  if (args != null) for (String a : args) if (a.equals("trimstats")) {      // cuts and time with and without Fewer thread cuts
+    for (int v = 0; v < 2; v++) { P.set("m.fewtrims", v); rebuild(); println("[trimstats] fewtrims " + v + ": " + report.stitches + " stitches, " + report.trims + " trims, " + report.jumps + " jumps, " + minutes(report.seconds) + ", hidden travels " + plan.travelsHidden); }
+    exit(); return;
+  }
 }
 boolean tapExportAtStart = false;
 
@@ -2708,6 +2712,38 @@ int prepTests(String tmp) {
   boolean calOk = calFits && calMath;
   println("[calibration] sample " + nf(report.maxX - report.minX, 1, 1) + " x " + nf(report.maxY - report.minY, 1, 1) + " mm, fits every hoop " + calFits + ", suggestions applied right " + calMath + (calOk ? "  OK" : "  FAIL"));
   if (!calOk) fails++;
+  resetEverything(); rebuild();
+
+  // fewer thread cuts: fewer trims on the flowers, and every travel stitch lies under a later
+  // stitch of a thread no lighter than its own
+  openProject(sketchPath("examples/18_flowers_long_and_short.stitchlab"));
+  P.set("m.fewtrims", 0); rebuild();
+  int trims0 = report.trims;
+  P.set("m.fewtrims", 1); rebuild();
+  int trims1 = report.trims, travelPts = 0, uncovered = 0;
+  float[] lumOf = new float[plan.threads.size()];
+  for (int t = 0; t < lumOf.length; t++) { int rgb = plan.threads.get(t).rgb; lumOf[t] = (0.2126f * (rgb >> 16 & 255) + 0.7152f * (rgb >> 8 & 255) + 0.0722f * (rgb & 255)) / 255; }
+  for (int i = 1; i < plan.cmds.size(); i++) {
+    Cmd c = plan.cmds.get(i), pc = plan.cmds.get(i - 1);
+    if (c.type != C_STITCH || c.kind != K_TRAVEL || pc.type != C_STITCH) continue;
+    for (float t = 0.25f; t < 1; t += 0.25f) {
+      float px = lerp(pc.x, c.x, t), py = lerp(pc.y, c.y, t);
+      travelPts++;
+      boolean hid = false;
+      for (int k = i + 1; k < plan.cmds.size() && !hid; k++) {
+        Cmd a = plan.cmds.get(k - 1), b = plan.cmds.get(k);
+        if (a.type != C_STITCH || b.type != C_STITCH || b.kind == K_TRAVEL || lumOf[b.thread] > lumOf[c.thread] + 0.081f) continue;
+        float vx = b.x - a.x, vy = b.y - a.y, len2 = vx * vx + vy * vy;
+        float u = len2 < 1e-9f ? 0 : constrain(((px - a.x) * vx + (py - a.y) * vy) / len2, 0, 1);
+        if (dist(px, py, a.x + u * vx, a.y + u * vy) < 0.8f) hid = true;
+      }
+      if (!hid) uncovered++;
+    }
+  }
+  P.set("m.fewtrims", 0);
+  boolean fewOk = trims1 < trims0 * 0.8f && plan.travelsHidden > 0 && uncovered <= travelPts / 100;
+  println("[fewer cuts] flowers: " + trims0 + " -> " + trims1 + " trims, " + plan.travelsHidden + " hidden travels, " + uncovered + " of " + travelPts + " travel points not covered later" + (fewOk ? "  OK" : "  FAIL"));
+  if (!fewOk) fails++;
   resetEverything(); rebuild();
 
   // ALL IN ONE page: the stitch tiles pick, the type's own settings follow

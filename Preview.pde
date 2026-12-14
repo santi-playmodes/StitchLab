@@ -1606,7 +1606,7 @@ class Gui {
     y = easyRows(new String[] {"thread.weight", "seq.order", "seq.stop"}, y);
     y = easyLink("Threads and colours", "THREADS", y);
     y = easyHeader("Whole design", y);
-    y = easyRows(new String[] {"m.hoop", "fabric.type", "m.simplify"}, y);
+    y = easyRows(new String[] {"m.hoop", "fabric.type", "m.simplify", "m.fewtrims"}, y);
     return y;
   }
 

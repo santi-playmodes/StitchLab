@@ -276,6 +276,7 @@ void fillHelp() {
   h("cal.sqh", "The big square is drawn 40 mm high; measure it on the sewn sample (top to bottom). 0: not measured.");
   h("cal.sat3", "The middle satin column is drawn 3 mm wide; measure it on the sewn sample. 0: not measured.");
   h("calapply", "Puts the suggested values in the settings (density, pull compensation, tapestry shrinking) and clears the measurements. Undo takes it back.");
+  h("m.fewtrims", "Instead of cutting the thread to go to the next piece of the same colour, the needle travels in running stitch along a route that later stitches will cover (never under a lighter thread). Fewer cuts and knots, less time. The visible drawing does not change; the report says how many cuts were avoided.");
   h("step:0", "Step 1: where the design comes from: a pattern maker, a composition, your SVG drawing or a picture.");
   h("step:1", "Step 2: the threads: how thick they are, and which real thread sews each colour.");
   h("step:2", "Step 3: the kind of stitches: fill, satin, running stitch, hatching, raised volume.");

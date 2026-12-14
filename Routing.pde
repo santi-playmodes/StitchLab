@@ -195,3 +195,121 @@ class TravelGraph {
     for (int i = 1; i < pick.size(); i++) out.add(pick.get(i));
   }
 }
+
+// ---- Fewer thread cuts (MACHINE > Fewer thread cuts) ------------------------------
+// Between two pieces of the same thread the machine normally cuts the thread (a trim
+// and two knots) when the gap is longer than "Trim jumps longer than". Here the
+// needle travels instead, in running stitch, along a route that stays entirely on
+// ground that will still be sewn over by later stitches, so the travel is covered.
+//
+//   Cover grid   0.5 mm cells (coarser on very large designs). Each cell counts, per
+//                thread, the stitches still to come that pass through it.
+//   Hidden       a cell is hidden for a travelling thread when stitches still to
+//                come cross it in a thread no lighter than the travelling one (a
+//                dark travel under a light fill could show through).
+//   Route        A* over hidden cells, at most 3 times the straight distance (and a
+//                limited search), then straightened where the straight line stays hidden.
+// The pieces themselves are sewn exactly as before: only cuts become travel.
+
+class CoverGrid {
+  float x0, y0, cell;
+  int nx, ny;
+  short[][] count;                  // [thread][cell]
+  float[] lum;                      // brightness of each thread
+  CoverGrid(ArrayList<StitchBlock> blocks, ArrayList<EmbThread> threads) {
+    float a = Float.MAX_VALUE, b = Float.MAX_VALUE, c = -Float.MAX_VALUE, e = -Float.MAX_VALUE;
+    for (StitchBlock bl : blocks) for (PVector p : bl.pts) { a = min(a, p.x); b = min(b, p.y); c = max(c, p.x); e = max(e, p.y); }
+    cell = max(0.5f, max(c - a, e - b) / 700);
+    x0 = a - 2; y0 = b - 2;
+    nx = max(1, ceil((c - a + 4) / cell)); ny = max(1, ceil((e - b + 4) / cell));
+    count = new short[threads.size()][];
+    lum = new float[threads.size()];
+    for (int t = 0; t < threads.size(); t++) {
+      int rgb = threads.get(t).rgb;
+      lum[t] = (0.2126f * (rgb >> 16 & 255) + 0.7152f * (rgb >> 8 & 255) + 0.0722f * (rgb & 255)) / 255;
+    }
+    for (StitchBlock bl : blocks) mark(bl, 1);
+  }
+  int idx(float x, float y) {
+    int i = floor((x - x0) / cell), j = floor((y - y0) / cell);
+    return i < 0 || j < 0 || i >= nx || j >= ny ? -1 : j * nx + i;
+  }
+  // add (+1) or take away (-1) a block's stitches: every cell its stitches pass through
+  void mark(StitchBlock bl, int d) {
+    if (bl.kind == K_TRAVEL || bl.kind == K_LOCK || bl.thread < 0 || bl.thread >= count.length) return;
+    if (count[bl.thread] == null) count[bl.thread] = new short[nx * ny];
+    short[] cnt = count[bl.thread];
+    int lastCell = -1;
+    for (int k = 1; k < bl.pts.size(); k++) {
+      PVector p = bl.pts.get(k - 1), q = bl.pts.get(k);
+      int n = max(1, ceil(PVector.dist(p, q) / (cell * 0.5f)));
+      for (int i = 0; i <= n; i++) {
+        int ci = idx(lerp(p.x, q.x, i / (float) n), lerp(p.y, q.y, i / (float) n));
+        if (ci < 0 || ci == lastCell) continue;
+        lastCell = ci;
+        cnt[ci] = (short) constrain(cnt[ci] + d, 0, Short.MAX_VALUE);
+      }
+    }
+  }
+  boolean hidden(int ci, int th) {
+    if (ci < 0) return false;
+    float l = lum[th] + 0.08f;
+    for (int t = 0; t < count.length; t++) if (count[t] != null && count[t][ci] > 0 && lum[t] <= l) return true;
+    return false;
+  }
+  boolean lineHidden(PVector a, PVector b, int th) {
+    int n = max(1, ceil(PVector.dist(a, b) / (cell * 0.5f)));
+    for (int i = 0; i <= n; i++) if (!hidden(idx(lerp(a.x, b.x, i / (float) n), lerp(a.y, b.y, i / (float) n)), th)) return false;
+    return true;
+  }
+  // a hidden route from a to b for thread th, or null
+  ArrayList<PVector> route(PVector a, PVector b, int th) {
+    if (lineHidden(a, b, th)) { ArrayList<PVector> r = new ArrayList<PVector>(); r.add(a.copy()); r.add(b.copy()); return r; }
+    int s = idx(a.x, a.y), t = idx(b.x, b.y);
+    if (s < 0 || t < 0 || !hidden(s, th) || !hidden(t, th)) return null;
+    float limit = 3 * PVector.dist(a, b) / cell + 4;
+    java.util.HashMap<Integer, Float> g = new java.util.HashMap<Integer, Float>();
+    java.util.HashMap<Integer, Integer> from = new java.util.HashMap<Integer, Integer>();
+    java.util.PriorityQueue<float[]> open = new java.util.PriorityQueue<float[]>((u, v) -> Float.compare(u[0], v[0]));
+    int tx = t % nx, ty = t / nx;
+    g.put(s, 0f);
+    open.add(new float[] {dist(s % nx, s / nx, tx, ty), s});
+    int expanded = 0;
+    while (!open.isEmpty() && expanded < 40000) {
+      float[] cur = open.poll();
+      int c = (int) cur[1];
+      if (c == t) break;
+      expanded++;
+      int cx = c % nx, cy = c / nx;
+      float gc = g.get(c);
+      for (int dy = -1; dy <= 1; dy++) for (int dx = -1; dx <= 1; dx++) {
+        if (dx == 0 && dy == 0) continue;
+        int x = cx + dx, y = cy + dy;
+        if (x < 0 || y < 0 || x >= nx || y >= ny) continue;
+        int ni = y * nx + x;
+        if (!hidden(ni, th)) continue;
+        float ng = gc + (dx != 0 && dy != 0 ? 1.4142f : 1);
+        if (ng > limit) continue;
+        Float old = g.get(ni);
+        if (old != null && old <= ng) continue;
+        g.put(ni, ng); from.put(ni, c);
+        open.add(new float[] {ng + dist(x, y, tx, ty), ni});
+      }
+    }
+    if (!from.containsKey(t)) return null;
+    ArrayList<PVector> cells = new ArrayList<PVector>();
+    for (Integer c = t; c != null; c = from.get(c)) cells.add(0, new PVector(x0 + (c % nx + 0.5f) * cell, y0 + (c / nx + 0.5f) * cell));
+    cells.set(0, a.copy()); cells.set(cells.size() - 1, b.copy());
+    // straighten: skip ahead as far as the straight line stays hidden
+    ArrayList<PVector> out = new ArrayList<PVector>();
+    int i = 0;
+    out.add(cells.get(0));
+    while (i < cells.size() - 1) {
+      int j = cells.size() - 1;
+      while (j > i + 1 && !lineHidden(cells.get(i), cells.get(j), th)) j--;
+      out.add(cells.get(j));
+      i = j;
+    }
+    return out;
+  }
+}
