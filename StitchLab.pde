@@ -1471,7 +1471,8 @@ void makeExamples() {
     {"31_turning_satin", "gen.type=14 satin.spacing=0.45"},
     {"32_curved_letters", "gen.type=13 gen.scale=146 letter.bow=18 fill.texture=1"},
     {"33_tatami_card", "gen.type=12 fill.mode=0 fill.texture=3 fill.spacing=0.45"},
-    {"34_calibration_sample", "gen.type=15"}
+    {"34_calibration_sample", "gen.type=15"},
+    {"35_pebbles_sashiko_scales_truchet", "hatch.passes=2 I0.0:fill.mode=21 I0.1:fill.mode=23 I0.2:fill.mode=24 I0.3:fill.mode=22 I0.4:fill.mode=21 I0.5:fill.mode=23 I0.6:fill.mode=22 I0.7:fill.mode=24 L1:fill.mode=23 I1.1:fill.mode=22 I1.2:fill.mode=24 I1.1:pat.size=4", "svg"}
   };
   boolean all = false;
   if (args != null) for (String a : args) if (a.equals("all")) all = true;
@@ -1495,6 +1496,11 @@ void makeExamples() {
         SvgLayer ll = svgDoc.layers.get(2);
         ll.over.put("svg.strokeas", 1f);
         for (int i = 0; i < ll.items.size(); i++) ll.items.get(i).over.put("run.style", (float) (i % 5 + 1));
+      } else if (kv.startsWith("I") && kv.indexOf(':') > 0 && kv.indexOf('=') > 0 && svgDoc != null) {     // "I0.3:key=value": a shape's own value
+        String[] li = kv.substring(1, kv.indexOf(':')).split("\\.");
+        String kv2 = kv.substring(kv.indexOf(':') + 1);
+        SvgLayer layer = svgDoc.layers.get(int(li[0]));
+        if (int(li[1]) < layer.items.size()) layer.items.get(int(li[1])).over.put(kv2.substring(0, kv2.indexOf('=')), float(kv2.substring(kv2.indexOf('=') + 1)));
       } else if (kv.startsWith("L") && kv.indexOf(':') > 0 && kv.indexOf('=') > 0 && svgDoc != null) {
         int li = int(kv.substring(1, kv.indexOf(':')));
         String kv2 = kv.substring(kv.indexOf(':') + 1);
@@ -2746,12 +2752,31 @@ int prepTests(String tmp) {
   if (!fewOk) fails++;
   resetEverything(); rebuild();
 
+  // pattern fills: pebbles, sashiko, scales, Truchet each sew, the same every time
+  svgDoc = null; loadSvg(sketchPath("examples/svg_features.svg"));
+  String patLog = ""; boolean patOk = true;
+  for (int m = 21; m <= 24; m++) {
+    P.set("fill.mode", m); rebuild();
+    ArrayList<PVector> first = needlePoints(); int st1 = report.stitches;
+    rebuild();
+    boolean same = needlePoints().equals(first);
+    patLog += " " + m + ":" + st1 + (same ? "" : "(differs)");
+    if (st1 < 1500 || !same || !plan.problems.isEmpty()) patOk = false;
+  }
+  P.set("fill.mode", 0); rebuild();
+  println("[pattern fills]" + patLog + (patOk ? "  OK" : "  FAIL"));
+  if (!patOk) fails++;
+
   // ALL IN ONE page: the stitch tiles pick, the type's own settings follow
   gui.goTo("EASY"); gui.sel.clear(); gui.draw();
   boolean easyTile = gui.click("tile:16") && round(P.f("fill.mode")) == 16;
   gui.draw();
   boolean furRow = false, links = false;
-  for (Hit h : gui.hits) if (h.tag != null && h.tag.equals("param:fur.len")) furRow = true;
+  for (int sc = 0; sc <= 1600 && !furRow; sc += 200) {     // further down now that there are more tiles: scroll
+    gui.scrollY = sc; gui.draw();
+    for (Hit h : gui.hits) if (h.tag != null && h.tag.equals("param:fur.len")) furRow = true;
+  }
+  gui.scrollY = 0; gui.draw();
   for (int sc = 0; sc <= 1600 && !links; sc += 200) {      // the links are further down: scroll
     gui.scrollY = sc; gui.draw();
     for (Hit h : gui.hits) if (h.tag != null && h.tag.startsWith("easylink:")) links = true;

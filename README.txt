@@ -1020,3 +1020,19 @@ FUR: FLOWING HAIRS (FILL > Fur > Fur style)
   tips allowed past the outline ("Hairs past the outline", mm; roots stay
   inside). The thread goes root, tip, next root..., the roots taken in strips
   across the hair direction. "Rows (ragged edge)" is the earlier, tidier look.
+
+PATTERN FILLS (FILL > Fill type 21-24, example 35)
+  From quilting, Japanese embroidery and generative art; sewn like a hatch
+  (HATCH > passes: triple for a hand-sewn look; stitch length, capped at 1.2 mm
+  on the curved ones so circles stay round). "Pattern size" sets the scale.
+  - Pebbles: circles of three sizes packed into the shape, each sewn once round
+    and on to the side facing the next, then a short step across: chains.
+  - Sashiko (hitomezashi): every grid row and column is a dashed line starting
+    on cell 0 or 1 at random; the dashes meet into "stair" outlines, traced as
+    continuous lines.
+  - Scales (clamshell / seigaiha): rows of half circles shifted by a radius,
+    with "Rings in each scale" nested inside, sewn there and back.
+  - Truchet: tiles with two quarter circles joining the middles of neighbouring
+    sides, turned at random; they join into closed curves.
+  Grids follow the stitch angle; every shape has its own random seed, so the
+  same project always gives the same file.

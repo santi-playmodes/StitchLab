@@ -280,6 +280,8 @@ void fillHelp() {
   h("fur.style", "Flowing hairs: roots at random, each hair with its own length and lean, the direction turning slowly across the shape, like real fur. Rows: rows of hairs with a ragged edge (the older, tidier look).");
   h("fur.spill", "How far the tips of the hairs may reach past the outline of the shape. 0: the fur stays inside. More: a looser, wilder edge.");
   h("fur.curl", "How much the direction of the hair turns across the shape, like fur that swirls. 0: all hairs lean the same way (plus their own randomness).");
+  h("pat.size", "The scale of the pattern: the largest pebble's diameter, the sashiko grid, the scale's radius, the Truchet tile.");
+  h("pat.rings", "How many rings are nested inside each scale (seigaiha waves). 0: plain clamshells.");
   h("step:0", "Step 1: where the design comes from: a pattern maker, a composition, your SVG drawing or a picture.");
   h("step:1", "Step 2: the threads: how thick they are, and which real thread sews each colour.");
   h("step:2", "Step 3: the kind of stitches: fill, satin, running stitch, hatching, raised volume.");

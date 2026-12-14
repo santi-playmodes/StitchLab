@@ -302,3 +302,5 @@ m.fewtrims	En lloc de tallar el fil per anar a la peça següent del mateix colo
 fur.style	Pèls que flueixen: arrels a l'atzar, cada pèl amb la seva llargada i inclinació, i la direcció que gira suaument per la forma, com un pelatge de veritat. Files: files de pèls amb la vora esparracada (l'aspecte anterior, més ordenat).
 fur.spill	Fins on poden sortir les puntes dels pèls per fora de la vora de la forma. 0: el pelatge queda a dins. Més: una vora més solta i salvatge.
 fur.curl	Quant gira la direcció del pèl d'un lloc a l'altre de la forma, com un pelatge que fa remolins. 0: tots els pèls s'inclinen igual (més la seva aleatorietat).
+pat.size	L'escala del patró: el diàmetre del còdol més gran, la graella del sashiko, el radi de l'escata, la rajola de Truchet.
+pat.rings	Quants anells hi ha dins de cada escata (onades seigaiha). 0: petxines senzilles.

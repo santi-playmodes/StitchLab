@@ -23,6 +23,8 @@ class HatchStyle {
   float spacing = max(0.3f, P.f("hatch.spacing") / densityFactor()) * simplifySpacing(0.6f);
   float len = min(max(P.f("hatch.len"), 6), P.f("hatch.len") * simplifySpacing(0.4f));
   int passes = 2 * P.i("hatch.passes") - 1;           // 1, 3 or 5 (bean)
+  float patSize = P.f("pat.size");                     // pattern fills (Patterns.pde)
+  int patRings = P.i("pat.rings");
   float angle = radians(P.f("fill.angle"));
   float cross = radians(P.f("hatch.cross"));
   float sweep=P.f("fan.sweep"),core=P.f("fan.core"),pitch=P.f("tile.pitch"),shift=P.f("tile.shift")/100;
@@ -79,6 +81,12 @@ class HatchObject extends EmbObject {
     if (st.mode == 15) { floral(out); return out; }
     if (st.mode == 16) { fur(out); return out; }
     if (st.mode == 17) { longShort(out); return out; }
+    if (st.mode >= 21 && st.mode <= 24) {           // pebbles, sashiko, scales, Truchet
+      float keepLen = st.len;
+      if (st.mode != 22) st.len = min(st.len, 1.2f);   // round shapes stay round (sashiko's straight dashes keep the set length)
+      try { sew(out, patternLines(this), thread); } finally { st.len = keepLen; }
+      return out;
+    }
     if (st.mode == 11 || st.mode == 12) { scatter(out); return out; }
     if (field == null || threadB < 0) {
       sew(out, lines(st.angle, 0), thread);

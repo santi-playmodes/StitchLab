@@ -1264,7 +1264,7 @@ class Gui {
   // A picture of every fill type (and, for drawings, of how lines are sewn):
   // a click gives it to the selected shapes, else the layer, else the whole design.
   final String[] FILL_SHORT = {"Tatami", "Contour", "Cross stitch", "Hatch", "Cross-hatch", "Concentric", "Spiral", "Flow",
-    "Scribble", "Meander", "Curve", "Strokes", "Loose strokes", "Satin", "Motifs", "Floral", "Fur", "Long & short","Fan","Repeat","Guide"};
+    "Scribble", "Meander", "Curve", "Strokes", "Loose strokes", "Satin", "Motifs", "Floral", "Fur", "Long & short","Fan","Repeat","Guide", "Pebbles", "Sashiko", "Scales", "Truchet"};
   final String[] LINE_SHORT = {"Auto", "Running", "Satin", "Ripple"};
   float clipTop, clipBottom;
   int fillFilter;
@@ -1355,6 +1355,11 @@ class Gui {
       case 18: for(int i=0;i<19;i++){float a=TWO_PI*i/19;line(cx+3*cos(a),cy+3*sin(a),cx+w*.48f*cos(a),cy+h*.48f*sin(a));} break;
       case 19: for(float u=x;u<x+w;u+=12) for(float v=y;v<y+h;v+=12) {quad(u,v+6,u+6,v,u+12,v+6,u+6,v+12);} break;
       case 20: for(float v=y+4;v<y+h;v+=5) bezier(x,v,x+w*.35f,v-14,x+w*.65f,v+14,x+w,v); break;
+      case 21: { float[][] pb = {{.2f,.3f,.17f},{.5f,.25f,.12f},{.78f,.35f,.16f},{.33f,.72f,.14f},{.63f,.7f,.18f},{.9f,.75f,.08f},{.08f,.75f,.07f}}; for (float[] q : pb) ellipse(x + q[0] * w, y + q[1] * h, q[2] * 2 * h, q[2] * 2 * h); } break;
+      case 22: { float p = 6; Random hr = new Random(3); for (float v = y + 3; v < y + h; v += p) { int bt = hr.nextInt(2); for (float u = x + bt * p; u + p <= x + w; u += 2 * p) line(u, v, u + p, v); }
+        for (float u = x + 3; u < x + w; u += p) { int bt = hr.nextInt(2); for (float v = y + bt * p; v + p <= y + h; v += 2 * p) line(u, v, u, v + p); } } break;
+      case 23: { float R = 7; int rw = 0; for (float v = y + R; v < y + h + R; v += R, rw++) for (float u = x + (rw % 2 == 0 ? 0 : R); u < x + w + R; u += 2 * R) { arc(u, v, 2 * R, 2 * R, PI, TWO_PI); arc(u, v, R, R, PI, TWO_PI); } } break;
+      case 24: { float t = 8; Random tr = new Random(5); for (float v = y; v < y + h; v += t) for (float u = x; u < x + w; u += t) { if (tr.nextBoolean()) { arc(u, v, t, t, 0, HALF_PI); arc(u + t, v + t, t, t, PI, PI + HALF_PI); } else { arc(u + t, v, t, t, HALF_PI, PI); arc(u, v + t, t, t, -HALF_PI, 0); } } } break;
       case 17: { int[] sh = {235, 190, 140}; for (float u = x; u < x + w; u += 1.6f) { float b1 = y + h / 3 + ((round((u - x) / 1.6f) % 2 == 0) ? 3 : -3), b2 = y + 2 * h / 3 + ((round((u - x) / 1.6f) % 2 == 0) ? -3 : 3); stroke(sh[0]); line(u, y, u, b1); stroke(sh[1]); line(u, b1 - 1, u, b2); stroke(sh[2]); line(u, b2 - 1, u, y + h); } stroke(226, 233, 226); } break;
       case 16: for (float v = y + 2; v < y + h - 4; v += 7) for (float u = x; u < x + w; u += 2) { float l = rnd(ir, 3, 9), a = rnd(ir, -0.4f, 0.4f) - HALF_PI; line(u, v + 7, u + l * cos(a) * 0.5f, min(y + h, v + 7) + l * sin(a)); } break;
       case 14: for (int i = 0; i < 7; i++) { float px = rnd(ir, x + 5, x + w - 5), py = rnd(ir, y + 5, y + h - 5), rr = rnd(ir, 2.5f, 5); if (i % 2 == 0) ellipse(px, py, 2 * rr, 2 * rr); else { beginShape(); for (int j = 0; j <= 10; j++) { float a = TWO_PI * j / 10 - HALF_PI, q = j % 2 == 0 ? rr : rr * 0.45f; vertex(px + q * cos(a), py + q * sin(a)); } endShape(); } } break;
@@ -1569,7 +1574,11 @@ class Gui {
     {"fill.anglemode", "ls.tones", "ls.contrast", "ls.light", "ls.rand", "ls.shaperand"},
     {"fill.angle","hatch.spacing","fan.sweep","fan.core","hatch.cx","hatch.cy"},
     {"tile.unit","tile.pitch","tile.shift","tile.mirror","fill.angle","hatch.spacing"},
-    {"fill.angle","hatch.spacing","guide.0","guide.1","guide.2","guide.3","guide.4"}
+    {"fill.angle","hatch.spacing","guide.0","guide.1","guide.2","guide.3","guide.4"},
+    {"pat.size", "hatch.passes", "hatch.len"},                     // 21 pebbles
+    {"pat.size", "fill.angle", "hatch.passes", "hatch.len"},       // 22 sashiko
+    {"pat.size", "pat.rings", "fill.angle", "hatch.passes"},      // 23 scales
+    {"pat.size", "fill.angle", "hatch.passes", "hatch.len"}        // 24 Truchet
   };
   float easyHeader(String t, float y) {
     fill(141, 170, 172); textSize(11); text(L(t), x0, y + 14);
@@ -1790,6 +1799,8 @@ class Gui {
     if (id.startsWith("floral.")) return fm == 15;
     if (id.equals("fur.basegap")) return fm == 16 && valueFor("fur.base", gi) > 0.5f;
     if (id.equals("fur.spill") || id.equals("fur.curl")) return fm == 16 && round(valueFor("fur.style", gi)) == 0;
+    if (id.equals("pat.rings")) return fm == 23;
+    if (id.startsWith("pat.")) return fm >= 21 && fm <= 24;
     if (id.startsWith("fur.")) return fm == 16;
     if (id.startsWith("ls.")) return fm == 17;
     if (id.equals("fill.anglemode")) return svgActive() && fm != 2;
@@ -1810,6 +1821,7 @@ class Gui {
     if (id.startsWith("svg.") && p.group.equals("LAYER") && !svgActive()) return id.equals("svg.density");
     if (id.startsWith("hatch.")) {
       if (fm == 14 || fm == 15) return id.equals("hatch.len") || id.equals("hatch.passes");
+      if (fm >= 21 && fm <= 24) return id.equals("hatch.len") || id.equals("hatch.passes") || id.equals("hatch.connect") || id.equals("hatch.edgetravel") || id.equals("hatch.inset");
       if (fm >= 11 && fm<18) return false;
       if (fm < 3) return id.equals("hatch.spacing");
       int wave = round(valueFor("hatch.wave", gi));

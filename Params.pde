@@ -147,7 +147,11 @@ void defineParams() {
   // --- area fills
   P.choice("FILL", "fill.mode", "Fill type", 0, "Tatami rows", "Contour rings", "Cross stitch",
     "Hatch: parallel", "Hatch: cross-hatch", "Hatch: concentric", "Hatch: spiral", "Hatch: flow field", "Hatch: scribble",
-    "Meander (stipple)", "Space-filling curve", "Scatter strokes: continuous", "Scatter strokes: separate", "Satin (shiny columns)", "Motifs (small shapes scattered)", "Floral vine (stems, leaves, flowers)", "Fur (hairy, random lengths)", "Long & short shading (like thread painting)", "Radial fan", "Repeating tile", "Guided hatch");
+    "Meander (stipple)", "Space-filling curve", "Scatter strokes: continuous", "Scatter strokes: separate", "Satin (shiny columns)", "Motifs (small shapes scattered)", "Floral vine (stems, leaves, flowers)", "Fur (hairy, random lengths)", "Long & short shading (like thread painting)", "Radial fan", "Repeating tile", "Guided hatch",
+    "Pebbles (packed circles)", "Sashiko (hitomezashi stairs)", "Scales (clamshell, seigaiha)", "Truchet (joined arcs)");
+  // pattern fills 21-24 (Patterns.pde)
+  P.slider("FILL", "pat.size", "Pattern size (mm)", 6, 2, 30, 0.5f);
+  P.slider("FILL", "pat.rings", "Rings in each scale", 3, 0, 6, 1);
   P.choice("FILL","fill.texture","Tatami pattern",0,"Standard","Chevron","Basket weave","Broken twill");
   for(int i=0;i<5;i++) P.slider("FILL","guide."+i,"Guide height "+(i+1)+" (mm)",i==1?-4:i==3?4:0,-24,24,0.25f);
   P.slider("FILL", "cross.size", "Cross size (mm)", 2.5f, 1.5f, 5, 0.1f);
