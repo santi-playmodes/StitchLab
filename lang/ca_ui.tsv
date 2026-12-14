@@ -412,3 +412,8 @@ Big square measured width (mm, 0 = not measured)	Amplada mesurada del quadrat gr
 Big square measured height (mm, 0 = not measured)	Alçada mesurada del quadrat gran (mm, 0 = sense mesurar)
 3 mm satin column measured width (mm, 0 = not measured)	Amplada mesurada de la columna de satí de 3 mm (mm, 0 = sense mesurar)
 Fewer thread cuts (travel hidden under later stitches)	Menys talls de fil (desplaçament amagat sota puntades posteriors)
+Fur style	Estil del pelut
+Flowing hairs	Pèls que flueixen
+Rows (ragged edge)	Files (vora esparracada)
+Hairs past the outline (mm)	Pèls fora de la vora (mm)
+Flow of the hair (+/- deg)	Flux del pèl (+/- graus)

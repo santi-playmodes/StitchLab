@@ -192,6 +192,9 @@ void defineParams() {
   P.slider("FILL", "fur.step", "Space between hairs (mm)", 0.45f, 0.15f, 2, 0.05f);
   P.slider("FILL", "fur.spread", "Hair angle randomness (+/- deg)", 15, 0, 60, 1);
   P.slider("FILL", "fur.overlap", "Rows overlap (%)", 55, 0, 85, 1);
+  P.choice("FILL", "fur.style", "Fur style", 0, "Flowing hairs", "Rows (ragged edge)");
+  P.slider("FILL", "fur.spill", "Hairs past the outline (mm)", 1.5f, 0, 8, 0.1f);
+  P.slider("FILL", "fur.curl", "Flow of the hair (+/- deg)", 25, 0, 90, 1);
   P.toggle("FILL", "fur.base", "Base under the fur (no cloth showing)", true);
   P.slider("FILL", "fur.basegap", "Base row spacing (mm)", 0.9f, 0.4f, 3, 0.05f);
   // floral vine fill

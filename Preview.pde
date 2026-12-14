@@ -1565,7 +1565,7 @@ class Gui {
     {"fill.angle", "satin.spacing", "satin.style"},                // 13 satin
     {"motif.shape", "motif.min", "motif.max"},                     // 14 motifs
     {"floral.leaf", "floral.gap", "floral.flowers"},               // 15 floral
-    {"fill.angle", "fur.len", "fur.rand", "fur.step"},             // 16 fur
+    {"fill.angle", "fur.style", "fur.len", "fur.rand", "fur.step", "fur.spill", "fur.curl"},             // 16 fur
     {"fill.anglemode", "ls.tones", "ls.contrast", "ls.light", "ls.rand", "ls.shaperand"},
     {"fill.angle","hatch.spacing","fan.sweep","fan.core","hatch.cx","hatch.cy"},
     {"tile.unit","tile.pitch","tile.shift","tile.mirror","fill.angle","hatch.spacing"},
@@ -1789,6 +1789,7 @@ class Gui {
     if (id.startsWith("motif.")) return fm == 14;
     if (id.startsWith("floral.")) return fm == 15;
     if (id.equals("fur.basegap")) return fm == 16 && valueFor("fur.base", gi) > 0.5f;
+    if (id.equals("fur.spill") || id.equals("fur.curl")) return fm == 16 && round(valueFor("fur.style", gi)) == 0;
     if (id.startsWith("fur.")) return fm == 16;
     if (id.startsWith("ls.")) return fm == 17;
     if (id.equals("fill.anglemode")) return svgActive() && fm != 2;

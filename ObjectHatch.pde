@@ -52,6 +52,8 @@ class HatchStyle {
   int lsLight = P.i("ls.light");
   float furBaseGap = max(0.3f, P.f("fur.basegap") / densityFactor()) * simplifySpacing(0.6f);
   float furSpread = radians(P.f("fur.spread")), furOverlap = P.f("fur.overlap") / 100;
+  int furStyle = P.i("fur.style");                  // 0 flowing hairs, 1 rows (ragged edge)
+  float furSpill = P.f("fur.spill"), furCurl = radians(P.f("fur.curl"));
 }
 int hatchCounter = 0;
 
@@ -854,10 +856,61 @@ class HatchObject extends EmbObject {
   // whose far edge is ragged. Each hair has its own length (Hair length less up to
   // the randomness) and its own lean; rows overlap so the tips mix with the next
   // row's bases, like fur. Hairs that would leave the shape are shortened.
+  // Flowing hairs: roots scattered at random inside the shape (as many as the rows
+  // style would have), each hair leaning the way of a direction that turns slowly
+  // across the shape (Flow of the hair) plus its own random lean, of its own length.
+  // The thread goes root, tip, next root, tip..., the roots taken in strips across
+  // the hair direction so the needle moves steadily over the shape. Tips may reach
+  // past the outline by "Hairs past the outline"; roots stay inside.
+  void furFlow(ArrayList<StitchBlock> out, float c, float s, float[] b) {
+    float rowGap = max(0.5f, st.furLen * (1 - st.furOverlap));
+    float area = areaOf(clip);
+    int n = constrain(round(area / max(0.05f, st.furStep * rowGap)), 1, 60000);
+    ArrayList<ArrayList<PVector>> reach = st.furSpill > 0.05f ? offsetRings(clip, st.furSpill) : clip;
+    if (reach.isEmpty()) reach = clip;
+    // the flow: a slow turn of the direction across the shape, with its own random phases
+    float f1 = TWO_PI / max(8, st.furLen * 6), f2 = f1 * 0.73f;
+    float ph1 = rng.nextFloat() * TWO_PI, ph2 = rng.nextFloat() * TWO_PI, ph3 = rng.nextFloat() * TWO_PI;
+    ArrayList<float[]> roots = new ArrayList<float[]>();        // u (along the hair), v (across), x, y
+    int tries = 0;
+    while (roots.size() < n && tries < n * 30) {
+      tries++;
+      float u = lerp(b[0], b[2], rng.nextFloat()), v = lerp(b[1], b[3], rng.nextFloat());
+      float x = u * c - v * s, y = u * s + v * c;
+      if (insideRings(clip, x, y)) roots.add(new float[] {u, v, x, y});
+    }
+    float bandW = max(1, rowGap);
+    java.util.Collections.sort(roots, (p, q) -> {
+      int bp = floor((p[0] - b[0]) / bandW), bq = floor((q[0] - b[0]) / bandW);
+      if (bp != bq) return Integer.compare(bp, bq);
+      return bp % 2 == 0 ? Float.compare(p[1], q[1]) : Float.compare(q[1], p[1]);
+    });
+    ArrayList<PVector> cur = null;
+    PVector at = null;
+    for (float[] r : roots) {
+      PVector p = new PVector(r[2], r[3]);
+      float flow = st.furCurl * (0.6f * sin(r[2] * f1 + ph1) * cos(r[3] * f2 + ph2) + 0.4f * sin((r[2] + r[3]) * f2 * 0.6f + ph3));
+      float a = st.angle + flow + st.furSpread * (rng.nextFloat() * 2 - 1);
+      float L = st.furLen * (1 - st.furRand * rng.nextFloat());
+      PVector tip = null;
+      for (int k = 0; k < 4 && tip == null; k++, L *= 0.6f) {
+        PVector q = new PVector(p.x + L * cos(a), p.y + L * sin(a));
+        if (L > 0.5f && insideRings(reach, q.x, q.y)) tip = q;
+      }
+      if (cur != null && (PVector.dist(at, p) > max(3 * bandW, st.furLen * 1.5f) || !lineInside(reach, at, p))) { furBlock(out, cur); cur = null; }
+      if (cur == null) cur = new ArrayList<PVector>();
+      cur.add(p);
+      if (tip != null) cur.add(tip);
+      at = cur.get(cur.size() - 1);
+    }
+    if (cur != null && cur.size() >= 2) furBlock(out, cur);
+  }
+
   void fur(ArrayList<StitchBlock> out) {
     float c = cos(st.angle), s = sin(st.angle);
     float[] b = rotatedBounds(st.angle);
     if (st.furBase) furBase(out, c, s, b);
+    if (st.furStyle == 0) { furFlow(out, c, s, b); return; }
     float rowGap = max(0.5f, st.furLen * (1 - st.furOverlap));
     ArrayList<PVector> cur = null;
     PVector at = null;

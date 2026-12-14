@@ -1012,3 +1012,11 @@ FEWER THREAD CUTS (6 SEW > MACHINE, or ALL IN ONE > Whole design)
   landscape (05) 98 -> 57 cuts, 48 -> 43 min. Pieces separated by bare cloth
   keep their cuts (nothing can hide the thread there). The self-test checks
   that every travel stitch lies under a later stitch.
+
+FUR: FLOWING HAIRS (FILL > Fur > Fur style)
+  "Flowing hairs" (now the default): hair roots at random inside the shape (as
+  many as the rows style would have), each hair of its own length and lean, the
+  direction turning slowly across the shape ("Flow of the hair", +/- degrees),
+  tips allowed past the outline ("Hairs past the outline", mm; roots stay
+  inside). The thread goes root, tip, next root..., the roots taken in strips
+  across the hair direction. "Rows (ragged edge)" is the earlier, tidier look.

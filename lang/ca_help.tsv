@@ -299,3 +299,6 @@ cal.sqh	El quadrat gran fa 40 mm d'alt al dibuix; mesura'l a la mostra cosida (d
 cal.sat3	La columna de satí del mig fa 3 mm d'ample al dibuix; mesura-la a la mostra cosida. 0: sense mesurar.
 calapply	Posa els valors proposats als ajustos (densitat, compensació d'estirada, encongiment del tapís) i esborra les mesures. Desfés ho torna enrere.
 m.fewtrims	En lloc de tallar el fil per anar a la peça següent del mateix color, l'agulla es desplaça amb punt recte per un camí que les puntades posteriors cobriran (mai sota un fil més clar). Menys talls i nusos, menys temps. El dibuix visible no canvia; l'informe diu quants talls s'han estalviat.
+fur.style	Pèls que flueixen: arrels a l'atzar, cada pèl amb la seva llargada i inclinació, i la direcció que gira suaument per la forma, com un pelatge de veritat. Files: files de pèls amb la vora esparracada (l'aspecte anterior, més ordenat).
+fur.spill	Fins on poden sortir les puntes dels pèls per fora de la vora de la forma. 0: el pelatge queda a dins. Més: una vora més solta i salvatge.
+fur.curl	Quant gira la direcció del pèl d'un lloc a l'altre de la forma, com un pelatge que fa remolins. 0: tots els pèls s'inclinen igual (més la seva aleatorietat).
