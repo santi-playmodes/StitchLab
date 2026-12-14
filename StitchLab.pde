@@ -1472,7 +1472,8 @@ void makeExamples() {
     {"32_curved_letters", "gen.type=13 gen.scale=146 letter.bow=18 fill.texture=1"},
     {"33_tatami_card", "gen.type=12 fill.mode=0 fill.texture=3 fill.spacing=0.45"},
     {"34_calibration_sample", "gen.type=15"},
-    {"35_pebbles_sashiko_scales_truchet", "hatch.passes=2 I0.0:fill.mode=21 I0.1:fill.mode=23 I0.2:fill.mode=24 I0.3:fill.mode=22 I0.4:fill.mode=21 I0.5:fill.mode=23 I0.6:fill.mode=22 I0.7:fill.mode=24 L1:fill.mode=23 I1.1:fill.mode=22 I1.2:fill.mode=24 I1.1:pat.size=4", "svg"}
+    {"35_pebbles_sashiko_scales_truchet", "hatch.passes=2 I0.0:fill.mode=21 I0.1:fill.mode=23 I0.2:fill.mode=24 I0.3:fill.mode=22 I0.4:fill.mode=21 I0.5:fill.mode=23 I0.6:fill.mode=22 I0.7:fill.mode=24 L1:fill.mode=23 I1.1:fill.mode=22 I1.2:fill.mode=24 I1.1:pat.size=4", "svg"},
+    {"36_all_line_styles", "L0:svg.strokeas=1 run.decosize=2.5 I0.0:run.style=1 I0.1:run.style=2 I0.2:run.style=3 I0.3:run.style=4 I0.4:run.style=5 I0.5:run.style=6 I0.6:run.style=7 I0.7:run.style=8 I0.8:run.style=9 I0.9:run.style=10 I0.10:run.style=11 I0.11:run.style=12 I0.12:run.style=13 I0.13:run.style=14 I0.14:run.style=15 I0.15:run.style=16", "svg:lines.svg"}
   };
   boolean all = false;
   if (args != null) for (String a : args) if (a.equals("all")) all = true;

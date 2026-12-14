@@ -278,5 +278,13 @@
   },
   "ca": "Quatre emplenats de patró, un a cada forma, cosits amb passada triple per a un aspecte de cosit a mà:\n- Còdols: cercles de tres mides empaquetats, com en el quilting lliure.\n- Sashiko (hitomezashi): els graonets japonesos sobre una graella.\n- Escates (seigaiha): fileres de petxines amb anells a dins, com onades.\n- Truchet: quarts de cercle a l'atzar que s'uneixen en corbes.\n\nMira: clica una forma i ves a 3 PUNTS > EMPLENAT (tipus 21 a 24) i \"Mida del patró\"; a TRAMAT, les passades i la llargada de puntada.\n\nProva: mida del patró més petita per a una textura fina, i \"Anells a cada escata\" a 0 per a petxines senzilles.",
   "en": "Four pattern fills, one on each shape, sewn with triple passes for a hand-sewn look:\n- Pebbles: circles of three sizes packed together, as in free-motion quilting.\n- Sashiko (hitomezashi): the Japanese stairs on a grid.\n- Scales (seigaiha): rows of clamshells with rings inside, like waves.\n- Truchet: random quarter circles that join into curves.\n\nLook at: click a shape and go to 3 STITCHES > FILL (types 21 to 24) and \"Pattern size\"; in HATCH, passes and stitch length.\n\nTry: a smaller pattern size for a fine texture, and \"Rings in each scale\" at 0 for plain clamshells."
+ },
+ "36_all_line_styles": {
+  "title": {
+   "ca": "Tots els estils de línia",
+   "en": "All line styles"
+  },
+  "ca": "Tots els estils de línia, un a cada línia. Columna de l'esquerra, de dalt a baix: 1 punt enrere, 2 punt de tija, 3 cadeneta, 4 nusos francesos, 5 línia peluda, 6 espiga, 7 punt de ploma, 8 doble recte. Columna de la dreta: 9 discontinu, 10 zig-zag, 11 punt de manta (festó), 12 línia de punts de creu, 13 punt de mosca, 14 festons, 15 ona, 16 rombes.\n\nMira: clica una línia i ves a 3 PUNTS > RECTE > \"Estil de línia\", \"Amplada de l'estil\" i \"Llargada de puntada\".\n\nProva: canvia l'amplada de l'estil (els festons, el zig-zag i els rombes canvien molt) i la llargada de la puntada (el discontinu i l'ona).",
+  "en": "Every line style, one on each line. Left column, top to bottom: 1 backstitch, 2 stem stitch, 3 chain, 4 French knots, 5 hairy line, 6 herringbone, 7 feather stitch, 8 double running. Right column: 9 dashed, 10 zigzag, 11 blanket (buttonhole), 12 cross-stitch line, 13 fly stitch, 14 scallops, 15 wave, 16 diamonds.\n\nLook at: click a line and go to 3 STITCHES > RUN > \"Line style\", \"Style width\" and \"Stitch length\".\n\nTry: change the style width (scallops, zigzag and diamonds change a lot) and the stitch length (dashed and wave)."
  }
 }

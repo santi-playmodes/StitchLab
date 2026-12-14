@@ -93,6 +93,75 @@ ArrayList<PVector> decoLine(ArrayList<PVector> path, int deco, float len, float 
       for(int i=out.size()-2;i>=0;i--) out.add(out.get(i).copy());
       break;
     }
+    case 9: {   // dashed: each dash a short, narrow satin bar; a single fine stitch between dashes
+      float total = polyLen(path), dash = max(2, L * 1.2f), gapLen = max(1.2f, L * 0.6f), hw = 0.5f;
+      out.add(sideAt(path, 0, 0));
+      for (float d = 0; d < total - 0.3f; d += dash + gapLen) {
+        float e = min(total, d + dash);
+        int side = 1;
+        for (float q = d; q <= e + 0.001f; q += 0.4f, side = -side) out.add(sideAt(path, min(q, e), side * hw));
+        out.add(sideAt(path, e, 0));
+        if (e < total - 0.3f) out.add(sideAt(path, min(total, e + gapLen), 0));
+      }
+      break;
+    }
+    case 10: {  // open zigzag across the line
+      float total = polyLen(path), step = max(0.8f, L * 0.5f);
+      int side = 1;
+      for (float d = 0; d <= total + 0.01f; d += step, side = -side) out.add(sideAt(path, min(d, total), side * w * 0.5f));
+      break;
+    }
+    case 11: {  // blanket (buttonhole): a tick out to one side at every stitch
+      float total = polyLen(path);
+      for (float d = 0; d <= total + 0.01f; d += L) {
+        float dd = min(d, total);
+        out.add(sideAt(path, dd, 0)); out.add(sideAt(path, dd, w)); out.add(sideAt(path, dd, 0));
+      }
+      break;
+    }
+    case 12: {  // cross-stitch line: one diagonal of every cross going, the other coming back
+      float total = polyLen(path), u = max(1.2f, w);
+      int n = max(1, round(total / u));
+      float h = w * 0.5f, cell = total / n;
+      for (int k = 0; k <= n; k++) out.add(sideAt(path, k * cell, (k % 2 == 0 ? -h : h)));
+      for (int k = n; k >= 0; k--) out.add(sideAt(path, k * cell, (k % 2 == 0 ? h : -h)));
+      break;
+    }
+    case 13: {  // fly stitch: a V on one side, its point held down by a short tail
+      float total = polyLen(path), u = max(1.5f, w);
+      float h = w * 0.5f;
+      out.add(sideAt(path, 0, h));
+      for (float d = 0; d + u <= total + 0.01f; d += u) {
+        PVector tip = sideAt(path, d + u / 2, 0);
+        out.add(tip); out.add(sideAt(path, d + u / 2, -h * 0.6f)); out.add(tip);
+        out.add(sideAt(path, min(total, d + u), h));
+      }
+      break;
+    }
+    case 14: {  // scallops: half circles along one side
+      float total = polyLen(path), u = max(1.5f, w);
+      int n = max(1, round(total / u));
+      float cell = total / n;
+      out.add(sideAt(path, 0, 0));
+      for (int k = 0; k < n; k++) for (int j = 1; j <= 8; j++) {
+        float a = PI * j / 8;
+        out.add(sideAt(path, k * cell + cell * (1 - cos(a)) / 2, sin(a) * cell / 2));
+      }
+      break;
+    }
+    case 15: {  // wave: a running stitch that swings from side to side
+      float total = polyLen(path), wl = max(3, L * 2);
+      for (float d = 0; d <= total + 0.01f; d += 0.8f) out.add(sideAt(path, min(d, total), w * 0.5f * sin(TWO_PI * d / wl)));
+      break;
+    }
+    case 16: {  // diamonds: the upper zigzag going, the lower one coming back
+      float total = polyLen(path), u = max(1.5f, w);
+      int n = max(1, round(total / u));
+      float h = w * 0.5f, cell = total / n;
+      for (int k = 0; k <= 2 * n; k++) out.add(sideAt(path, k * cell / 2, k % 2 == 1 ? h : 0));
+      for (int k = 2 * n; k >= 0; k--) out.add(sideAt(path, k * cell / 2, k % 2 == 1 ? -h : 0));
+      break;
+    }
     default: out = runStitch(path, L);
   }
   return out;

@@ -112,7 +112,8 @@ void defineParams() {
   P.slider("RUN", "run.len", "Stitch length (mm)", 2.5f, 1, 5, 0.1f);
   P.choice("RUN", "run.bean", "Passes", 0, "Single", "Triple (bean)", "Quintuple", "Auto (from the line's width)");
   // decorative line styles (hand-embroidery looks), built on the running stitch
-  P.choice("RUN", "run.style", "Line style", 0, "Plain", "Backstitch", "Stem stitch (rope)", "Chain stitch", "French knots", "Hairy line", "Herringbone", "Feather stitch", "Double running");
+  P.choice("RUN", "run.style", "Line style", 0, "Plain", "Backstitch", "Stem stitch (rope)", "Chain stitch", "French knots", "Hairy line", "Herringbone", "Feather stitch", "Double running",
+    "Dashed", "Zigzag", "Blanket (buttonhole)", "Cross-stitch line", "Fly stitch", "Scallops", "Wave", "Diamonds");
   P.slider("RUN", "run.decosize", "Style width (mm)", 2.5f, 0.8f, 8, 0.1f);
   P.slider("RUN", "run.knotgap", "Space between knots (mm)", 5, 2, 20, 0.5f);
 

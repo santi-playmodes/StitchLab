@@ -241,7 +241,7 @@ fur.rand	Quant més curt pot ser un pèl, a l'atzar. 0: tots iguals (un satí es
 fur.step	Espai entre pèls dins d'una fila. Menys: pelatge més espès, més puntades.
 fur.spread	Quant s'inclina cada pèl respecte dels altres, a l'atzar. Més: pelatge més desordenat i salvatge.
 fur.overlap	Quant entra cada fila de pèls a la següent. Més: pelatge més dens sense forats; menys: es veuen les files.
-run.style	Aspectes de brodat a mà per a les línies: punt enrere (una línia doble i ferma), punt de tija (una corda trenada), cadeneta (baguetes petites), nusos francesos (punts al llarg de la línia) o una línia peluda.
+run.style	Aspectes de brodat a mà per a les línies: punt enrere (una línia doble i ferma), punt de tija (una corda trenada), cadeneta (baguetes petites), nusos francesos, línia peluda, espiga, punt de ploma, doble recte, discontinu (traços curts de satí units per una puntada fina, perquè el fil no es pot tallar), zig-zag obert, punt de manta (festó), línia de punts de creu, punt de mosca, festons, ona o cadena de rombes. "Amplada de l'estil" en fixa la mida.
 run.decosize	Quant fan d'ample la corda, la cadeneta, els nusos o els pèls.
 run.knotgap	Distància d'un nus francès al següent.
 m.simplify	Menys puntades i menys temps de brodat, amb el mateix dibuix: files més separades i puntades més llargues. 0 ho deixa tot com està. L'informe diu quantes puntades i minuts estalvies. Revisa el resultat: amb valors alts, els emplenats queden més oberts.

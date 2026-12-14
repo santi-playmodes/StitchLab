@@ -1812,7 +1812,7 @@ class Gui {
       if (id.equals("tap.teeth")) return P.i("tap.mode") == 0 && P.i("tap.seam") == 0;
       return true;
     }
-    if (id.equals("run.decosize")) return valueFor("run.style",gi)>1 && valueFor("run.style",gi)<8;
+    if (id.equals("run.decosize")) { int rs = round(valueFor("run.style", gi)); return rs > 1 && rs != 8 && rs != 9; }
     if (id.equals("run.knotgap")) return round(valueFor("run.style", gi)) == 4;
     if (id.equals("run.bean")) return round(valueFor("run.style", gi)) == 0;
     if (id.equals("app.width")) return valueFor("app.on", gi) > 0.5f;

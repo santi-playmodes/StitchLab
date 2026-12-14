@@ -1036,3 +1036,13 @@ PATTERN FILLS (FILL > Fill type 21-24, example 35)
     sides, turned at random; they join into closed curves.
   Grids follow the stitch angle; every shape has its own random seed, so the
   same project always gives the same file.
+
+MORE LINE STYLES (RUN > Line style, example 36)
+  Added to backstitch, stem, chain, French knots, hairy, herringbone, feather and
+  double running: dashed (short satin dashes joined by a single fine stitch: the
+  thread cannot break, so the dash is bold and the gap is fine), open zigzag,
+  blanket (buttonhole), a line of cross stitches (one diagonal going, the other
+  coming back, so every cross is complete), fly stitch, scallops, wave and a
+  chain of diamonds (upper zigzag going, lower one coming back). "Style width"
+  sets their size; "Stitch length" the dash, zigzag and wave pitch. lines.svg
+  (16 lines) is the drawing of example 36.

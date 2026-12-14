@@ -234,7 +234,7 @@ void fillHelp() {
   h("fur.step", "Space between hairs along a row. Less: thicker fur, more stitches.");
   h("fur.spread", "How much each hair leans away from the others, at random. More: messier, wilder fur.");
   h("fur.overlap", "How far each row of hairs reaches into the next. More: denser fur with no gaps; less: rows you can see.");
-  h("run.style", "Hand-embroidery looks for lines: backstitch (a firm doubled line), stem stitch (a twisted rope), chain stitch (small loops), French knots (dots along the line) or a hairy line.");
+  h("run.style", "Hand-embroidery looks for lines: backstitch (a firm doubled line), stem stitch (a twisted rope), chain stitch (small loops), French knots, a hairy line, herringbone, feather stitch, double running, dashed (short satin dashes joined by a fine stitch, since the thread cannot break), open zigzag, blanket (buttonhole), a line of cross stitches, fly stitch, scallops, a wave or a chain of diamonds. \"Style width\" sets their size.");
   h("run.decosize", "How wide the rope, chain, knots or hairs are.");
   h("run.knotgap", "Distance from one French knot to the next.");
   h("m.simplify", "Fewer stitches and a shorter sewing time, with the same drawing: rows further apart and longer stitches. 0 keeps every setting as it is. The report says how many stitches and minutes you save. Check the result: at high values fills get more open.");
