@@ -1,0 +1,647 @@
+EXPORT SHAPES SVG	EXPORTA FORMES SVG
+EXPORT JEF  (E)	EXPORTA JEF  (E)
+PLAY  (Space)	REPRODUEIX  (Espai)
+FIT  (F)	AJUSTA  (F)
+NEW SEED  (R)	NOVA LLAVOR  (R)
+DESELECT	DESSELECCIONA
+RESET SHAPES	REINICIA FORMES
+RESET LAYER	REINICIA CAPA
+RESET THEM	REINICIA-LES
+OPEN SVG	OBRE SVG
+RELOAD	TORNA A LLEGIR
+SEW THE SVG	BRODA L'SVG
+SHOWING MY THREADS (threads.csv)	ELS MEUS FILS (threads.csv)
+SHOWING JANOME CHART	CARTA DE COLORS JANOME
+KEEP SVG COLOUR	MANTÉ EL COLOR SVG
+FABRIC (DON'T SEW)	TEIXIT (NO COSIR)
+ALL SHAPES WITH THIS COLOUR	TOTES LES FORMES D'AQUEST COLOR
+ONLY THE SELECTED SHAPES	NOMÉS LES SELECCIONADES
+RESET GRADIENT	REINICIA DEGRADAT
+NEW	NOU
+OPEN	OBRE
+SAVE	DESA
+SAVE AS	DESA COM
+UNDO	DESFÉS
+REDO	REFÉS
+Thread for 	Fil per a 
+clear stops	parades transparents
+the see-through stops	les parades transparents
+SVG colour #	el color SVG #
+(only the selected shapes)	(només les formes seleccionades)
+as in SVG	com a l'SVG
+own	pròpies
+fabric (not sewn)	teixit (no es cus)
+clear	transparent
+(this shape)	(aquesta forma)
+(these shapes)	(aquestes formes)
+Shape: 	Forma: 
+shapes selected	formes seleccionades
+this shape	aquesta forma
+these shapes	aquestes formes
+(settings and threads)	(ajustos i fils)
+Object 	Objecte 
+objects selected	objectes seleccionats
+this object	aquest objecte
+these objects	aquests objectes
+Range 	Rang: 
+ to 	 a 
+, default 	, per defecte 
+Default: 	Per defecte: 
+Double-click to reset.	Doble clic per reiniciar.
+or same as:	o el mateix que:
+Click: select  Cmd+click: add  Drag: area  Cmd+A: all  Esc: none  Right-click: menu  Two fingers: move  Cmd+two fingers: zoom	Clic: tria  Cmd+clic: afegeix  Arrossega: àrea  Cmd+A: tot  Esc: res  Clic dret: menú  Dos dits: mou  Cmd+dos dits: zoom
+Esc: clear	Esc: treu
+ in 	 a 
+shapes selected  (changes go to all)	formes seleccionades  (els canvis van a totes)
+Whole composition   (click shapes to edit them)	Tota la composició   (clica formes per editar-les)
+Layer: 	Capa: 
+(orange = its own)	(taronja = valor propi)
+Whole design   (click a column, fill or line to edit it alone)	Tot el disseny   (clica una columna, emplenat o línia per editar-la sola)
+object selected  (changes go to it)	objecte seleccionat  (els canvis van a ell)
+objects selected  (changes go to all)	objectes seleccionats  (els canvis van a tots)
+Nothing to export: choose the Composition generator (or open an SVG)	Res per exportar: tria el generador Composició (o obre un SVG)
+Wrote 	S'ha escrit 
+ to the exports folder: open it in Inkscape, or here with OPEN	 a la carpeta exports: obre'l amb Inkscape, o aquí amb OBRE
+Exported 	S'ha exportat 
+ (.jef .dst .svg .png) to the exports folder	 (.jef .dst .svg .png) a la carpeta exports
+   RE36b: the .dst is the fallback if the machine refuses the .jef	   RE36b: si la màquina no accepta el .jef, fes servir el .dst
+Export refused: 	Exportació rebutjada: 
+Cannot read the image 	No es pot llegir la imatge 
+Loaded image 	Imatge carregada: 
+Cannot open 	No es pot obrir 
+: not an SVG, an image or a .stitchlab project	: no és un SVG, una imatge ni un projecte .stitchlab
+Saved project 	Projecte desat: 
+Cannot read project 	No es pot llegir el projecte 
+Opened project 	Projecte obert: 
+New project	Projecte nou
+Undo	Desfet
+Nothing to undo	No hi ha res per desfer
+Redo	Refet
+Nothing to redo	No hi ha res per refer
+Could not build with these settings: 	No s'ha pogut generar amb aquests ajustos: 
+Rebuilt in 	Regenerat en 
+Nothing selected: the stitch tabs change the whole design	Res seleccionat: les pestanyes de punts canvien tot el disseny
+ object selected: the stitch tabs now change it only (orange = own value)	 objecte seleccionat: les pestanyes de punts ara només el canvien a ell (taronja = valor propi)
+ objects selected: the stitch tabs now change them only (orange = own value)	 objectes seleccionats: les pestanyes de punts ara només els canvien a ells (taronja = valor propi)
+Reset 	Restableix 
+   Illustrator file: read at 72 units per inch	   Fitxer d'Illustrator: llegit a 72 unitats per polzada
+   It is 	   Fa 
+ mm, larger than the hoop: fitted (SVG tab > Size)	 mm, més gran que el bastidor: s'ha ajustat (pestanya SVG > Mida)
+Loaded 	Carregat 
+ layer(s), 	 capa/capes, 
+ shape(s), 	 forma/formes, 
+ colour(s)	 color(s)
+No shape selected: the stitch tabs change 	Cap forma seleccionada: les pestanyes de punts canvien 
+layer 	la capa 
+the whole composition	tota la composició
+Selected 	Seleccionada 
+: the stitch tabs now change this shape only (orange = its own value)	: les pestanyes de punts ara només canvien aquesta forma (taronja = valor propi)
+ shapes selected: changes in the stitch tabs go to all of them	 formes seleccionades: els canvis a les pestanyes de punts s'apliquen a totes
+   Open an SVG from the SVG tab (or press O)	   Obre un SVG des de la pestanya SVG (o prem O)
+ shape(s) too small to sew were left out	 forma/formes massa petites per cosir s'han deixat fora
+ invisible shape(s) ignored (fill without area, no stroke)	 forma/formes invisibles ignorades (emplenat sense àrea, sense contorn)
+ colour value(s) not understood, sewn black	 valor(s) de color no entesos, cosits en negre
+ gradient(s) sewn in one colour (same colour at both chosen stops: see GRADIENTS)	 degradat(s) cosits d'un sol color (el mateix color a les dues parades triades: mira DEGRADATS)
+ gradient(s) sewn solid: both ends use the same thread (to fade one thread out, set the other colour to FABRIC)	 degradat(s) cosits sòlids: els dos extrems fan servir el mateix fil (per esvair un sol fil, posa l'altre color a TEIXIT)
+ gradient stroke(s) sewn black	 contorn(s) amb degradat cosits en negre
+ unsupported element(s) ignored (text, image, pattern)	 element(s) no admesos ignorats (text, imatge, patró)
+ stitches   	 puntades   
+ colour blocks   	 blocs de color   
+ trims   	 talls   
+ jumps	 salts
+underlay 	base 
+   padding 	   farciment 
+   top 	   superfície 
+   ties 	   remats 
+size 	mida 
+ mm   longest stitch 	 mm   puntada més llarga 
+ mm   thread used 	 mm   fil gastat 
+thread	fil
+%s thread: needle 	fil de %s: agulla 
+Design leaves the %s sewing field	El disseny surt del camp de brodat del bastidor %s
+ mm2 above 	 mm2 per sobre de 
+ needle points/mm2 (see Density view)	 puntades/mm2 (mira la vista Densitat)
+Very high stitch count	Moltíssimes puntades
+RE36b: .jef hoop field 	RE36b: camp de bastidor del .jef 
+ (untested); .dst is the fallback	 (sense provar); el .dst és l'alternativa
+Frame SQ14b: the .jef says 140 x 200 (no code for 140 x 140 is documented); the .dst has none	Bastidor SQ14b: el .jef diu 140 x 200 (no hi ha codi documentat per a 140 x 140); el .dst no en té
+More colour blocks than a JEF palette can describe	Més blocs de color dels que pot descriure una paleta JEF
+time about 	temps aprox. 
+ at 	 a 
+ spm:  sewing 	 ppm:  cosir 
+ cuts 	 talls 
+ jumps 	 salts 
+ thread changes 	 canvis de fil 
+ thread change 	 canvi de fil 
+ (incl. laying foam)	 (incl. posar l'escuma)
+ stitch block(s) had invalid coordinates and were left out	 bloc(s) de puntades amb coordenades no vàlides s'han deixat fora
+Delete	Esborra
+Bring back deleted shapes	Recupera les formes esborrades
+Bring back deleted objects	Recupera els objectes esborrats
+Nothing selected to delete	No hi ha res seleccionat per esborrar
+deleted (Cmd+Z to undo)	esborrada (Cmd+Z per desfer)
+deleted (Cmd+Z to undo) 	esborrades (Cmd+Z per desfer)
+Deleted shapes are back	S'han recuperat les formes esborrades
+FIT TO HOOP	AJUSTA AL BASTIDOR
+CENTRE IN HOOP	CENTRA AL BASTIDOR
+On the preview: drag inside the box to move, a corner to scale,\nthe round handle to rotate (Shift: 15 degree steps).	A la vista: arrossega dins la caixa per moure, un cantó per escalar,\nla nansa rodona per girar (Shift: passos de 15 graus).
+Move	Mou
+Scale	Escala
+Rotate	Gira
+selection	selecció
+layer	capa
+whole design	tot el disseny
+Fitted to the hoop: 	Ajustat al bastidor: 
+Centred in the hoop	Centrat al bastidor
+1 DESIGN	1 DISSENY
+2 THREADS	2 FILS
+3 STITCHES	3 PUNTS
+4 GRADIENTS	4 DEGRADATS
+5 SIZE & PLACE	5 MIDA I LLOC
+6 SEW	6 BRODA
+THREADS	FILS
+GENERAL	GENERAL
+▾ FEWER OPTIONS	▾ MENYS OPCIONS
+▸ MORE OPTIONS	▸ MÉS OPCIONS
+Search a setting (Cmd+F): thread, size, angle...	Cerca un ajust (Cmd+F): fil, mida, angle...
+Nothing found. Try another word, or browse the numbered steps above.	No s'ha trobat res. Prova una altra paraula, o mira els passos numerats de dalt.
+This pattern maker chooses its own threads (DESIGN > Palette).\nThreads used now:	Aquest generador tria els seus propis fils (DISSENY > Paleta).\nFils que fa servir ara:
+Click a colour to choose its thread (all shapes with that colour); right-click to select its shapes.\nFABRIC (DON'T SEW) leaves the fabric bare: a gradient fades into it with one thread.	Clica un color per triar-ne el fil (totes les formes d'aquest color); clic dret per seleccionar-ne les formes.\nTEIXIT (NO COSIR) deixa la roba nua: un degradat s'hi esvaeix amb un sol fil.
+Colours of the selected shapes. A thread chosen here goes to these shapes only.	Colors de les formes seleccionades. El fil que triïs aquí només s'aplica a aquestes formes.
+change	canvia
+DELETE	ESBORRA
+Bring back deleted	Recupera esborrades
+4 (200 x 200)	4 (200 x 200)
+First and last stop	Primera i última parada
+Every stop (bands)	Totes les parades (franges)
+Two chosen stops	Dues parades triades
+Start colour	Color inicial
+End colour	Color final
+radial	radial
+linear	lineal
+stops	parades
+shape	forma
+shapes	formes
+gradients, scroll for more	degradats, desplaça per veure'n més
+Whole composition (all layers)	Tota la composició (totes les capes)
+Fabric colour	Color del teixit
+Your colour	El teu color
+Cream	Cru
+Natural cotton	Cotó natural
+Kraft	Kraft
+Grey	Gris
+Charcoal	Antracita
+Denim	Texà
+Chambray	Chambray
+Forest	Verd bosc
+Olive	Oliva
+Brick red	Vermell maó
+Terracotta	Terracota
+Blush	Rosa pàl·lid
+Plum	Pruna
+Mustard	Mostassa
+Common fabrics. Or pick any colour below:	Teixits habituals. O tria qualsevol color a sota:
+DONE	FET
+Scroll / two fingers on the preview	Rodeta / dos dits a la vista
+Move the view (Cmd: zoom)	Mou la vista (Cmd: zoom)
+Zoom (Cmd: move the view)	Zoom (Cmd: mou la vista)
+Select all shapes with this colour	Selecciona totes les formes d'aquest color
+Add them to the selection	Afegeix-les a la selecció
+Change its thread...	Canvia'n el fil...
+Same as the layer	Com la capa
+thickness	gruix
+Satin sews the lines (strokes) of the drawing as smooth, shiny columns. Now lines are sewn in satin only when they are wider than the Auto width (3 STITCHES > GENERAL).	El satí cus les línies (contorns) del dibuix com a columnes llises i brillants. Ara les línies només es cusen en satí si són més amples que l'amplada Auto (3 PUNTS > GENERAL).
+SEW ALL LINES IN SATIN	CUS TOTES LES LÍNIES EN SATÍ
+Satin (shiny columns)	Satí (columnes brillants)
+Satin fill: its density, pull compensation, longest stitch and underlay are on the SATIN page. The row angle is below.	Emplenat de satí: la densitat, la compensació d'estirada, la puntada més llarga i la base són a la pàgina SATÍ. L'angle de les files és a sota.
+SATIN SETTINGS  >	AJUSTOS DEL SATÍ  >
+Satin sews lines (strokes) as smooth, shiny columns, and filled shapes when their Fill type is Satin. Now lines are sewn in satin only when wider than the Auto width (3 STITCHES > GENERAL).	El satí cus les línies (contorns) com a columnes llises i brillants, i les formes plenes quan el seu Tipus d'emplenat és Satí. Ara les línies només es cusen en satí si són més amples que l'amplada Auto (3 PUNTS > GENERAL).
+FILL THE SHAPES IN SATIN	OMPLE LES FORMES EN SATÍ
+Fabric type	Tipus de teixit
+Not set (settings as they are)	Sense triar (ajustos tal com són)
+Woven cotton	Cotó teixit
+Linen	Lli
+Denim / canvas	Texà / lona
+Silk / thin fabric	Seda / teixit fi
+Felt	Feltre
+Stretch knit (T-shirt)	Punt elàstic (samarreta)
+Fleece / towel	Forro polar / tovallola
+medium tear-away	entretela d'arrencar mitjana
+medium tear-away (cut-away for dense designs)	entretela d'arrencar mitjana (de retallar si el disseny és dens)
+tear-away	entretela d'arrencar
+soft cut-away (no-show mesh)	entretela de retallar suau (malla invisible)
+light tear-away, or none	entretela d'arrencar lleugera, o cap
+cut-away	entretela de retallar
+cut-away, with water-soluble topping on the pile	entretela de retallar, i film soluble a sobre del pèl
+Backing to use: 	Entretela recomanada: 
+fabric: 	teixit: 
+backing: 	entretela: 
+Finish at the centre of the hoop	Acaba al centre del bastidor
+Copies	Còpies
+No copies	Sense còpies
+In a circle (round the hoop centre)	En cercle (al voltant del centre del bastidor)
+In a grid	En graella
+Copies in the circle	Còpies al cercle
+Grid columns	Columnes de la graella
+Grid rows	Files de la graella
+Grid step across (mm)	Pas horitzontal de la graella (mm)
+Grid step down (mm)	Pas vertical de la graella (mm)
+Random width on	Amplada aleatòria a
+Both sides (each its own)	Tots dos costats (cadascun pel seu compte)
+Side A only	Només el costat A
+Side B only	Només el costat B
+Both sides, mirrored	Tots dos costats, simètrics
+Travel along the edge up to (mm; 0 = jump)	Recorregut per la vora fins a (mm; 0 = salt)
+Start and end marks	Marques d'inici i final
+Auto (from the line's width)	Auto (segons l'amplada de la línia)
+MEASURE  (M)	MESURA  (M)
+PICK THE SMALLEST HOOP THAT FITS	TRIA EL BASTIDOR MÉS PETIT ON HI CAP
+start	inici
+end	final
+stitches	puntades
+Measuring: drag on the preview. M or Esc to stop.	Mesurant: arrossega sobre la vista. M o Esc per acabar.
+No hoop is big enough: make the design smaller (FIT TO HOOP).	No hi cap a cap bastidor: fes el disseny més petit (AJUSTA AL BASTIDOR).
+Hoop: 	Bastidor: 
+Sewing order	Ordre de cosit
+Automatic	Automàtic
+Sew it first	Cus-la primer
+Sew it last	Cus-la l'última
+Stop the machine before it	Atura la màquina abans
+ORDER	ORDRE
+Colour blocks in sewing order. Click one to select its shapes; ▶ plays from there.\nA stop (⏸) is a colour change to the same thread: the machine waits for you.	Blocs de color en ordre de cosit. Clica'n un per seleccionar-ne les formes; ▶ reprodueix des d'allà.\nUna parada (⏸) és un canvi de color al mateix fil: la màquina t'espera.
+objects	objectes
+Row shape	Forma de les files
+Straight	Rectes
+Arc	Arc
+Wave	Ona
+Row curve depth (mm)	Profunditat de la corba (mm)
+Wave length (mm)	Llargada de l'ona (mm)
+Motifs (small shapes scattered)	Motius (formes petites escampades)
+Motif	Motiu
+Circle	Cercle
+Star	Estrella
+Flower	Flor
+Leaf	Fulla
+Heart	Cor
+Triangle	Triangle
+Spiral	Espiral
+Mixed	Barrejats
+Smallest motif (mm)	Motiu més petit (mm)
+Largest motif (mm)	Motiu més gran (mm)
+Space between motifs (mm)	Espai entre motius (mm)
+Random turn (+/- deg)	Gir aleatori (+/- graus)
+WORKSHEET TO PRINT (1:1)	FULL PER IMPRIMIR (1:1)
+Worksheet written: 	Full escrit: 
+ (exports folder). Print it at 100 %.	 (carpeta exports). Imprimeix-lo al 100 %.
+ (.jef .dst .svg .png, and a worksheet to print at 100 %) to the exports folder	 (.jef .dst .svg .png, i un full per imprimir al 100 %) a la carpeta exports
+Print at 100 % (actual size). The 1 cm squares must measure 1 cm.	Imprimeix al 100 % (mida real). Els quadrats d'1 cm han de fer 1 cm.
+Thread order	Ordre dels fils
+Stitch type of the fills	Tipus de punt dels emplenats
+Stitch type of this layer's fills	Tipus de punt dels emplenats d'aquesta capa
+Stitch type of the selected shapes	Tipus de punt de les formes seleccionades
+Lines (strokes) sewn as	Línies (contorns) cosides com a
+Tatami	Tatami
+Contour	Contorn
+Cross stitch	Punt de creu
+Hatch	Tramat
+Cross-hatch	Tramat creuat
+Concentric	Concèntric
+Flow	Flux
+Scribble	Gargot
+Meander	Meandre
+Curve	Corba
+Strokes	Traços
+Loose strokes	Traços solts
+Satin	Satí
+Motifs	Motius
+Auto	Auto
+Running	Punt recte
+Ripple	Ones
+Satin bars (one thread)	Barres de satí (un fil)
+Satin bars (CMYK, four threads)	Barres de satí (CMYK, quatre fils)
+Satin bar pitch (mm)	Separació de les barres (mm)
+Satin bar angle (deg)	Angle de les barres (graus)
+Appliqué (a fabric patch instead of stitches)	Aplicació (un tros de tela en lloc de puntades)
+Appliqué cover satin width (mm)	Amplada del satí de la vora (mm)
+Floral vine (stems, leaves, flowers)	Enfiladissa floral (tiges, fulles, flors)
+Floral	Floral
+Leaf length (mm)	Llargada de la fulla (mm)
+Leaf spacing along the stem (mm)	Separació entre fulles (mm)
+Flowers (% of branches)	Flors (% de les branques)
+Stem wave (mm)	Ondulació de la tija (mm)
+Overlap between hoopings (mm)	Solapament entre bastidors (mm)
+appliqué: 	aplicació: 
+placement	col·locació
+tack-down	fixació
+cover	vora
+Larger than the hoop: it can be sewn in 	Més gran que el bastidor: es pot cosir en 
+ hoopings (dashed on the preview).	 bastidors (en línia discontínua a la vista).
+SPLIT INTO HOOPINGS AND EXPORT	DIVIDEIX EN BASTIDORS I EXPORTA
+PRINT & STITCH: BACKGROUND TO PRINT	IMPRIMIR I BRODAR: FONS PER IMPRIMIR
+hooping 	bastidor 
+The design fits the hoop: no need to split it.	El disseny hi cap al bastidor: no cal dividir-lo.
+Design in 	Disseny en 
+ hoopings (	 bastidors (
+), overlapping 	), amb un solapament de 
+Each part starts with registration crosses in a light basting thread.	Cada part comença amb creus de referència amb un fil d'embastar clar.
+Part 1: hoop the fabric, sew. Next parts: re-hoop so that the new crosses fall on the crosses already sewn, then sew.	Part 1: posa la roba al bastidor i cus. Parts següents: torna a posar el bastidor de manera que les creus noves caiguin sobre les ja cosides, i cus.
+Remove the basting crosses at the end.	Treu les creus d'embastar al final.
+An object is larger than one hooping; part 	Un objecte és més gran que un bastidor; la part 
+ may leave its hoop.	 pot sortir del seu bastidor.
+Part 	Part 
+ objects, centre at 	 objectes, centre a 
+ mm from the design centre.	 mm del centre del disseny.
+Written 	S'han escrit 
+ hoopings: 	 bastidors: 
+.jef (and steps .txt) in the exports folder	.jef (i els passos en .txt) a la carpeta exports
+Background to print: 	Fons per imprimir: 
+ and .svg (real size) in the exports folder. Print it on fabric at 100 %, hoop it centred on the cross, then embroider.	 i .svg (mida real) a la carpeta exports. Imprimeix-lo sobre roba al 100 %, posa'l al bastidor centrat a la creu, i broda.
+Interface size (text and buttons)	Mida de la interfície (text i botons)
+The screen is too small for that size: the window fills it. Resize the window by dragging its corner.	La pantalla és massa petita per a aquesta mida: la finestra l'omple. Pots canviar la mida de la finestra arrossegant-ne la cantonada.
+Interface size: 	Mida de la interfície: 
+Shiny satin	Satí brillant
+Dense tatami	Tatami dens
+Flowing rows	Files que flueixen
+Pencil sketch	Esbós a llapis
+Engraving	Gravat
+Woodcut	Xilografia
+Stipple	Puntejat
+Plotter	Plotter
+Confetti	Confeti
+Garden	Jardí
+Quilted	Encoixinat
+Style: 	Estil: 
+Quick styles (several settings at once)	Estils ràpids (diversos ajustos alhora)
+Stitch type	Tipus de punt
+Thread	Fil
+Styles	Estils
+Copy the style of another shape	Copia l'estil d'una altra forma
+Delete	Esborra
+Click the shape whose style you want to copy (Esc: cancel)	Clica la forma de la qual vols copiar l'estil (Esc: cancel·la)
+No shape there: nothing copied	No hi ha cap forma: no s'ha copiat res
+Style copied to 	Estil copiat a 
+Nothing to copy	No hi ha res per copiar
+Stitch type on the shapes	Tipus de punt sobre les formes
+Try a stitch type by resting the mouse on it	Prova un tipus de punt deixant-hi el ratolí a sobre
+SELECT  ▾	SELECCIONA  ▾
+All shapes	Totes les formes
+Only filled shapes	Només les formes plenes
+Only lines without fill	Només les línies sense emplenat
+Shapes with a gradient	Formes amb degradat
+Invert the selection	Inverteix la selecció
+Select: 	Selecciona: 
+Keep under the shape above (mm)	Deixa sota la forma de sobre (mm)
+Hide lines under shapes above	Amaga les línies sota formes de sobre
+Calculating...	Calculant...
+Loading 	Carregant 
+Geometry engine	Motor de geometria
+Java (exact, slower)	Java (exacte, més lent)
+Clipper2 (faster)	Clipper2 (més ràpid)
+E-stitch (blanket) is an edge stitch: it is used on satin lines. Satin fills are sewn as normal satin; the carved styles work on them.	L'E-stitch (punt de manta) és un punt de vora: s'aplica a les línies de satí. Els emplenats de satí es cusen com a satí normal; els estils tallats sí que hi funcionen.
+hidden from the view (still sewn). Shift+H shows everything.	amagades a la vista (es continuen cosint). Maj+H ho mostra tot.
+Only the selection is shown (the rest is still sewn). Shift+H shows everything.	Només es mostra la selecció (la resta es continua cosint). Maj+H ho mostra tot.
+Everything is shown	Es mostra tot
+hidden from the view (still sewn)	amagades a la vista (es continuen cosint)
+SHOW EVERYTHING	MOSTRA-HO TOT
+Hide from the view	Amaga a la vista
+Show only the selection	Mostra només la selecció
+Show everything	Mostra-ho tot
+Background colour	Color del fons
+Common backgrounds. Or pick any colour below:	Fons habituals. O tria qualsevol color a sota:
+Studio dark	Estudi fosc
+Black	Negre
+Dark grey	Gris fosc
+Mid grey	Gris mitjà
+Light grey	Gris clar
+Very light grey	Gris molt clar
+White	Blanc
+Warm grey	Gris càlid
+Navy	Blau marí
+Deep green	Verd fosc
+Pages: 	Pàgines: 
+Settings of this stitch type	Ajustos d'aquest tipus de punt
+Lines (strokes)	Línies (contorns)
+Thread and sewing order	Fil i ordre de cosit
+Whole design	Tot el disseny
+All satin settings	Tots els ajustos de satí
+All hatch settings	Tots els ajustos de tramat
+All fill settings	Tots els ajustos d'emplenat
+All line settings	Tots els ajustos de línia
+Threads and colours	Fils i colors
+NEXT: PREPARE THE STITCHES (ALL IN ONE PAGE)	SEGÜENT: PREPARA LES PUNTADES (TOT EN UNA PÀGINA)
+simplified 	simplificat 
+ stitches fewer (	 puntades menys (
+ (set it to 0 once to compare)	 (posa-ho a 0 un cop per comparar)
+JEF file read back: every needle point as planned	Fitxer JEF rellegit: cada puntada com estava prevista
+DST file read back: every needle point as planned	Fitxer DST rellegit: cada puntada com estava prevista
+JEF file differs from the plan: 	El fitxer JEF no coincideix amb el pla: 
+DST file differs from the plan: 	El fitxer DST no coincideix amb el pla: 
+The JEF file could not be read	No s'ha pogut llegir el fitxer JEF
+stitches and moves (the machine takes up to	puntades i desplaçaments (la màquina n'accepta fins a
+Every needle point is inside the sewing field of the hoop	Totes les puntades són dins del camp de cosit del bastidor
+needle points outside the sewing field of the hoop	puntades fora del camp de cosit del bastidor
+Longest stitch	Puntada més llarga
+limit	límit
+stitches shorter than 0.3 mm (many of them can break the thread)	puntades de menys de 0,3 mm (si n'hi ha moltes, el fil es pot trencar)
+Hoop code in the JEF	Codi de bastidor al JEF
+threads, in the order of the report	fils, en l'ordre de l'informe
+Copy the .jef to the top folder of a USB stick of 16 GB or less (FAT32). If the machine refuses the .jef, use the .dst.	Copia el .jef a la carpeta principal d'un llapis USB de 16 GB o menys (FAT32). Si la màquina no accepta el .jef, fes servir el .dst.
+Not yet confirmed on a real machine: sew a small test first.	Encara no s'ha provat en una màquina de veritat: cus primer una prova petita.
+JEF has no code for the 140 x 140 hoop: the file says 140 x 200, and the machine may ask for that hoop. The .dst has no hoop code.	El JEF no té codi per al bastidor de 140 x 140: el fitxer diu 140 x 200, i la màquina pot demanar aquest bastidor. El .dst no porta codi de bastidor.
+Machine check: everything OK	Comprovació per a la màquina: tot correcte
+Machine check: look at the lines marked !	Comprovació per a la màquina: mira les línies marcades amb !
+Click anywhere to close	Clica a qualsevol lloc per tancar
+(as Janome's own software writes for the 200 x 360 hoop; not yet tried on this machine: if it refuses the .jef, use the .dst)	(com l'escriu el programa de Janome per al bastidor de 200 x 360; encara no s'ha provat en aquesta màquina: si no accepta el .jef, fes servir el .dst)
+Copy the .jef to the top folder of a USB stick of 16 GB or less (FAT32); if the machine does not list it, try the folder the machine makes when it formats the stick. If it refuses the .jef, use the .dst.	Copia el .jef a la carpeta principal d'un llapis USB de 16 GB o menys (FAT32); si la màquina no el mostra, prova la carpeta que crea la màquina quan formata el llapis. Si no accepta el .jef, fes servir el .dst.
+Machine check: the files are consistent and within the machine's limits	Comprovació per a la màquina: els fitxers són coherents i dins dels límits de la màquina
+ mm from the design centre; 	 mm del centre del disseny; 
+ of sewing, plus re-hooping.	 de brodat, més el temps de tornar a embastar.
+ parts (	 parts (
+ parts of the tapestry to the exports folder: 	 parts del tapís a la carpeta exports: 
+ parts, each with its .jef, .dst and worksheet; a map and the steps (.txt)	 parts, cadascuna amb el seu .jef, .dst i full de treball; un mapa i els passos (.txt)
+) of the hoop 	) del bastidor 
+, plus about 10 min to re-hoop each	, més uns 10 min per tornar a embastar cadascuna
+Afterwards join the panels right sides together along those lines, and remove the basting.	Després uneix els plafons pel dret, al llarg d'aquestes línies, i treu l'embastat.
+Basting thread: a light thread, or water-soluble thread, since some crosses end up under the embroidery.	Fil d'embastar: un fil clar, o fil soluble en aigua, perquè algunes creus queden sota el brodat.
+Before the whole tapestry, sew the first two parts as a test, and check the seam.	Abans de fer tot el tapís, cus les dues primeres parts com a prova i revisa la costura.
+EXPORT ALL PARTS (.jef .dst, map, worksheets, steps)	EXPORTA TOTES LES PARTS (.jef .dst, mapa, fulls de treball, passos)
+Each panel starts by sewing its seam line in basting thread; the embroidery reaches a little past it.	Cada plafó comença cosint la seva línia de costura amb fil d'embastar; el brodat la passa una mica.
+Every part ends with crosses (in basting thread) where the next parts will go. Every part after the first starts with the same crosses: hoop so that the printed crosses of its worksheet fall on the sewn ones, move the design with the machine's position keys until the needle falls on the centre of the first cross, sew the crosses, check they fall on the old ones (the machine stops), then go on.	Cada part acaba amb creus (de fil d'embastar) on aniran les parts següents. Cada part, a partir de la segona, comença amb les mateixes creus: embasta de manera que les creus impreses al seu full de treball caiguin sobre les cosides, mou el disseny amb les tecles de posició de la màquina fins que l'agulla caigui al centre de la primera creu, cus les creus, comprova que cauen sobre les antigues (la màquina s'atura) i continua.
+Fitting to the tapestry size works on SVG drawings and compositions; this design keeps its size.	L'ajust a la mida del tapís funciona amb dibuixos SVG i composicions; aquest disseny manté la seva mida.
+For a piece larger than the hoop: the design is cut into hoop-sized parts, sewn one after another, lined up with registration crosses (or sewn as separate panels).	Per a una peça més gran que el bastidor: el disseny es talla en parts de la mida del bastidor, que es cusen una darrere l'altra, alineades amb creus de registre (o com a plafons separats).
+Map: 	Mapa: 
+Not yet confirmed on a real machine: sew the first two parts as a test.	Encara no s'ha provat en una màquina de veritat: cus les dues primeres parts com a prova.
+Nothing to sew	No hi ha res a cosir
+On the preview: the hoopings dashed, the seams in orange, and the sewing order. Choose a bigger hoop (6 SEW > MACHINE) for fewer parts.	A la vista: les bastidades amb línia discontínua, les costures en taronja i l'ordre de cosit. Tria un bastidor més gran (6 BRODA > MÀQUINA) per tenir menys parts.
+One cloth, re-hooped part by part. Use a firm stabiliser all over (or float the cloth on an adhesive one), and the same tension every time.	Una sola tela, embastada part per part. Fes servir un estabilitzador ferm a tot arreu (o posa la tela sobre un d'adhesiu), i la mateixa tensió cada vegada.
+Part	Part
+Separate panels: cut one piece of cloth per part, at least the hoop's size plus a margin.	Plafons separats: talla un tros de tela per part, com a mínim de la mida del bastidor més un marge.
+Size 	Mida 
+Tapestry in 	Tapís en 
+Tapestry: 	Tapís: 
+about 	uns 
+hoop 	bastidor 
+hoop centre at 	centre del bastidor a 
+registration (basting)	registre (embastar)
+tapestry: 	tapís: 
+threads (in the order of the worksheet)	fils (en l'ordre del full de treball)
+SEW IT AS A TAPESTRY IN PARTS  >	COS-HO COM UN TAPÍS PER PARTS  >
+ turned 90 degrees	 girat 90 graus
+The hoop is turned 90 degrees: hoop the cloth turned a quarter turn clockwise, with the top of the design towards the right side of the hoop. The worksheets show each part as it sits in the hoop.	El bastidor està girat 90 graus: embasta la tela girada un quart de volta en el sentit de les agulles del rellotge, amb la part de dalt del disseny cap al costat dret del bastidor. Els fulls de treball mostren cada part tal com queda dins el bastidor.
+ON: THE PIECE IS SEWN IN PARTS  (click to turn off)	ACTIVAT: LA PEÇA ES CUS PER PARTS  (clica per desactivar)
+TURN ON: SEW A PIECE LARGER THAN THE HOOP, IN PARTS	ACTIVA: COS UNA PEÇA MÉS GRAN QUE EL BASTIDOR, PER PARTS
+A tapestry is cut into parts as big as the hoop. Each part is sewn in its turn: on one cloth that is hooped again for every part, lined up with registration crosses, or on separate panels that are sewn together afterwards. Turning it on does not change your design: then give it the size you want.	Un tapís es talla en parts tan grans com el bastidor. Cada part es cus quan li toca: sobre una sola tela que s'embasta de nou per a cada part, alineada amb creus de registre, o en plafons separats que després es cusen entre ells. Activar-ho no canvia el teu disseny: després dona-li la mida que vulguis.
+Now: 	Ara: 
+it fits in one hooping.	cap en una sola bastidada.
+ parts with this hoop.	 parts amb aquest bastidor.
+Size of the piece	Mida de la peça
+Hoop	Bastidor
+Each part up to 	Cada part fins a 
+ (hoop turned 90 degrees)	 (bastidor girat 90 graus)
+How the parts are joined	Com s'uneixen les parts
+One cloth	Una sola tela
+One piece of cloth, hooped again for every part. Registration crosses on the seams line the parts up.	Un sol tros de tela, que s'embasta de nou per a cada part. Les creus de registre a les costures alineen les parts.
+Separate panels	Plafons separats
+Each part on its own cloth; you sew the panels together afterwards along a sewn line.	Cada part en una tela pròpia; després cuses els plafons entre ells seguint una línia cosida.
+Seams between the parts	Costures entre les parts
+Order and shrinking	Ordre i encongiment
+Result	Resultat
+On the preview: the hoopings dashed, the seams in orange, and the sewing order.	A la vista: les bastidades amb línia discontínua, les costures en taronja i l'ordre de cosit.
+How to sew it: part 1 first. Every next part starts with crosses that must fall on the ones already sewn (its worksheet shows where); the machine stops after them so you can check. Sew the first two parts as a test.	Com cosir-ho: primer la part 1. Cada part següent comença amb creus que han de caure sobre les ja cosides (el seu full de treball mostra on); la màquina s'atura després perquè ho comprovis. Cus les dues primeres parts com a prova.
+How to sew it: one piece of cloth per part. Each panel starts with its seam line in basting thread; join the panels along those lines afterwards.	Com cosir-ho: un tros de tela per part. Cada plafó comença amb la seva línia de costura en fil d'embastar; després uneix els plafons seguint aquestes línies.
+Notes of this project: what it is, how it was made, what to try. They are saved with the project.	Notes d'aquest projecte: què és, com s'ha fet, què provar. Es desen amb el projecte.
+Click here to write notes.	Clica aquí per escriure notes.
+Enter: new line   Cmd+V: paste   Esc or a click outside: done	Retorn: línia nova   Cmd+V: enganxa   Esc o un clic fora: fet
+It has notes: 1 DESIGN > NOTES	Té notes: 1 DISSENY > NOTES
+No examples folder	No hi ha la carpeta d'exemples
+You have unsaved changes: SAVE them first, or choose the example again to open it anyway.	Tens canvis sense desar: DESA'ls primer, o torna a triar l'exemple per obrir-lo igualment.
+Swatch sheet	Mostrari
+Lettering	Lletres
+Turning satin	Satí amb guies
+Font family	Família tipogràfica
+Sans serif	Pal sec
+Serif	Amb serifa
+Monospaced	Monoespaiada
+Bold letters	Negreta
+Baseline curve (mm)	Curvatura de la línia de base (mm)
+Herringbone	Punt d'espiga
+Feather stitch	Punt de ploma
+Double running	Punt recte doble
+Radial fan	Ventall radial
+Repeating tile	Mòdul repetit
+Guided hatch	Tramat amb guia
+Tatami pattern	Patró de tatami
+Standard	Estàndard
+Chevron	Ziga-zaga
+Basket weave	Esterilla
+Broken twill	Sarja trencada
+Guide curve	Corba guia
+Fan sweep (deg)	Obertura del ventall (graus)
+Open centre (mm)	Radi central buit (mm)
+Repeat unit	Mòdul de repetició
+Diamond	Rombe
+Steps	Esglaons
+Knot	Nus
+Captured outline	Contorn capturat
+Repeat width (mm)	Amplada del mòdul (mm)
+Alternate row offset (%)	Desplaçament de files alternes (%)
+Mirror alternate tiles	Reflecteix els mòduls alterns
+Centre x (%)	Centre x (%)
+Centre y (%)	Centre y (%)
+Fan	Ventall
+Repeat	Repetició
+Guide	Guia
+Edit text	Edita el text
+Drag the paired dots on the canvas to shape the satin.	Arrossega les parelles de punts del llenç per donar forma al satí.
+Reset rails	Restableix les guies
+Columns vary spacing by −20%, 0%, +20%. Rows turn by −30°, 0°, +30°.	Les columnes varien l'espaiat −20%, 0%, +20%. Les files giren −30°, 0°, +30°.
+Previous option	Opció anterior
+Value outside range	Valor fora de rang
+Reset to default	Restableix el valor inicial
+Reset to inherited value	Recupera el valor heretat
+Enter exact value…	Introdueix el valor exacte…
+Compare with current fill…	Compara amb l'emplenat actual…
+Remove from favourites	Treu dels preferits
+Add to favourites	Afegeix als preferits
+Apply to target	Aplica
+Edit layer	Edita la capa
+Select layer shapes	Selecciona les formes de la capa
+Show layer	Mostra la capa
+Hide in preview only	Amaga només a la vista
+Exclude from sewing	Exclou del brodat
+Include in sewing	Inclou al brodat
+Reset layer settings	Restableix els ajustos de la capa
+Select shapes	Selecciona les formes
+Swap sewing order	Inverteix l'ordre de brodat
+Fade to fabric	Esvaeix cap al teixit
+Reset gradient	Restableix el degradat
+Play from here	Reprodueix des d'aquí
+Inspect sources	Inspecciona les formes originals
+Show jumps	Mostra els salts
+Recover last autosave	Recupera el darrer desament automàtic
+Open page	Obre la pàgina
+Machine check	Comprovació de màquina
+Return to view	Torna a la vista anterior
+Zoom to densest point	Amplia el punt més dens
+Full report…	Informe complet…
+Choose a destination outside Examples	Tria una destinació fora dels exemples
+Save failed	No s'ha pogut desar
+Wait for the preview to finish	Espera que acabi la previsualització
+Discard changes	Descarta els canvis
+Cancel	Cancel·la
+Save your changes before continuing?	Vols desar els canvis abans de continuar?
+File already exists	El fitxer ja existeix
+Examples	Exemples
+Open a copy to experiment	Obre una còpia per experimentar
+Close	Tanca
+Layer	Capa
+Style name	Nom de l'estil
+Replace saved style?	Vols substituir l'estil desat?
+Style saved	Estil desat
+Save a style first	Desa un estil primer
+Apply saved style	Aplica un estil desat
+Copy stitch style	Copia l'estil de punt
+Style copied	Estil copiat
+Paste stitch style	Enganxa l'estil de punt
+Save stitch style…	Desa l'estil de punt…
+Apply saved style…	Aplica un estil desat…
+All in one	Tot en un
+Zoom to selection	Amplia la selecció
+Current	Actual
+Apply this fill?	Vols aplicar aquest emplenat?
+Capture as repeat motif	Captura com a motiu de repetició
+Fit view	Ajusta la vista
+Measure	Mesura
+Hoop and placement	Bastidor i posició
+Selection…	Selecció…
+Help…	Ajuda…
+Inactive	Inactiu
+Choose a simpler motif	Tria un motiu més senzill
+Motif captured	Motiu capturat
+Too many machine moves	Massa moviments de màquina
+dense	densos
+Guide height 1 (mm)	Alçada guia 1 (mm)
+Guide height 2 (mm)	Alçada guia 2 (mm)
+Guide height 3 (mm)	Alçada guia 3 (mm)
+Guide height 4 (mm)	Alçada guia 4 (mm)
+Guide height 5 (mm)	Alçada guia 5 (mm)
+All	Tots
+Solid	Sòlids
+Open lines	Línies
+Texture	Textura
+Shading	Ombrejat
+Right-click a fill to add it to favourites.	Fes clic dret en un emplenat per afegir-lo als preferits.
+Styles  ›	Estils  ›
+Zoom to panel	Amplia el panell
+colour blocks	blocs de color
+trims	talls
+jumps	salts
+Collect project with artwork…	Desa una còpia amb els originals…
+Choose a new folder name	Tria un nom de carpeta nou
+Locate missing artwork	Localitza el fitxer que falta
+Go to command…	Ves a una ordre…
+Command number	Número d’ordre
+Play this colour only	Reprodueix només aquest color
+More settings  ›	Més ajustos  ›
+part	part
+Recover the autosave of the previous session	Recupera la còpia automàtica de la sessió anterior

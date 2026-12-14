@@ -1,0 +1,8 @@
+# files the app writes while you work (not part of the program)
+exports/
+recovery/
+prefs.json
+*.tmp
+.stitchlab-*
+# macOS
+.DS_Store

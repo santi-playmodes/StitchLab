@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Like the pen-plotter study: a square fading white to black, a circle fading black to white. -->
+<svg xmlns="http://www.w3.org/2000/svg" width="140mm" height="140mm" viewBox="0 0 140 140">
+  <defs>
+    <linearGradient id="down" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#000000"/></linearGradient>
+    <linearGradient id="up" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#000000"/><stop offset="1" stop-color="#ffffff"/></linearGradient>
+  </defs>
+  <rect x="10" y="10" width="120" height="120" fill="url(#down)"/>
+  <circle cx="70" cy="70" r="36" fill="url(#up)"/>
+</svg>

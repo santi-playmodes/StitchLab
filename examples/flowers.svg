@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Stitch Lab example: three flowers on stems, for long & short shading, fur, line styles and tapestries. -->
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" width="180mm" height="180mm" viewBox="0 0 180 180">
+  <g inkscape:groupmode="layer" inkscape:label="Leaves">
+    <path fill="#5fa83a" transform="translate(40,100) rotate(-35)" d="M0,0 C7,-8 8,-22 0,-34 C-8,-22 -7,-8 0,0Z"/>
+    <path fill="#5fa83a" transform="translate(110,110) rotate(30)" d="M0,0 C7,-8 8,-22 0,-34 C-8,-22 -7,-8 0,0Z"/>
+    <path fill="#5fa83a" transform="translate(95,160) rotate(-25)" d="M0,0 C7,-8 8,-22 0,-34 C-8,-22 -7,-8 0,0Z"/>
+    <path fill="#5fa83a" transform="translate(150,140) rotate(35)" d="M0,0 C7,-8 8,-22 0,-34 C-8,-22 -7,-8 0,0Z"/>
+  </g>
+  <g inkscape:groupmode="layer" inkscape:label="Stems">
+    <path fill="none" stroke="#3f8a2a" stroke-width="1.2" d="M52,56 C46,113.0 54,123.0 48,178"/>
+    <path fill="none" stroke="#3f8a2a" stroke-width="1.2" d="M128,70 C122,120.0 124,130.0 118,178"/>
+    <path fill="none" stroke="#3f8a2a" stroke-width="1.2" d="M72,136 C66,153.0 86,163.0 80,178"/>
+  </g>
+  <g inkscape:groupmode="layer" inkscape:label="Petals">
+    <path fill="#f2a487" transform="translate(52,48) rotate(0.0)" d="M-3,-8 L3,-8 C6,-16 5,-26 0,-33 C-5,-26 -6,-16 -3,-8Z"/>
+    <path fill="#f2a487" transform="translate(52,48) rotate(25.7)" d="M-3,-8 L3,-8 C6,-16 5,-26 0,-33 C-5,-26 -6,-16 -3,-8Z"/>
+    <path fill="#f2a487" transform="translate(52,48) rotate(51.4)" d="M-3,-8 L3,-8 C6,-16 5,-26 0,-33 C-5,-26 -6,-16 -3,-8Z"/>
+    <path fill="#f2a487" transform="translate(52,48) rotate(77.1)" d="M-3,-8 L3,-8 C6,-16 5,-26 0,-33 C-5,-26 -6,-16 -3,-8Z"/>
+    <path fill="#f2a487" transform="translate(52,48) rotate(102.9)" d="M-3,-8 L3,-8 C6,-16 5,-26 0,-33 C-5,-26 -6,-16 -3,-8Z"/>
+    <path fill="#f2a487" transform="translate(52,48) rotate(128.6)" d="M-3,-8 L3,-8 C6,-16 5,-26 0,-33 C-5,-26 -6,-16 -3,-8Z"/>
+    <path fill="#f2a487" transform="translate(52,48) rotate(154.3)" d="M-3,-8 L3,-8 C6,-16 5,-26 0,-33 C-5,-26 -6,-16 -3,-8Z"/>
+    <path fill="#f2a487" transform="translate(52,48) rotate(180.0)" d="M-3,-8 L3,-8 C6,-16 5,-26 0,-33 C-5,-26 -6,-16 -3,-8Z"/>
+    <path fill="#f2a487" transform="translate(52,48) rotate(205.7)" d="M-3,-8 L3,-8 C6,-16 5,-26 0,-33 C-5,-26 -6,-16 -3,-8Z"/>
+    <path fill="#f2a487" transform="translate(52,48) rotate(231.4)" d="M-3,-8 L3,-8 C6,-16 5,-26 0,-33 C-5,-26 -6,-16 -3,-8Z"/>
+    <path fill="#f2a487" transform="translate(52,48) rotate(257.1)" d="M-3,-8 L3,-8 C6,-16 5,-26 0,-33 C-5,-26 -6,-16 -3,-8Z"/>
+    <path fill="#f2a487" transform="translate(52,48) rotate(282.9)" d="M-3,-8 L3,-8 C6,-16 5,-26 0,-33 C-5,-26 -6,-16 -3,-8Z"/>
+    <path fill="#f2a487" transform="translate(52,48) rotate(308.6)" d="M-3,-8 L3,-8 C6,-16 5,-26 0,-33 C-5,-26 -6,-16 -3,-8Z"/>
+    <path fill="#f2a487" transform="translate(52,48) rotate(334.3)" d="M-3,-8 L3,-8 C6,-16 5,-26 0,-33 C-5,-26 -6,-16 -3,-8Z"/>
+    <path fill="#f2a487" transform="translate(128,62) rotate(10.0)" d="M-3,-8 L3,-8 C6,-16 5,-26 0,-33 C-5,-26 -6,-16 -3,-8Z"/>
+    <path fill="#f2a487" transform="translate(128,62) rotate(40.0)" d="M-3,-8 L3,-8 C6,-16 5,-26 0,-33 C-5,-26 -6,-16 -3,-8Z"/>
+    <path fill="#f2a487" transform="translate(128,62) rotate(70.0)" d="M-3,-8 L3,-8 C6,-16 5,-26 0,-33 C-5,-26 -6,-16 -3,-8Z"/>
+    <path fill="#f2a487" transform="translate(128,62) rotate(100.0)" d="M-3,-8 L3,-8 C6,-16 5,-26 0,-33 C-5,-26 -6,-16 -3,-8Z"/>
+    <path fill="#f2a487" transform="translate(128,62) rotate(130.0)" d="M-3,-8 L3,-8 C6,-16 5,-26 0,-33 C-5,-26 -6,-16 -3,-8Z"/>
+    <path fill="#f2a487" transform="translate(128,62) rotate(160.0)" d="M-3,-8 L3,-8 C6,-16 5,-26 0,-33 C-5,-26 -6,-16 -3,-8Z"/>
+    <path fill="#f2a487" transform="translate(128,62) rotate(190.0)" d="M-3,-8 L3,-8 C6,-16 5,-26 0,-33 C-5,-26 -6,-16 -3,-8Z"/>
+    <path fill="#f2a487" transform="translate(128,62) rotate(220.0)" d="M-3,-8 L3,-8 C6,-16 5,-26 0,-33 C-5,-26 -6,-16 -3,-8Z"/>
+    <path fill="#f2a487" transform="translate(128,62) rotate(250.0)" d="M-3,-8 L3,-8 C6,-16 5,-26 0,-33 C-5,-26 -6,-16 -3,-8Z"/>
+    <path fill="#f2a487" transform="translate(128,62) rotate(280.0)" d="M-3,-8 L3,-8 C6,-16 5,-26 0,-33 C-5,-26 -6,-16 -3,-8Z"/>
+    <path fill="#f2a487" transform="translate(128,62) rotate(310.0)" d="M-3,-8 L3,-8 C6,-16 5,-26 0,-33 C-5,-26 -6,-16 -3,-8Z"/>
+    <path fill="#f2a487" transform="translate(128,62) rotate(340.0)" d="M-3,-8 L3,-8 C6,-16 5,-26 0,-33 C-5,-26 -6,-16 -3,-8Z"/>
+    <path fill="#f2a487" transform="translate(72,128) rotate(5.0)" d="M-3,-8 L3,-8 C6,-16 5,-26 0,-33 C-5,-26 -6,-16 -3,-8Z"/>
+    <path fill="#f2a487" transform="translate(72,128) rotate(32.7)" d="M-3,-8 L3,-8 C6,-16 5,-26 0,-33 C-5,-26 -6,-16 -3,-8Z"/>
+    <path fill="#f2a487" transform="translate(72,128) rotate(60.4)" d="M-3,-8 L3,-8 C6,-16 5,-26 0,-33 C-5,-26 -6,-16 -3,-8Z"/>
+    <path fill="#f2a487" transform="translate(72,128) rotate(88.1)" d="M-3,-8 L3,-8 C6,-16 5,-26 0,-33 C-5,-26 -6,-16 -3,-8Z"/>
+    <path fill="#f2a487" transform="translate(72,128) rotate(115.8)" d="M-3,-8 L3,-8 C6,-16 5,-26 0,-33 C-5,-26 -6,-16 -3,-8Z"/>
+    <path fill="#f2a487" transform="translate(72,128) rotate(143.5)" d="M-3,-8 L3,-8 C6,-16 5,-26 0,-33 C-5,-26 -6,-16 -3,-8Z"/>
+    <path fill="#f2a487" transform="translate(72,128) rotate(171.2)" d="M-3,-8 L3,-8 C6,-16 5,-26 0,-33 C-5,-26 -6,-16 -3,-8Z"/>
+    <path fill="#f2a487" transform="translate(72,128) rotate(198.8)" d="M-3,-8 L3,-8 C6,-16 5,-26 0,-33 C-5,-26 -6,-16 -3,-8Z"/>
+    <path fill="#f2a487" transform="translate(72,128) rotate(226.5)" d="M-3,-8 L3,-8 C6,-16 5,-26 0,-33 C-5,-26 -6,-16 -3,-8Z"/>
+    <path fill="#f2a487" transform="translate(72,128) rotate(254.2)" d="M-3,-8 L3,-8 C6,-16 5,-26 0,-33 C-5,-26 -6,-16 -3,-8Z"/>
+    <path fill="#f2a487" transform="translate(72,128) rotate(281.9)" d="M-3,-8 L3,-8 C6,-16 5,-26 0,-33 C-5,-26 -6,-16 -3,-8Z"/>
+    <path fill="#f2a487" transform="translate(72,128) rotate(309.6)" d="M-3,-8 L3,-8 C6,-16 5,-26 0,-33 C-5,-26 -6,-16 -3,-8Z"/>
+    <path fill="#f2a487" transform="translate(72,128) rotate(337.3)" d="M-3,-8 L3,-8 C6,-16 5,-26 0,-33 C-5,-26 -6,-16 -3,-8Z"/>
+  </g>
+  <g inkscape:groupmode="layer" inkscape:label="Centres">
+    <circle fill="#b3135c" cx="52" cy="48" r="8.5"/>
+    <circle fill="#b3135c" cx="128" cy="62" r="8.5"/>
+    <circle fill="#b3135c" cx="72" cy="128" r="8.5"/>
+  </g>
+</svg>

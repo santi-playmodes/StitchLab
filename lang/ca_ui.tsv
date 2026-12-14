@@ -1,0 +1,408 @@
+Generator	Generador
+Sampler	Mostrari
+Ribbons	Cintes
+Blend field	Camp de barreja
+Rings	Anells
+SVG file	Fitxer SVG
+Hatch study	Estudi de tramat
+Tartan	Tartà
+Automata sampler	Mostrari d'autòmats
+Curves	Corbes
+Lace	Punta
+Image	Imatge
+Composition	Composició
+Seed	Llavor
+Count	Quantitat
+Size (mm)	Mida (mm)
+Column width (mm)	Amplada de columna (mm)
+Variation	Variació
+Recipe	Recepta
+Pattern landscape	Paisatge de patrons
+Collage	Collage
+Medallion	Medalló
+Colours	Colors
+Woodblock	Xilografia
+Faded textile	Tèxtil esvaït
+Night garden	Jardí nocturn
+Ink and gold	Tinta i or
+Height / width	Alçada / amplada
+Tartan sett	Patró del tartà
+Red classic	Vermell clàssic
+Green and navy	Verd i blau marí
+Gingham	Vichy
+Bright madras	Madràs vistós
+Stripe unit (mm)	Unitat de franja (mm)
+Thread line spacing (mm)	Separació de línies de fil (mm)
+Automaton	Autòmat
+Elementary rule	Regla elemental
+XOR pattern	Patró XOR
+Game of Life	Joc de la Vida
+Rule number	Número de regla
+Cell size (mm)	Mida de cel·la (mm)
+Curve	Corba
+Hilbert	Hilbert
+Koch snowflake	Floc de Koch
+Dragon	Drac
+Gosper	Gosper
+Sierpinski arrowhead	Fletxa de Sierpinski
+Plant	Planta
+Depth	Profunditat
+Sewn as	Cosit com a
+Running stitch	Punt recte
+Triple stitch	Punt triple
+Satin	Satí
+Lace cells	Cel·les de punta
+Lace net	Xarxa de punta
+Voronoi	Voronoi
+Hexagons	Hexàgons
+Image as	Imatge com a
+Engraving lines	Línies de gravat
+Flow lines	Línies de flux
+Colour regions	Regions de color
+String art	Art amb fils
+Scatter strokes	Traços dispersos
+Contrast	Contrast
+Light thread on dark fabric	Fil clar sobre teixit fosc
+Threads (colour regions)	Fils (regions de color)
+Region detail (mm)	Detall de regió (mm)
+Pins (string art)	Claus (art amb fils)
+Lines (string art)	Línies (art amb fils)
+Line strength (string art)	Força de línia (art amb fils)
+Palette	Paleta
+Teal / rust / bone	Turquesa / rovell / os
+Indigo / gold / ivory	Indi / or / ivori
+Plum / rose / grey	Pruna / rosa / gris
+Ink / bone / red	Tinta / os / vermell
+Scale (%)	Escala (%)
+Stretch width (%)	Estirar amplada (%)
+Stretch height (%)	Estirar alçada (%)
+Rotate (deg)	Girar (graus)
+Move right (mm)	Moure a la dreta (mm)
+Move down (mm)	Moure avall (mm)
+Mirror	Mirall
+No	No
+Left-right	Esquerra-dreta
+Top-bottom	Dalt-baix
+Size	Mida
+Real size (x scale)	Mida real (x escala)
+Fit to hoop	Ajusta al bastidor
+Units per inch (no real size in file)	Unitats per polzada (fitxer sense mida real)
+Auto (72 for Illustrator)	Auto (72 per a Illustrator)
+96 (Inkscape, CSS)	96 (Inkscape, CSS)
+72 (Illustrator)	72 (Illustrator)
+Thread weight	Gruix del fil
+12 wt (heavy)	12 wt (gruixut)
+30 wt	30 wt
+40 wt (standard)	40 wt (estàndard)
+60 wt (fine)	60 wt (fi)
+Sew filled shapes	Cus les formes plenes
+Sew strokes	Cus els contorns
+Strokes as	Contorns com a
+Auto (by width)	Auto (segons amplada)
+Satin column	Columna de satí
+Ripple (echoed lines)	Ondulació (línies en eco)
+Join running strokes closer than (mm)	Uneix traços rectes a menys de (mm)
+Auto: satin from width (mm)	Auto: satí segons amplada (mm)
+Satin width (0 = from SVG)	Amplada satí (0 = de l'SVG)
+Sewing order	Ordre de cosit
+Keep stacking (overlaps)	Mantén l'apilament (solapaments)
+Group by colour	Agrupa per color
+Cut away fill hidden under shapes above	Retalla l'emplenat tapat per formes de sobre
+Density (% of FILL / SATIN spacing)	Densitat (% separació EMPLENAT / SATÍ)
+Gradient fills use this angle too	Els degradats també usen aquest angle
+Stitch length (mm)	Llargada de puntada (mm)
+Passes	Passades
+Single	Simple
+Triple (bean)	Triple (bean)
+Quintuple	Quíntuple
+Spacing (mm)	Separació (mm)
+Pull comp. per side (mm)	Comp. d'estirada per costat (mm)
+Split stitches over (mm)	Divideix puntades de més de (mm)
+Short stitches on curves	Puntades curtes a les corbes
+Shorten if closer than (mm)	Escurça si és a menys de (mm)
+Short-stitch inset (% width)	Entrada puntada curta (% amplada)
+Underlay: centre walk	Base: passada central
+Underlay: edge walk	Base: passada de vora
+Underlay: zigzag	Base: ziga-zaga
+Random width (+/- %)	Amplada aleatòria (+/- %)
+Random spacing (%)	Separació aleatòria (%)
+Random split position (%)	Punt de divisió aleatori (%)
+Satin style	Estil de satí
+Normal	Normal
+E-stitch (blanket)	Punt E (de manta)
+Carved: diagonal	Esculpit: diagonal
+Carved: chevron	Esculpit: espiga
+Carved: waves	Esculpit: ones
+Pattern spacing (mm)	Separació del patró (mm)
+3D puff (over foam)	Relleu 3D (sobre goma EVA)
+Puff spacing (mm)	Separació del relleu (mm)
+Underlay inset (mm)	Marge de la base (mm)
+Zigzag underlay spacing	Separació base ziga-zaga
+Padding layers	Capes de farciment
+Padding spacing (mm)	Separació farciment (mm)
+Narrowest layer (x width)	Capa més estreta (x amplada)
+Widest layer (x width)	Capa més ampla (x amplada)
+Lengthwise cords	Cordons longitudinals
+Fill type	Tipus d'emplenat
+Tatami rows	Files tatami
+Contour rings	Anells de contorn
+Cross stitch	Punt de creu
+Hatch: parallel	Tramat: paral·lel
+Hatch: cross-hatch	Tramat: creuat
+Hatch: concentric	Tramat: concèntric
+Hatch: spiral	Tramat: espiral
+Hatch: flow field	Tramat: camp de flux
+Hatch: scribble	Tramat: gargot
+Meander (stipple)	Meandre
+Space-filling curve	Corba que omple l'espai
+Scatter strokes: continuous	Traços dispersos: continus
+Scatter strokes: separate	Traços dispersos: separats
+Cross size (mm)	Mida de la creu (mm)
+Cross passes	Passades de la creu
+Row spacing (mm)	Separació de files (mm)
+Row angle (deg)	Angle de les files (graus)
+Stagger cycle (rows)	Cicle de decalatge (files)
+Pull comp. per end (mm)	Comp. d'estirada per extrem (mm)
+Jagged edge range (mm)	Marge de vora irregular (mm)
+Random stitch offset (%)	Desplaçament aleatori de la puntada (%)
+Underlay (cross rows)	Base (files creuades)
+Underlay spacing (mm)	Separació de la base (mm)
+Underlay edge walk	Passada de vora de la base
+Travel inside the shape	Desplaça't per dins la forma
+Echo outlines (trapunto)	Contorns en eco (trapunto)
+Echo outline gap (mm)	Distància del contorn en eco (mm)
+Line spacing (mm)	Separació de línies (mm)
+Thread passes (1 / 3 / 5)	Passades de fil (1 / 3 / 5)
+Cross angle (deg; shading: A to B)	Angle de creu (graus; ombrejat: A a B)
+Cross-hatch line sets	Jocs de línies del tramat creuat
+Line shape	Forma de la línia
+Straight	Recta
+Sine	Sinus
+Zigzag	Ziga-zaga
+Square	Quadrada
+Scallops	Festons
+Loops	Bucles
+Wave height (mm)	Alçada d'ona (mm)
+Wave length (mm)	Longitud d'ona (mm)
+Jitter	Tremolor
+Flow feature size (mm)	Mida del flux (mm)
+Flow / scribble turbulence	Turbulència flux / gargot
+Spiral centre x (%)	Centre espiral x (%)
+Spiral centre y (%)	Centre espiral y (%)
+Sew to the next line within (mm)	Cus a la línia següent a menys de (mm)
+Keep away from the edge (mm)	Allunya't de la vora (mm)
+Drop lines shorter than (mm)	Descarta línies de menys de (mm)
+Stroke length in dark parts (mm)	Llargada del traç a les zones fosques (mm)
+Stroke length in light parts (mm)	Llargada del traç a les zones clares (mm)
+Length randomness (+/- %)	Llargada aleatòria (+/- %)
+Angle randomness (+/- deg)	Angle aleatori (+/- graus)
+Strokes per cm2 (lightest)	Traços per cm2 (el més clar)
+Density follows light (%)	La densitat segueix la llum (%)
+Tone curve	Corba de to
+Long strokes in dark parts	Traços llargs a les zones fosques
+Strokes may cross the edge by (mm)	Els traços poden sortir de la vora (mm)
+Gradient runs	El degradat va
+Along the rows (feather)	Al llarg de les files (ploma)
+Across the rows (line mix)	A través de les files (mescla de línies)
+Overlay (B thins out over full A)	Superposició (B s'aclareix sobre A ple)
+2D dither (cells)	Tramat de difusió 2D (cel·les)
+Density layers (A and B fade separately)	Capes de densitat (A i B s'esvaeixen per separat)
+Stitch direction	Direcció de les puntades
+Auto (suits the technique)	Auto (segons la tècnica)
+Parallel to the gradient	Paral·lel al degradat
+Perpendicular to the gradient	Perpendicular al degradat
+Fixed angle	Angle fix
+2D dither kernel	Nucli del tramat de difusió 2D
+Floyd-Steinberg	Floyd-Steinberg
+Atkinson	Atkinson
+Jarvis-Judice-Ninke	Jarvis-Judice-Ninke
+Stucki	Stucki
+Bayer 4x4 (ordered)	Bayer 4x4 (ordenat)
+2D cell length (mm)	Llargada de cel·la 2D (mm)
+2D cell height (rows)	Alçada de cel·la 2D (files)
+Mixing pattern	Patró de barreja
+Even	Uniforme
+Random	Aleatori
+Ordered	Ordenat
+Stripes	Ratlles
+Wave	Ona
+Pattern period (rows)	Període del patró (files)
+Transition profile	Perfil de transició
+S-curve	Corba en S
+Linear	Lineal
+Exponential	Exponencial
+Concave	Còncau
+Convex	Convex
+Fade to bare fabric (no thread B)	Esvaeix fins al teixit nu (sense fil B)
+Most open rows (mm)	Files més obertes (mm)
+Gradient shape	Forma del degradat
+Radial	Radial
+Noise	Soroll
+Transition width (x size)	Amplada de transició (x mida)
+Angle offset (fixed angle: the angle)	Desfasament d'angle (angle fix: l'angle)
+Thread A density at start (%)	Densitat del fil A a l'inici (%)
+Thread A density at end (%)	Densitat del fil A al final (%)
+Thread B density at start (%)	Densitat del fil B a l'inici (%)
+Thread B density at end (%)	Densitat del fil B al final (%)
+Shortest colour run (mm)	Tram de color més curt (mm)
+Overlap at the seam (mm)	Solapament a la junta (mm)
+Longest seam connector (mm)	Connector de junta més llarg (mm)
+Hoop	Bastidor
+SQ20b  200 x 200	SQ20b  200 x 200
+RE20b  140 x 200	RE20b  140 x 200
+RE36b  200 x 360	RE36b  200 x 360
+SQ14b  140 x 140	SQ14b  140 x 140
+JEF hoop field for RE36b	Camp de bastidor JEF per a RE36b
+65535 (as Janome's software)	65535 (com el programari de Janome)
+Longest stitch (mm)	Puntada més llarga (mm)
+Shortest stitch (mm)	Puntada més curta (mm)
+Sew across gaps up to (mm)	Cus sobre buits de fins a (mm)
+Trim jumps longer than (mm)	Talla salts de més de (mm)
+Tie-in / tie-off stitches	Puntades de remat inicial / final
+Tie stitch length (mm)	Llargada de la puntada de remat (mm)
+Write trim records (test first)	Escriu ordres de tall (prova-ho abans)
+Group by spool within a layer	Agrupa per bobina dins una capa
+Shorten travel between objects	Escurça els trajectes entre objectes
+Machine speed (stitches/min)	Velocitat de la màquina (puntades/min)
+Time per thread cut (s)	Temps per tall de fil (s)
+Your time per thread change (s)	El teu temps per canvi de fil (s)
+Density warning (needle/mm2)	Avís de densitat (agulla/mm2)
+View	Vista
+Thread	Fil
+Technical	Tècnica
+Density	Densitat
+Needle points	Punts d'agulla
+Jumps	Salts
+Thread width of 40 wt (mm)	Amplada del fil de 40 wt (mm)
+Relief shading	Ombrejat de relleu
+Light direction (deg)	Direcció de la llum (graus)
+Fabric weave	Trama del teixit
+Fabric	Teixit
+Linen	Lli
+Black	Negre
+White	Blanc
+Navy	Blau marí
+Playback (stitches/frame)	Reproducció (puntades/fotograma)
+SVG	SVG
+STITCH LAB	STITCH LAB
+These settings are used when FILL > Fill type is a Hatch, Meander or Space-filling curve.	Aquests ajustos s'usen quan EMPLENAT > Tipus d'emplenat és un Tramat, Meandre o Corba que omple l'espai.
+The shapes behave like an SVG: click them to give them their own settings;\nthe SVG and GRADIENTS tabs list their layers, colours and gradients.	Les formes es comporten com un SVG: fes-hi clic per donar-los ajustos propis;\nles pestanyes SVG i DEGRADATS en mostren les capes, colors i degradats.
+No warnings	Cap avís
+Open an SVG (Inkscape or Illustrator). Filled shapes become fills,\nstrokes become running stitch or satin, gradient fills become\ntwo-thread blends. Each layer gets its own settings; each colour\nits own thread.	Obre un SVG (Inkscape o Illustrator). Les formes plenes es tornen emplenats,\nels contorns, punt recte o satí, i els degradats, barreges\nde dos fils. Cada capa té els seus ajustos; cada color,\nel seu fil.
+The design generator is not the SVG file.	El generador de disseny no és el fitxer SVG.
+LAYERS   click name = edit its settings	CAPES   clic al nom = edita'n els ajustos
+COLOURS > THREADS   click to choose	COLORS > FILS   clic per triar
+All layers (shared settings)	Totes les capes (ajustos compartits)
+Thread for 	Fil per a 
+or same as:	o igual que:
+Open an SVG with gradient fills (SVG tab). Each gradient is listed\nhere with its own settings: which stops become threads, which\nis sewn first, the technique, the stitch direction and the density.	Obre un SVG amb degradats (pestanya SVG). Cada degradat surt\naquí amb els seus ajustos: quines parades són fils, quin\nes cus primer, la tècnica, la direcció de les puntades i la densitat.
+This SVG has no gradient fills.	Aquest SVG no té degradats.
+GRADIENTS   click one to select its shapes (Cmd+click: add)	DEGRADATS   clic per seleccionar-ne les formes (Cmd+clic: afegeix)
+The selected shapes have no gradient. Pick one in the list, or press Esc.	Les formes seleccionades no tenen degradat. Tria'n un de la llista o prem Esc.
+Colours sewn	Colors cosits
+Threads	Fils
+SVG colour / thread: click to change	Color SVG / fil: clic per canviar
+Sewn first	Es cus primer
+stop 	parada 
+No shape here	Aquí no hi ha cap forma
+Select all shapes   (Cmd+A)	Selecciona totes les formes   (Cmd+A)
+Nothing here	Aquí no hi ha res
+Change the pattern  > DESIGN	Canvia el patró  > DISSENY
+Fill stitches  > FILL	Punts d'emplenat  > EMPLENAT
+Hatching  > HATCH	Tramat  > TRAMAT
+Gradient  > GRADIENTS	Degradat  > DEGRADATS
+Outline stitches  > RUN / SATIN	Punts de contorn  > RECTE / SATÍ
+Size, angle, position  > TRANSFORM	Mida, angle, posició  > TRANSFORMA
+Raised (puff)  > VOLUME	En relleu (puff)  > VOLUM
+Select its whole layer (	Selecciona tota la seva capa (
+Reset 	Restableix 
+Deselect   (Esc)	Desselecciona   (Esc)
+Satin stitches  > SATIN	Punts de satí  > SATÍ
+Running stitches  > RUN	Punts rectes  > RECTE
+TRANSFORM	TRANSFORMA
+LAYER	CAPA
+RUN	RECTE
+SATIN	SATÍ
+VOLUME	VOLUM
+FILL	EMPLENAT
+HATCH	TRAMAT
+BLEND	BARREJA
+SOURCE	ORIGEN
+DESIGN	DISSENY
+GRADIENTS	DEGRADATS
+STITCHES	PUNTS
+OUTPUT	SORTIDA
+MACHINE	MÀQUINA
+VIEW	VISTA
+on	sí
+off	no
+mixed  	barrejat  
+Applies to: the selected shapes.	S'aplica a: les formes seleccionades.
+Applies to: this layer.	S'aplica a: aquesta capa.
+Applies to: the whole design.	S'aplica a: tot el disseny.
+Fur (hairy, random lengths)	Pelut (pèls de llargada aleatòria)
+Fur	Pelut
+Hair length (mm)	Llargada del pèl (mm)
+Hair length randomness (%)	Llargada del pèl aleatòria (%)
+Space between hairs (mm)	Espai entre pèls (mm)
+Hair angle randomness (+/- deg)	Angle del pèl aleatori (+/- graus)
+Rows overlap (%)	Encavalcament de les files (%)
+Line style	Estil de línia
+Plain	Normal
+Backstitch	Punt enrere
+Stem stitch (rope)	Punt de tija (corda)
+Chain stitch	Punt de cadeneta
+French knots	Nusos francesos
+Hairy line	Línia peluda
+Style width (mm)	Amplada de l'estil (mm)
+Space between knots (mm)	Espai entre nusos (mm)
+Simplify: fewer stitches (%)	Simplifica: menys puntades (%)
+ALL IN ONE	TOT EN UN
+Large tapestry in parts	Tapís gran per parts
+Size of the drawing	Mida del dibuix
+Fit it to the tapestry size	Ajusta'l a la mida del tapís
+Keep the size it has	Manté la mida que té
+Tapestry width (mm)	Amplada del tapís (mm)
+Tapestry height (mm)	Alçada del tapís (mm)
+How the parts are joined	Com s'uneixen les parts
+One cloth, re-hooped (registration crosses)	Una sola tela, tornant a embastar (creus de registre)
+Separate panels, sewn together afterwards	Plafons separats, cosits entre ells després
+Seam between parts	Costura entre parts
+Toothed (hides the join)	Dentada (amaga la unió)
+Straight	Recta
+Tooth depth (mm)	Fondària de les dents (mm)
+Stitches overlap at the seam (mm)	Encavalcament de puntades a la costura (mm)
+Order of the parts	Ordre de les parts
+From the centre outwards	Del centre cap enfora
+Row by row (zig-zag)	Fila per fila (en zig-zag)
+Compensate shrinking (%)	Compensa l'encongiment (%)
+Move the seams across (mm)	Desplaça les costures en horitzontal (mm)
+Move the seams down (mm)	Desplaça les costures en vertical (mm)
+TAPESTRY	TAPÍS
+Hoop direction	Direcció del bastidor
+Automatic (fewer parts)	Automàtica (menys parts)
+Upright	Dret
+Turned 90 degrees	Girat 90 graus
+Outline shapes that have no line	Fes el contorn de les formes sense línia
+Width of those outlines (mm)	Amplada d'aquests contorns (mm)
+7 TAPESTRY	7 TAPÍS
+Base under the fur (no cloth showing)	Base sota el pelut (que no es vegi la tela)
+Base row spacing (mm)	Separació de les files de la base (mm)
+Long & short shading (like thread painting)	Punt llarg i curt (com pintar amb fil)
+Long & short	Llarg i curt
+Stitch angle (the same for all)	L'angle del punt (igual per a totes)
+Along each shape	Al llarg de cada forma
+Across each shape	De través a cada forma
+Shades of the thread	Tons del fil
+Difference between shades (%)	Diferència entre tons (%)
+Lightest shade at	To més clar a
+The pointed end	L'extrem punxegut
+The wide end	L'extrem ample
+The top	La part de dalt
+The bottom	La part de baix
+Long and short (% of a stitch)	Llarg i curt (% d'una puntada)
+Randomness (%)	Aleatorietat (%)
+Random penetration (mm)	Penetració a l'atzar (mm)
+Shades differ from shape to shape (%)	Els tons varien d'una forma a l'altra (%)
+NOTES	NOTES
+EXAMPLES ▾	EXEMPLES ▾

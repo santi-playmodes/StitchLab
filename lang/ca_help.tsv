@@ -1,0 +1,295 @@
+tab:DESIGN	D'on surt el disseny: un dels generadors de patrons integrats, un dibuix SVG o una imatge.
+tab:SVG	Obre un dibuix SVG, mira'n les capes i els colors, i tria un fil real per a cada color.
+tab:GRADIENTS	Tots els degradats de color de l'SVG, i com cadascun es converteix en dos fils (o més).
+tab:LAYER	Com una capa SVG (o una forma seleccionada) es converteix en puntades: emplenats, contorns, angle, densitat.
+tab:FILL	Com es cobreixen les àrees: files sòlides (tatami), anells, punt de creu o patrons de línies obertes (tramat).
+tab:HATCH	Ajustos dels emplenats de línies obertes: separació entre línies, forma de la línia, flux, espiral, etc.
+tab:SATIN	El satí és el zig-zag llis i brillant que s'usa per a línies i formes estretes. La seva densitat, estil i puntades de suport.
+tab:VOLUME	Satí en relleu: capes extra de puntades amagades sota la de dalt perquè la columna sobresurti del teixit.
+tab:RUN	Punt recte: una línia senzilla de puntades soles, com una línia de punts, per a línies fines.
+tab:BLEND	Barrejar dos fils per fer un degradat de color.
+tab:MACHINE	Ajustos de la màquina i del fitxer de puntades: bastidor, límits de puntada, talls de fil i nusos.
+tab:VIEW	Com es veu la previsualització. No canvia res del fitxer de puntades.
+gen.type	Quin generador de patrons fa el disseny. 'Fitxer SVG' cus un dibuix que obres; 'Imatge' treballa a partir d'una foto.
+gen.seed	El número aleatori darrere del disseny. Mateixa llavor, mateix disseny; canvia-la per obtenir una variació nova (tecla R).
+gen.count	Quants elements dibuixa el generador de patrons.
+gen.scale	Mida total del disseny, en mil·límetres.
+gen.width	Amplada de les columnes de satí que dibuixa el generador de patrons.
+gen.wild	Com d'irregular és el disseny: 0 és tranquil, 1 és salvatge.
+gen.palette	El conjunt de colors de fil que fa servir el generador de patrons.
+tartan.sett	La seqüència de franges del tartà, repetida i reflectida.
+tartan.scale	Amplada d'una unitat de franja. Més gran vol dir franges més amples.
+tartan.spacing	Distància entre les línies de fil cosides dins d'una franja. Més petita és més densa i més sòlida.
+ca.kind	Patrons basats en regles: un autòmat elemental (cada fila creix a partir de la de sobre), un patró XOR o el Joc de la Vida.
+ca.rule	El número de regla (0-255) de l'autòmat elemental; el 30, el 90 i el 110 són famosos. Per a XOR, canvia la mida del patró.
+ca.cell	Mida de cada cel·la de punt de creu.
+curve.kind	Corbes matemàtiques dibuixades per una tortuga: que omplen l'espai, floc de neu, drac, Gosper, triangle i una planta que es ramifica.
+curve.depth	Quantes vegades es repeteix la regla de dibuix. Més alt és més detallat (i moltes més puntades).
+curve.as	Cus la corba com una sola línia, una línia triple gruixuda o un satí estret.
+lace.cells	Quantes obertures té la xarxa de punta.
+lace.net	Cel·les aleatòries (Voronoi) o un rusc d'abella. Cus sobre entretela soluble en aigua i renta-la per obtenir una punta que s'aguanta sola.
+img.mode	Gravat: línies que s'engruixen on la imatge és fosca. Flux: línies que segueixen les formes de la imatge. Regions de color: uns quants fils, com un brodat fotogràfic. Art amb fil: un sol fil entre agulles en un cercle. Traços dispersos: traços curts aleatoris, més llargs on la imatge és clara.
+img.contrast	Més alt fa ressaltar més les parts fosques.
+img.invert	Cus les parts clares en lloc de les fosques: per a fil clar sobre teixit fosc.
+img.colours	A quants colors de fil es redueix la imatge.
+img.cell	Mida del detall més petit que es conserva. Més petit segueix millor la imatge però fa més àrees, i més petites.
+img.pins	Nombre d'agulles al voltant del cercle entre les quals passa el fil.
+img.chords	Quantes línies rectes es tensen. Més línies, més fosc i més detallat (i molt més fil).
+img.fade	Quant 'gasta' cada línia el fosc que travessa. Més baix deixa que les línies s'acumulin a les zones fosques.
+comp.recipe	Què dibuixa la composició: un paisatge de franges amb patrons, un collage de formes amb patrons o un medalló rodó d'anells amb patrons.
+comp.palette	La família de colors de fil que fa servir la composició.
+comp.ratio	Alçada de la composició en relació amb la seva amplada.
+exportShapes	Desa les formes generades (no les puntades) com a SVG amb capes, per continuar-hi dibuixant a Inkscape. Torna-la a obrir aquí amb OBRE.
+svg.size	Mida real fa servir els mil·límetres del mateix dibuix. Ajusta al bastidor l'escala perquè ompli el bastidor.
+svg.scale	Fes el dibuix més gran o més petit (100 % = mida real).
+svg.dpi	Només per a fitxers que no indiquen la seva mida real. Els fitxers d'Illustrator fan servir 72, els d'Inkscape 96. Automàtic ho endevina.
+thread.weight	Com de gruixut és el fil. Els números més alts són més fins: 40 wt és el fil de brodar estàndard, 60 wt és fi (detalls petits, lletres), 30 i 12 wt són més gruixuts i marcats (12 wt sembla una línia dibuixada, bo per a tramats i traços dispersos). La separació de l'emplenat i del satí el segueix, la previsualització el dibuixa amb el seu gruix i l'informe suggereix una agulla.
+svg.fills	Cus les àrees plenes del dibuix.
+svg.strokes	Cus els contorns del dibuix.
+svg.strokeas	Els contorns fins queden millor amb punt recte, els amples amb satí. Ondulació repeteix la línia diverses vegades, una al costat de l'altra.
+svg.join	Els dibuixos fets de moltes línies curtes necessiten un tall de fil entre cadascuna. Les línies amb els extrems així de propers es cusen com una de sola, sense tall.
+svg.satinmin	En Automàtic, els contorns com a mínim així d'amples es fan de satí; els més fins es fan de punt recte. Per a línies de satí fines, abaixa-ho, o posa Contorns com a: Columna de satí. Uns 0,8 mm és el satí més fi que encara sembla satí; per sota, fes servir punt recte triple.
+svg.strokew	Força tots els contorns de satí a aquesta amplada. 0 manté l'amplada dibuixada a l'SVG. La compensació d'estirada hi afegeix una mica a cada costat (menys a les línies molt fines).
+svg.order	Mantén l'apilament: les formes que són a sobre al dibuix es cusen a sobre. Agrupa per color: menys canvis de fil, però les superposicions poden sortir en un ordre equivocat.
+svg.density	Com de juntes estan les files de puntades, comparat amb el normal. Més del 100 % és més dens i pesant; menys és més lleuger i deixa veure el teixit.
+svg.gradangle	Cus també els emplenats amb degradat a l'angle de puntada de dalt, en lloc de seguir el degradat.
+run.len	Llargada de cada punt en una línia de punt recte. Més curt segueix millor les corbes; més llarg queda més llis en línies rectes.
+run.bean	Cus cada puntada una, tres o cinc vegades (endavant i endarrere) per a una línia més marcada.
+satin.spacing	Distància entre les puntades de satí. Més petita és més densa, més brillant i cobreix millor; massa petita pot arrugar el teixit.
+satin.pull	El fil estira el teixit cap endins, i el satí surt més estret que el dibuix. Això eixampla cada costat per compensar-ho.
+satin.maxlen	Les puntades de satí molt llargues es poden enganxar. Les puntades més llargues que això reben forats d'agulla extra al mig.
+satin.short	A les corbes tancades la vora interior queda massa plena; allà s'escurça una puntada de cada dues.
+satin.shortdist	Com de plena ha d'estar la vora interior perquè s'escurcin les puntades.
+satin.shortinset	Quant més curtes són les puntades escurçades.
+satin.ucenter	Puntada de base: una línia amagada pel mig, cosida primer, que manté el teixit quiet sota el satí.
+satin.uedge	Puntada de base: línies amagades al llarg de les dues vores, per a unes vores de satí nítides i regulars.
+satin.uzig	Puntada de base: un zig-zag obert amagat, per a satí ample que necessita més suport.
+satin.randw	Fa cada puntada de satí una mica més ample o més estret a l'atzar, per a una vora artesanal o peluda.
+satin.rands	Fa que els espais entre puntades de satí siguin una mica irregulars, per a un aspecte més solt i fet a mà.
+satin.randsplit	On es divideixen les puntades llargues, posa la divisió a l'atzar perquè no es vegi cap solc.
+satin.style	Satí normal; punt E (una vora de punt de manta); o satí esculpit, on els punts de divisió de les puntades dibuixen patrons diagonals, de galó o d'ones dins la brillantor. Els estils tallats també funcionen als emplenats de satí (Tipus d'emplenat: Satí); l'E-stitch només és per a les línies de satí.
+satin.carve	Per al satí esculpit: com de separades estan les línies esculpides. Per al punt E: la distància entre les puntes.
+satin.puff	Relleu 3D: satí cosit sobre una làmina d'escuma (goma EVA) per a un aspecte aixecat. La màquina s'atura abans d'aquestes parts perquè hi posis l'escuma; després arrenca l'escuma que sobri.
+satin.puffspacing	El satí en relleu ha de ser molt dens per tallar i cobrir l'escuma. El normal és de 0,16 a 0,2 mm.
+satin.uinset	Quant queda la puntada de base per dins de les vores del satí, perquè no tregui mai el cap.
+satin.uzigspacing	Distància entre les puntades de la base en zig-zag.
+pad.layers	Capes de satí extra cosides sota la de dalt. Més capes aixequen més la columna. Comença amb 1 o 2.
+pad.spacing	Densitat de les capes de farciment. Són obertes (més separades) perquè la capa de dalt les tapa.
+pad.min	Amplada de la capa de farciment més baixa, com a fracció de la columna. Estreta a baix dona una part de dalt arrodonida.
+pad.max	Amplada de la capa de farciment més alta, com a fracció de la columna.
+pad.cords	Línies de punt recte al llarg de la columna, sota el farciment: un nucli ferm, com un cordó sota el satí.
+fill.mode	Tatami: files paral·leles denses (color sòlid). Anells: segueixen el contorn. Punt de creu: una graella d'X. Tramat, meandre, corba: patrons de línies obertes on es veu el teixit. Traços dispersos: traços curts amb angles aleatoris la llargada dels quals segueix la llum, com un dibuix de plòter. Satí: files llises i brillants d'una vora a l'altra, ideal per a formes estretes (fins a 1 cm d'amplada, més o menys); els seus ajustos són a la pàgina SATÍ.
+cross.size	Mida de cada quadrat de punt de creu.
+cross.passes	Cus cada creu una o diverses vegades, per a creus més gruixudes.
+fill.spacing	Distància entre les files de l'emplenat. 0,4 mm cobreix del tot; més gran deixa veure el teixit.
+fill.len	Llargada de cada puntada d'una fila. Uns 3 mm és l'habitual per als emplenats.
+fill.angle	Direcció de les files. Angles diferents reflecteixen la llum de manera diferent, i així les àrees veïnes es veuen diferents.
+fill.stagger	Els extrems de les puntades es desplacen una mica d'una fila a l'altra perquè no s'alineïn formant línies visibles.
+fill.pull	Els emplenats s'encongeixen una mica a través de les files. Això allarga l'extrem de cada fila per compensar-ho.
+fill.jagged	Les files s'aturen a distàncies aleatòries de la vora, per a una vora suau i difusa (pelatge, plomes).
+fill.randoffset	Escampa els extrems de les puntades dins les files, i elimina la textura regular.
+fill.under	Puntada de base: una capa oberta amagada que travessa les files, cosida primer, que evita que el teixit es mogui.
+fill.underspacing	Distància entre les files de la puntada de base.
+fill.underinset	Quant queda la puntada de base per dins de la vora.
+fill.edgewalk	Puntada de base: una línia amagada al voltant de la vora, per a uns contorns nets.
+fill.travel	Passa d'una part de la forma a una altra amb puntades amagades sota l'emplenat, en lloc de tallar el fil.
+fill.echo	Línies de punt recte al voltant de la forma, com en l'encoixinat, que la fan inflar una mica (trapunto).
+fill.echogap	Distància entre les línies d'eco.
+scatter.minlen	Com de llargs són els traços on la imatge o el degradat és més fosc.
+scatter.maxlen	Com de llargs són els traços on és més clar. Fins a uns 9 mm és segur; les puntades molt llargues es poden enganxar.
+scatter.lenrand	Fa cada traç una mica més llarg o més curt a l'atzar, perquè no semblin tots iguals.
+scatter.anglerand	Quant varia la direcció de cada traç al voltant d'EMPLENAT > Angle de les files. 180 vol dir qualsevol direcció.
+scatter.density	Quants traços per centímetre quadrat on és més clar.
+scatter.follow	Quants menys traços van a les parts fosques. 0: el mateix nombre a tot arreu (només canvia la llargada).
+scatter.gamma	Corba l'escala de clar a fosc: per sobre d'1 manté més part de la imatge fosca i curta, per sota d'1 més part clara i llarga.
+scatter.invert	Traços llargs a les parts fosques en lloc de les clares (per a fil fosc sobre teixit clar).
+scatter.spill	Deixa que els traços sobrepassin una mica la vora de la forma, per a una vora més solta i dibuixada a mà.
+svg.knockout	No cusis les parts d'un emplenat que queden amagades sota formes que té a sobre, com a la pantalla. Estalvia fil i evita que els emplenats oberts (tramats, contorns) es transparentin l'un a través de l'altre.
+hatch.spacing	Distància entre les línies del tramat. Petita: fosc i dens. Gran: un traç de línies clar i lleuger.
+hatch.len	Llargada de cada puntada al llarg de les línies.
+hatch.passes	Cus cada línia una, tres o cinc vegades, per a línies més marcades.
+hatch.cross	Angle entre els grups de línies d'un tramat creuat. En un degradat ombrejat, l'angle entre les línies del fil A i les del fil B (0 = una al costat de l'altra).
+hatch.layers	Dos o tres grups de línies que es creuen.
+hatch.wave	Línies rectes, o ones, zig-zags, ones quadrades, festons o bucles.
+hatch.amp	Com d'altes són les ones.
+hatch.wl	Distància d'una ona a la següent.
+hatch.jitter	Fa les línies una mica irregulars, com si estiguessin dibuixades a mà.
+hatch.noise	Camp de flux: mida dels remolins. Petit fa línies atapeïdes i arrissades; gran fa corbes amples i lentes.
+hatch.turb	Com de fort es corben les línies de flux, o com de desfermat divaga el gargot.
+hatch.cx	Mou el centre de l'espiral a l'esquerra o a la dreta dins la forma.
+hatch.cy	Mou el centre de l'espiral amunt o avall dins la forma.
+hatch.connect	Quan la línia següent comença així de prop, la màquina hi cus directament en lloc de tallar el fil.
+hatch.inset	Mantén les línies a aquesta distància per dins de la vora.
+hatch.minlen	Omet trossets de línia minúsculs que necessitarien cadascun el seu propi nus i tall.
+blend.mode	Com es barregen els dos fils. Ploma: puntades llargues i curtes que s'encaixen entre si. Barreja de línies: s'alternen files senceres. Superposició: el segon fil a sobre del primer. Tramat de difusió: taques. Capes de densitat: cada fil s'esvaeix pel seu compte.
+blend.dir	Direcció de les puntades respecte al degradat: al llarg, de través o en un angle fix.
+blend.kernel	La recepta del patró de tramat de difusió, presa del processament d'imatge. Cadascuna dona una textura de taques diferent.
+blend.cell	Llargada de cada taca del tramat de difusió.
+blend.cellrows	Alçada de cada taca del tramat de difusió, en files.
+blend.pattern	Com es reparteix el canvi d'un fil a l'altre: uniforme, aleatori, ordenat, en franges o en ones.
+blend.period	Mida de les franges o ones del patró.
+blend.profile	On el canvi és més ràpid: de manera uniforme (lineal), sobretot al mig (corba en S) o més cap a un extrem.
+blend.fabric	En lloc d'un segon fil, s'esvaeix cap al teixit nu.
+blend.open	Quan s'esvaeix cap al teixit: la separació més gran entre files a l'extrem esvaït.
+blend.field	Per als generadors de patrons: la forma del degradat (recte, rodó o soroll en forma de núvols).
+blend.width	Per als generadors de patrons: com d'ampla és la zona on es barregen els fils.
+blend.rowangle	Gira les puntades aquest angle de més (o, amb 'Angle fix', l'angle mateix).
+blend.astart	Quant fil A es cus on comença el degradat (100 % = cobertura completa).
+blend.aend	Quant fil A es cus on acaba el degradat.
+blend.bstart	Quant fil B es cus on comença el degradat.
+blend.bend	Quant fil B es cus on acaba el degradat.
+blend.minrun	Els trossos molt curts d'un color necessiten cadascun un salt; els més curts que això s'integren a l'altre color.
+blend.overlap	Els dos fils se superposen una mica on es troben, perquè no es vegi el teixit entremig.
+blend.conn	El pas més llarg permès entre files en una costura de color abans de tallar el fil.
+m.jefhoop	Què diu el fitxer .jef sobre el bastidor quan fas servir el marc de 200 x 360. 65535 copia un disseny que Janome va fer per a aquest bastidor. Si la màquina rebutja el fitxer, prova el 4, o cus el .dst en lloc seu.
+m.hoop	El bastidor (marc) que faràs servir; els quatre bastidors de la MC550E. El disseny hi ha de cabre. Per al RE36b (200 x 360) i el SQ14b, cus el fitxer .dst exportat al costat del .jef.
+m.maxstitch	Cap puntada és més llarga que això; les més llargues es divideixen. Les puntades llargues s'enganxen.
+m.minstitch	Les puntades més curtes que això s'eliminen: les puntades minúscules poden trencar el fil.
+m.connect	Els espais fins a aquesta mida simplement es cusen per sobre. Els espais més llargs es converteixen en salts.
+m.trim	Els salts més llargs que això es marquen per tallar-los, perquè no quedi cap fil solt travessant el disseny.
+m.lock	Puntades minúscules d'anada i tornada al principi i al final de cada tros perquè el fil no es pugui deslligar.
+m.locklen	Llargada d'aquestes puntades de nus.
+m.trimcmd	Escriu ordres de tall de fil al fitxer. Deixa-ho desactivat fins que una prova mostri que la teva màquina hi talla.
+m.group	Cus tot el que és d'un mateix color seguit, així canvies de fil menys sovint.
+m.optimize	Tria l'ordre de les formes perquè l'agulla es desplaci menys entre elles.
+m.spm	Com de ràpid cus la teva màquina, en puntades per minut. La 550E va de 400 a 860; més lent és més segur per a treballs densos o metal·litzats. S'usa per estimar el temps.
+m.trimsec	Segons que necessita la màquina per aturar-se, tallar el fil i tornar a començar. S'usa per estimar el temps.
+m.colorsec	Quant de temps trigues a canviar el fil, en segons. S'usa per estimar el temps.
+m.hot	Avisa on cauen més forats d'agulla que aquest nombre en un mil·límetre quadrat. Massa forats poden tallar o arrugar el teixit.
+view.mode	Fil: s'assembla al brodat. Tècnica: els colors mostren la funció de cada puntada. Densitat: on l'agulla pica més.
+view.needles	Mostra cada forat d'agulla com un punt.
+view.travel	Mostra els salts (on l'agulla es mou sense cosir) com a línies vermelles fines.
+view.thread	Com de gruixut es dibuixa el fil.
+view.relief	Com de marcat s'ombreja el relleu a la previsualització.
+view.speed	Velocitat de l'animació de cosit (Espai).
+view.light	Direcció d'on ve la llum a la previsualització.
+view.texture	Dibuixa la trama d'un teixit sota les puntades.
+inventory	Canvia entre la carta de fils de Janome i la teva pròpia llista de fils (threads.csv a la carpeta del sketch).
+ui:layers	Capes del dibuix. Marca-les per cosir-les; fes clic en un nom per donar a aquesta capa els seus propis ajustos.
+ui:colours	Colors del dibuix. Fes clic en un per triar el fil real que s'hi cus.
+fabric	No es cus res per a aquest color: es veu el teixit nu. En un degradat, el fil de l'altre color s'aclareix fins a fondre's amb la roba, de manera que un sol fil fa tot l'esvaïment. Les parades de degradat transparents (opacitat inferior al 50 %) són teixit automàticament.
+keepcolour	Cus aquest color amb el fil més proper al color propi de l'SVG (sense triar cap fil).
+threadscope	Totes les formes: canvia cada forma d'aquest color. Només les seleccionades: només canvien les formes que has triat; les altres mantenen el seu fil. Fes clic dret en una forma per a aquesta opció i les altres.
+ui:lang	Idioma dels controls i de les ajudes: català o anglès. Es recorda per a la propera vegada.
+fithoop	Escala i centra el que canvia la pestanya TRANSFORMA (les formes seleccionades, la capa o tot el disseny) perquè ompli el camp de brodat del bastidor, a 1 mm de les vores.
+centrehoop	Mou el que canvia la pestanya TRANSFORMA al centre del bastidor, sense canviar-ne la mida.
+step:0	Pas 1: d'on surt el disseny: un generador de patrons, una composició, el teu dibuix SVG o una imatge.
+step:1	Pas 2: els fils: quin gruix tenen, i quin fil de veritat cus cada color.
+step:2	Pas 3: el tipus de punt: emplenat, satí, punt recte, tramat, relleu.
+step:3	Pas 4: els degradats de color: com es barregen dos fils (o un fil i el teixit).
+step:4	Pas 5: mida, angle i posició, i quin bastidor. També pots arrossegar les nanses a la vista.
+step:5	Pas 6: els ajustos de la màquina i la vista prèvia. Després prem EXPORTA JEF i copia el fitxer a un llapis USB.
+tab:THREADS	El gruix del fil i el fil de veritat de cada color del dibuix.
+search	Escriu una paraula (per exemple: fil, gruix, angle, mida) per trobar un ajust a qualsevol pas. Esc l'esborra.
+moreopts	Mostra (o amaga) els ajustos que pot voler un expert. No es perd res: un ajust amagat conserva el seu valor.
+xf.scale	El fa més gran o més petit, mantenint-ne la forma. 100 % = tal com és. També pots arrossegar un cantó de la caixa taronja a la vista.
+xf.sx	Només l'estira més ample o més estret (100 % = tal com és).
+xf.sy	Només l'estira més alt o més baix (100 % = tal com és).
+xf.rot	El gira, en graus. També pots arrossegar la nansa rodona de sobre la caixa taronja.
+xf.mx	El mou cap a la dreta (negatiu: cap a l'esquerra), en mm. També el pots arrossegar a la vista.
+xf.my	El mou cap avall (negatiu: cap amunt), en mm. També el pots arrossegar a la vista.
+xf.mirror	El gira com en un mirall: esquerra-dreta o dalt-baix.
+view.fabric	Color del teixit a la vista prèvia: un de predefinit, o El teu color (tria'l a Color del teixit, també a 2 FILS).
+view.fabricrgb	El color del teu teixit, perquè la vista prèvia (i el PNG) s'assemblin a la peça de veritat. Clica per triar un teixit habitual o qualsevol color. No canvia les puntades.
+view.wheel	Què fa lliscar a la vista (dos dits al trackpad, o la rodeta del ratolí): moure la vista, i amb Cmd premut fer zoom, o al revés.
+fabric.type	Digues-li sobre què brodes: ajusta la densitat, la compensació d'estirada i la base (els teixits elàstics i esponjosos en necessiten més), i l'informe diu quina entretela fer servir. Els teus canvis s'apliquen igualment a sobre.
+m.endcentre	Després de l'última puntada, el bastidor torna al mig, a punt per treure'l o per cosir la peça següent.
+rep.mode	Repeteix les formes seleccionades (o una capa, o tot): en cercle al voltant del centre del bastidor, com un mandala, o en graella. Les còpies es cusen, no només es veuen.
+rep.count	Quantes vegades apareix la forma al voltant del cercle (l'original compta com una).
+rep.cols	Quantes còpies en horitzontal.
+rep.rows	Quantes còpies en vertical.
+rep.dx	Distància entre còpies, en horitzontal, en mm.
+rep.dy	Distància entre còpies, en vertical, en mm.
+satin.randside	On actua l'amplada aleatòria: a les dues vores, només a una (l'altra queda recta), o a les dues per igual perquè la columna s'eixampli i s'estreni.
+hatch.edgetravel	Quan la línia següent d'un emplenat obert queda lluny, l'agulla hi va resseguint la vora de la forma en lloc de fer un salt (sense fils solts per tallar). Si és més lluny que això, salta.
+view.startend	Mostra on comença (verd) i on acaba (vermell) la màquina.
+measure	Mesura a la vista: arrossega entre dos punts per veure'n la distància en mm i l'angle. M o Esc per acabar.
+autohoop	Tria el bastidor més petit de la MC550E on hi cap tot el disseny, centrat.
+seq.order	Quan es cusen les formes seleccionades: com decideixi el programa (estalviant canvis de fil), abans de tot, o després de tot (per a una capa de sobre).
+seq.stop	La màquina s'atura abans de cosir aquestes formes, perquè hi puguis posar una tela d'aplicació, goma EVA, o canviar alguna cosa. Prem inici per continuar.
+tab:ORDER	L'ordre en què la màquina cus els colors. Selecciona formes per cosir-les primer o al final, o per aturar-te abans.
+fill.bend	Files rectes, o files que es dobleguen en arc o en ona a través de la forma (com l'efecte florentí de Wilcom): la llum agafa el fil en línies que flueixen.
+fill.bendamt	Quant es dobleguen les files, en mm (negatiu les doblega cap a l'altre costat).
+fill.bendwl	La llargada d'una ona, en mm.
+motif.shape	Quina forma petita s'escampa a dins: cercle, estrella, flor, fulla, cor, triangle, espiral, o una barreja.
+motif.min	Mida dels motius més petits (d'amplada), en mm.
+motif.max	Mida dels motius més grans (d'amplada), en mm. Primer es posen els grans i els petits omplen els buits.
+motif.gap	Espai lliure entre motius, en mm.
+motif.rot	Quant gira cada motiu a l'atzar (0 = tots drets).
+worksheet	Escriu un full a mida real: el camp del bastidor amb una graella d'1 cm, el disseny, on comença i acaba, i els fils en ordre. Imprimeix-lo al 100 % per col·locar el disseny sobre la roba.
+img.bar	Distància entre les files de barres de satí, en mm. Cada barra és tan ampla com fosca és la imatge allà: amb números petits hi ha més detall però més puntades.
+img.barangle	Direcció de les barres de satí, en graus. En CMYK cada color gira una mica més amb el seu propi angle, com a la impremta.
+app.on	En lloc de puntades, aquesta forma esdevé un tros de tela: la màquina cus el contorn, s'atura perquè hi posis la tela, la fixa, s'atura perquè la retallis, i cobreix la vora amb satí.
+app.width	Amplada de la vora de satí que cobreix el tall de la tela.
+floral.leaf	Llargada de cada fulla, en mm.
+floral.gap	Distància entre fulles al llarg de la tija, en mm.
+floral.flowers	Quantes branques acaben en una flor en lloc d'una fulla.
+floral.wave	Quant s'ondulen les tiges, en mm.
+m.overlap	Quant se solapen els bastidors veïns, en mm. Les creus de referència es cusen en aquesta franja.
+split	Divideix un disseny més gran que el bastidor en diverses parts que se solapen, cadascuna amb creus de referència, i escriu un .jef i un .dst per part, més els passos.
+printbg	Escriu el dibuix com una imatge a mida real (300 ppp, i un SVG en mm) amb el centre del bastidor marcat: imprimeix-lo sobre roba imprimible, posa'l al bastidor centrat a la creu i broda a sobre.
+view.badges	Dibuixa sobre cada forma de la vista una imatge petita del seu tipus de punt, perquè vegis d'un cop d'ull com es cosirà tot.
+ui:styles	Un estil canvia diversos ajustos alhora (tipus de punt, separació, forma de les files...) a les formes seleccionades, la capa o tot el disseny. Després el pots ajustar si vols.
+view.hoverpreview	Si està activat, en deixar el ratolí sobre una imatge de tipus de punt, les formes seleccionades el mostren un moment (torna a calcular el disseny, i pot anar lent en dibuixos grans). Desactivat per defecte.
+svg.kooverlap	Amb el retall activat: quant continua la forma de sota per sota de la de sobre, en mm, perquè no es vegi la roba entre totes dues quan les puntades estiren. 0 = talla just a la vora.
+svg.knocklines	Eliminació de línies amagades: les parts d'una línia que passen per sota d'una forma plena dibuixada a sobre no es cusen, com al dibuix.
+m.geoengine	Quina biblioteca encongeix els contorns i retalla les parts amagades. Java: com sempre. Clipper2: moltes vegades més ràpid en dibuixos amb centenars de formes, però els contorns poden variar una mica, i algunes puntades es poden moure. Els projectes guarden l'elecció.
+eye	Mostra o amaga aquesta capa només a la vista: amagada, es continua cosint i exportant (la casella de l'esquerra decideix si es cus).
+showall	Torna a mostrar tot el que s'ha amagat a la vista (Maj+H). Amagar no canvia mai el que es cus.
+fur.len	Quant fan de llarg els pèls. S'inclinen en la direcció de l'angle de la puntada.
+fur.rand	Quant més curt pot ser un pèl, a l'atzar. 0: tots iguals (un satí esparracat); 100: des de gairebé res fins a la llargada sencera.
+fur.step	Espai entre pèls dins d'una fila. Menys: pelatge més espès, més puntades.
+fur.spread	Quant s'inclina cada pèl respecte dels altres, a l'atzar. Més: pelatge més desordenat i salvatge.
+fur.overlap	Quant entra cada fila de pèls a la següent. Més: pelatge més dens sense forats; menys: es veuen les files.
+run.style	Aspectes de brodat a mà per a les línies: punt enrere (una línia doble i ferma), punt de tija (una corda trenada), cadeneta (baguetes petites), nusos francesos (punts al llarg de la línia) o una línia peluda.
+run.decosize	Quant fan d'ample la corda, la cadeneta, els nusos o els pèls.
+run.knotgap	Distància d'un nus francès al següent.
+m.simplify	Menys puntades i menys temps de brodat, amb el mateix dibuix: files més separades i puntades més llargues. 0 ho deixa tot com està. L'informe diu quantes puntades i minuts estalvies. Revisa el resultat: amb valors alts, els emplenats queden més oberts.
+tab:EASY	Tot el que cal per preparar un brodat en una pàgina: el tipus de punt dels emplenats i de les línies, els seus ajustos principals, el fil, l'ordre i tot el disseny. Cada part enllaça amb la seva pàgina completa.
+easygo	Ves a la pàgina on prepares les puntades de tot el dibuix, o de les formes que seleccionis, en un sol lloc.
+tab:TAPESTRY	Una peça més gran que el bastidor, de qualsevol mida, cosida per parts: una sola tela que es torna a embastar amb creus de registre, o plafons separats.
+tap.on	Talla el disseny en parts de la mida del bastidor, per fer una peça més gran que el bastidor. La vista mostra les parts, les costures i l'ordre.
+tap.size	Ajusta: el dibuix s'escala per cabre dins l'amplada i l'alçada del tapís. Manté: conserva la mida que té (mida de l'SVG i les nanses).
+tap.w	L'amplada final de la peça.
+tap.h	L'alçada final de la peça.
+tap.mode	Una sola tela: la mateixa tela s'embasta de nou per a cada part; les creus cosides a les costures alineen les parts. Plafons separats: cada part en una tela pròpia, unides després amb màquina de cosir.
+tap.seam	Dentada: la unió entre dues parts fa zig-zag, i l'ull no la segueix com faria amb una línia recta. Recta: una línia normal.
+tap.teeth	Quant entren les dents de la costura dins de cada part.
+tap.seamover	Les puntades de cada part passen aquesta distància més enllà de la costura, cap a la següent, perquè no es vegi la tela entre elles.
+tap.order	Del centre cap enfora: la tela queda més plana, i cada part toca una de ja cosida. Fila per fila: més fàcil de seguir.
+tap.shrink	El brodat dens estira una mica la tela cap endins, i amb moltes parts l'error s'acumula. Això fa tot el disseny aquest percentatge més gran per compensar-ho. Mesura-ho en una prova.
+tap.dx	Mou totes les costures de costat, perquè no caiguin sobre una cara o un detall.
+tap.dy	Mou totes les costures amunt o avall, perquè no caiguin sobre una cara o un detall.
+tapexport	Escriu totes les parts (.jef i .dst), un full de treball per part amb les seves creus a 1:1, un mapa de totes les parts i un text amb els passos, i comprova cada fitxer.
+tap.turn	Dret: parts tan altes com el bastidor. Girat 90 graus: parts tan amples com alt és el bastidor, per a peces amples; la tela s'embasta girada un quart de volta. Automàtica tria la que dona menys parts.
+svg.outline	Les formes plenes que no tenen línia (contorn) a l'SVG també en cusen la vora com una línia, del color de l'emplenat. Amb Cus les formes plenes desactivat, només es cusen els contorns de tot el dibuix.
+svg.outlinew	Quant fan d'ample aquests contorns. Per sota de l'amplada Auto de satí es cusen amb punt recte; a partir d'aquesta amplada, en satí (o com diguis a Contorns com a).
+step:6	Pas 7 (només si et cal): una peça més gran que el bastidor, de qualsevol mida, cosida per parts.
+tapon	Activa o desactiva el tapís. En activar-lo, el disseny queda tal com és; després posa-hi la mida.
+fur.base	Primer un emplenat obert del mateix fil, amb les files en la direcció dels pèls, perquè no es vegi la tela entre els pèls.
+fur.basegap	Espai entre les files d'aquesta base. Menys: la tela queda més coberta, més puntades.
+fill.anglemode	Cap on van les puntades a cada forma plena. L'angle del punt: totes igual. Al llarg de cada forma: cadascuna segueix la seva llargada, com pètals al voltant d'una flor o fulles d'una tija. De través: en angle recte.
+ls.tones	Quants tons del fil fa servir l'ombrejat, de clar a fosc (el del mig és el fil mateix). En un degradat de l'SVG s'hi fan servir els seus dos colors.
+ls.contrast	Quant més clars i més foscos són els tons. Poc: subtil; molt: marcat.
+ls.light	On va el to més clar: a l'extrem punxegut (la punta d'un pètal), a l'extrem ample, a dalt o a baix de cada forma.
+ls.len	Llargada de cada puntada. Més llarga: més llisa i brillant; més curta: segueix millor les corbes.
+ls.longshort	Quant s'allunya el final de les puntades d'una fila respecte de la següent, on es troben dos tons. 0: una línia recta entre tons; més: s'encaixen més endins.
+ls.rand	Quant entra, a l'atzar, cada fila d'un to dins del següent, en mm. Més: la línia on es troben els tons es trenca i ja no es veu.
+ls.shaperand	Cada forma desplaça una mica els límits dels seus tons, perquè formes de la mateixa mida una al costat de l'altra (els pètals d'una flor) no els alineïn formant un anell.
+tab:NOTES	Notes del projecte: una descripció, com s'ha fet, què provar. Els projectes d'exemple s'expliquen aquí.
+file:EXAMPLES ▾	Obre un dels projectes d'exemple: cadascun mostra una cosa que pot fer StitchLab, i s'explica a 1 DISSENY > NOTES.
+letter.font	Tria la tipografia del contorn. Els ajustos d'emplenat controlen els punts.
+letter.bold	Eixampla els traços de les lletres.
+letter.bow	Corba la línia de text. Un valor negatiu la corba al revés.
+fill.texture	Desplaça els punts entre files per canviar la textura del tatami. El cicle de desplaçament controla la repetició.
+fan.sweep	Defineix l'obertura del ventall. 360 graus fan un cercle complet. L'angle de fila el gira.
+fan.core	Deixa un radi lliure al voltant del focus. Els raigs addicionals comencen més lluny.
+tile.unit	Fes clic dret en una forma SVG i captura el contorn. Tria Contorn capturat per repetir-lo. Abans de capturar es fa servir un rombe.
+tile.pitch	Amplada del mòdul repetit. L'espaiat de línia afegeix un marge entre files.
+tile.shift	Desplaça lateralment les files alternes una fracció de l'amplada del mòdul.
+tile.mirror	Reflecteix horitzontalment els mòduls alterns.
+guide.0	Desplaçament al 0% de la fila. Les cinc alçades defineixen la guia.
+guide.1	Desplaçament al 25% de la fila. Les cinc alçades defineixen la guia.
+guide.2	Desplaçament al 50% de la fila. Les cinc alçades defineixen la guia.
+guide.3	Desplaçament al 75% de la fila. Les cinc alçades defineixen la guia.
+guide.4	Desplaçament al 100% de la fila. Les cinc alçades defineixen la guia.

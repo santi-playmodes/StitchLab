@@ -1,0 +1,266 @@
+{
+ "01_hatch_sampler": {
+  "ca": "Mostrari de tramats: cada quadre és un tipus de tramat diferent (línies paral·leles, creuades, concèntriques, en espiral, de flux, gargot...) cosit amb punt recte.\n\nMira: 3 PUNTS > TRAMAT, on hi ha la separació de les línies, la forma (ona, zig-zag, festons) i les passades.\n\nProva: canvia \"Separació\" per veure com el tramat passa de dens a transparent.",
+  "en": "Hatch sampler: each square is a different hatch (parallel, cross-hatch, concentric, spiral, flow, scribble...) sewn in running stitch.\n\nLook at: 3 STITCHES > HATCH: line spacing, line shape (wave, zigzag, scallops) and passes.\n\nTry: change the spacing to see the hatch go from dense to see-through.",
+  "title": {
+   "ca": "Mostrari de tramats",
+   "en": "Hatch sampler"
+  }
+ },
+ "02_raised_satin_rings": {
+  "ca": "Anells de satí en relleu: sota cada columna de satí hi ha capes de farciment i cordons que l'aixequen del teixit.\n\nMira: 3 PUNTS > VOLUM (capes de farciment, cordons, amplada mínima i màxima).\n\nProva: posa 0 capes per veure el satí pla al costat del satí en relleu.",
+  "en": "Raised satin rings: under each satin column, padding layers and cords lift it off the cloth.\n\nLook at: 3 STITCHES > VOLUME (padding layers, cords, narrowest and widest).\n\nTry: set the layers to 0 to compare flat satin with raised satin.",
+  "title": {
+   "ca": "Anells de satí en relleu",
+   "en": "Raised satin rings"
+  }
+ },
+ "03_density_gradient_blob": {
+  "ca": "Degradat per densitat: dos fils que s'esvaeixen cadascun pel seu compte, de manera que al mig es barregen.\n\nMira: 4 DEGRADATS > BARREJA, mode \"Capes de densitat\" i la direcció de les files.\n\nProva: els altres modes de barreja (ploma, barreja de línies, superposició, tramat de difusió).",
+  "en": "Density gradient: two threads that each fade on their own, so they mix in the middle.\n\nLook at: 4 GRADIENTS > BLEND, mode \"Density layers\" and the row direction.\n\nTry: the other blend modes (feather, line mix, overlay, dither).",
+  "title": {
+   "ca": "Degradat per densitat",
+   "en": "Density gradient"
+  }
+ },
+ "04_hatched_gradient_blob": {
+  "ca": "Degradat amb tramat: el to es fa amb línies ondulades més o menys juntes, com un gravat.\n\nMira: 3 PUNTS > EMPLENAT (tramat paral·lel) i 3 PUNTS > TRAMAT (forma d'ona, separació).\n\nProva: el tramat creuat per a ombres més fosques.",
+  "en": "Hatched gradient: the shading is wavy lines closer or further apart, like an engraving.\n\nLook at: 3 STITCHES > FILL (parallel hatch) and 3 STITCHES > HATCH (wave shape, spacing).\n\nTry: cross-hatch for darker shadows.",
+  "title": {
+   "ca": "Degradat amb tramat",
+   "en": "Hatched gradient"
+  }
+ },
+ "05_woodblock_landscape": {
+  "ca": "Composició generada: un paisatge com un gravat en fusta, fet amb formes i textures automàtiques.\n\nMira: 1 DISSENY > DISSENY (generador Composició, recepta, llavor).\n\nProva: NOVA LLAVOR (R) per obtenir un altre paisatge amb el mateix estil.",
+  "en": "Generated composition: a landscape like a woodblock print, made of automatic shapes and textures.\n\nLook at: 1 DESIGN > DESIGN (Composition generator, recipe, seed).\n\nTry: NEW SEED (R) for another landscape in the same style.",
+  "title": {
+   "ca": "Paisatge de gravat en fusta",
+   "en": "Woodblock landscape"
+  }
+ },
+ "06_pattern_collage": {
+  "ca": "Collage de patrons: una composició de peces, cadascuna amb un emplenat diferent.\n\nMira: 1 DISSENY (recepta, paleta, nombre de peces).\n\nProva: canvia la paleta de colors i el nombre de peces.",
+  "en": "Pattern collage: a composition of pieces, each with a different fill.\n\nLook at: 1 DESIGN (recipe, palette, number of pieces).\n\nTry: change the colour palette and the number of pieces.",
+  "title": {
+   "ca": "Collage de patrons",
+   "en": "Pattern collage"
+  }
+ },
+ "07_ink_and_gold_medallion": {
+  "ca": "Medalló de tinta i or: composició simètrica amb línies fosques i detalls daurats.\n\nMira: 1 DISSENY (recepta Medalló) i 2 FILS per triar els fils de veritat.\n\nProva: un fil metal·litzat per a l'or (i baixa la velocitat a 6 BRODA > MÀQUINA).",
+  "en": "Ink and gold medallion: a symmetric composition of dark lines and golden details.\n\nLook at: 1 DESIGN (Medallion recipe) and 2 THREADS to choose the real threads.\n\nTry: a metallic thread for the gold (and a lower speed in 6 SEW > MACHINE).",
+  "title": {
+   "ca": "Medalló de tinta i or",
+   "en": "Ink and gold medallion"
+  }
+ },
+ "08_engraving_from_a_picture": {
+  "ca": "Gravat a partir d'una imatge: la foto es converteix en línies que s'engreixen on la imatge és fosca.\n\nMira: 1 DISSENY (generador Imatge, mode Gravat).\n\nProva: obre una foto teva (OBRE) i juga amb el contrast.",
+  "en": "Engraving from a picture: the photo becomes lines that thicken where the picture is dark.\n\nLook at: 1 DESIGN (Image generator, Engraving mode).\n\nTry: open a photo of your own (OPEN) and play with the contrast.",
+  "title": {
+   "ca": "Gravat a partir d'una imatge",
+   "en": "Engraving from a picture"
+  }
+ },
+ "09_flow_lines_from_a_picture": {
+  "ca": "Línies de flux a partir d'una imatge: línies que segueixen les formes de la foto i s'acosten a les zones fosques.\n\nMira: 1 DISSENY (generador Imatge, mode Línies de flux).\n\nProva: canvia la separació de les línies.",
+  "en": "Flow lines from a picture: lines that follow the shapes of the photo and crowd into the dark parts.\n\nLook at: 1 DESIGN (Image generator, Flow lines mode).\n\nTry: change the line spacing.",
+  "title": {
+   "ca": "Línies de flux d'una imatge",
+   "en": "Flow lines from a picture"
+  }
+ },
+ "10_string_art": {
+  "ca": "Art de fils: línies rectes entre punts d'un cercle que dibuixen la imatge, com els quadres de claus i fil.\n\nMira: 1 DISSENY (generador Imatge, mode Art de fils).\n\nProva: més o menys línies per a més o menys detall.",
+  "en": "String art: straight lines between points on a circle that draw the picture, like nail-and-thread art.\n\nLook at: 1 DESIGN (Image generator, String art mode).\n\nTry: more or fewer lines for more or less detail.",
+  "title": {
+   "ca": "Art de fils",
+   "en": "String art"
+  }
+ },
+ "11_tartan": {
+  "ca": "Tartà (escocès): franges de colors que es creuen, cosides com un teixit.\n\nMira: 1 DISSENY (generador Tartà, patró).\n\nProva: els altres patrons i els colors a 2 FILS.",
+  "en": "Tartan: coloured stripes crossing each other, sewn like a weave.\n\nLook at: 1 DESIGN (Tartan generator, sett).\n\nTry: the other setts and the colours in 2 THREADS.",
+  "title": {
+   "ca": "Tartà",
+   "en": "Tartan"
+  }
+ },
+ "12_rule_30_sampler": {
+  "ca": "Autòmat cel·lular \"regla 30\": un patró que creix fila a fila segons una regla senzilla.\n\nMira: 1 DISSENY (generador Autòmat, regla).\n\nProva: altres regles (90, 110...) donen patrons molt diferents.",
+  "en": "Cellular automaton \"rule 30\": a pattern that grows row by row from a simple rule.\n\nLook at: 1 DESIGN (Automata generator, rule).\n\nTry: other rules (90, 110...) give very different patterns.",
+  "title": {
+   "ca": "Autòmat cel·lular (regla 30)",
+   "en": "Cellular automaton (rule 30)"
+  }
+ },
+ "13_plant_curve": {
+  "ca": "Planta generada: una corba que es ramifica com una planta, cosida com una sola línia.\n\nMira: 1 DISSENY (generador Corbes, tipus, profunditat).\n\nProva: més profunditat per a més branques.",
+  "en": "Generated plant: a curve that branches like a plant, sewn as one line.\n\nLook at: 1 DESIGN (Curves generator, kind, depth).\n\nTry: more depth for more branches.",
+  "title": {
+   "ca": "Planta generada",
+   "en": "Generated plant"
+  }
+ },
+ "14_lace_doily": {
+  "ca": "Puntes (blonda): una xarxa de fils que s'aguanta sola. Es cus sobre entretela soluble en aigua i després es renta.\n\nMira: 1 DISSENY (generador Puntes, cel·les, xarxa).\n\nProva: cel·les aleatòries o rusc d'abella.",
+  "en": "Lace doily: a net of threads that holds itself together. Sew it on water-soluble stabiliser, then wash it away.\n\nLook at: 1 DESIGN (Lace generator, cells, net).\n\nTry: random cells or a honeycomb.",
+  "title": {
+   "ca": "Puntes (blonda)",
+   "en": "Lace doily"
+  }
+ },
+ "15_svg_feature_tour": {
+  "ca": "Recorregut per l'SVG: un dibuix amb una mica de tot (emplenats, degradats, línies) i ajustos diferents per capa i per forma.\n\nMira: 3 PUNTS amb una capa o una forma seleccionada (el banner de dalt diu què canvies), i 4 DEGRADATS.\n\nProva: clica una forma i canvia-li el tipus de punt; només canvia ella.",
+  "en": "SVG feature tour: a drawing with a bit of everything (fills, gradients, lines) and different settings per layer and per shape.\n\nLook at: 3 STITCHES with a layer or a shape selected (the banner says what you change), and 4 GRADIENTS.\n\nTry: click a shape and change its stitch type; only that shape changes.",
+  "title": {
+   "ca": "Recorregut per l'SVG",
+   "en": "SVG feature tour"
+  }
+ },
+ "16_puff_satin_ribbons": {
+  "ca": "Cintes en satí 3D (puff): satí dens per sobre d'una escuma que queda en relleu. La màquina s'atura perquè posis l'escuma.\n\nMira: 3 PUNTS > SATÍ, \"3D puff\".\n\nProva: cus-ho amb escuma de brodar del color del fil; després estripa l'escuma sobrant.",
+  "en": "3D puff satin ribbons: dense satin over foam that stays raised. The machine stops so you can lay the foam.\n\nLook at: 3 STITCHES > SATIN, \"3D puff\".\n\nTry: sew it over embroidery foam the colour of the thread; tear the extra foam away afterwards.",
+  "title": {
+   "ca": "Cintes en satí 3D (puff)",
+   "en": "3D puff satin ribbons"
+  }
+ },
+ "17_scatter_strokes_gradient": {
+  "ca": "Traços dispersos: puntades soltes de llargada i angle a l'atzar que fan un degradat, sobre teixit negre.\n\nMira: 3 PUNTS > EMPLENAT (Traços solts) i TRAMAT (densitat, llargada, angle a l'atzar).\n\nProva: \"Traços continus\" per a un sol fil sense salts.",
+  "en": "Scatter strokes: loose stitches of random length and angle that make a gradient, on black cloth.\n\nLook at: 3 STITCHES > FILL (Loose strokes) and HATCH (density, length, random angle).\n\nTry: \"Continuous strokes\" for one thread without jumps.",
+  "title": {
+   "ca": "Traços dispersos",
+   "en": "Scatter strokes"
+  }
+ },
+ "18_flowers_long_and_short": {
+  "ca": "Flors en punt llarg i curt, com pintar amb fil: cada pètal té tres tons del seu color, clar a la punta i fosc a la base, i les puntades van al llarg del pètal.\n\nMira:\n- Capa Pètals: 3 PUNTS > EMPLENAT, tipus \"Llarg i curt\" (tons, diferència entre tons, to més clar a).\n- Capa Fulles: \"Direcció de les puntades: al llarg de cada forma\".\n- Capa Centres: tramat creuat. Capa Tiges: estil de línia \"punt de tija\".\n\nProva: 2 tons i una diferència petita per a un degradat subtil.",
+  "en": "Flowers in long & short shading, like thread painting: each petal has three shades of its colour, light at the tip and dark at the base, and the stitches run along the petal.\n\nLook at:\n- Petals layer: 3 STITCHES > FILL, type \"Long & short\" (shades, difference, lightest shade at).\n- Leaves layer: \"Stitch direction: along each shape\".\n- Centres layer: cross-hatch. Stems layer: line style \"stem stitch\".\n\nTry: 2 shades and a small difference for a subtle gradient.",
+  "title": {
+   "ca": "Flors en punt llarg i curt",
+   "en": "Flowers in long & short"
+  }
+ },
+ "19_flowers_fur_and_chain": {
+  "ca": "Flors peludes: els pètals en punt pelut (pèls de llargada i inclinació a l'atzar sobre una base), centres en punt de creu, fulles a dos tons i tiges en cadeneta.\n\nMira: capa Pètals > \"Pelut\" (llargada del pèl, aleatorietat, espai entre pèls, base); capa Tiges > estil de línia \"Punt de cadeneta\".\n\nProva: pèls més llargs i més aleatorietat per a un pelatge més salvatge.",
+  "en": "Furry flowers: petals in fur stitch (hairs of random length and lean over a base), cross-stitch centres, two-shade leaves, chain-stitch stems.\n\nLook at: Petals layer > \"Fur\" (hair length, randomness, space between hairs, base); Stems layer > line style \"Chain stitch\".\n\nTry: longer hairs and more randomness for wilder fur.",
+  "title": {
+   "ca": "Flors peludes i cadeneta",
+   "en": "Furry flowers and chain stitch"
+  }
+ },
+ "20_flowers_outlines_only": {
+  "ca": "Només contorns: no es cus cap emplenat; les formes sense línia també tenen contorn, en punt enrere, i les línies que queden sota d'altres formes s'amaguen.\n\nMira: 3 PUNTS > GENERAL: \"Cus les formes plenes\" (desactivat), \"Fes el contorn de les formes sense línia\", \"Amaga les línies sota formes de sobre\".\n\nProva: amplada del contorn de 1,5 mm per tenir-lo en satí.",
+  "en": "Outlines only: no fill is sewn; shapes without a line get an outline too, in backstitch, and lines under other shapes are hidden.\n\nLook at: 3 STITCHES > GENERAL: \"Sew filled shapes\" (off), \"Outline shapes that have no line\", \"Hide lines under shapes above\".\n\nTry: an outline width of 1.5 mm to have it in satin.",
+  "title": {
+   "ca": "Només contorns",
+   "en": "Outlines only"
+  }
+ },
+ "21_flowers_tapestry_one_cloth": {
+  "ca": "Tapís de 45 x 45 cm en una sola tela: el disseny es talla en parts de la mida del bastidor, amb costures dentades i creus de registre per alinear-les.\n\nMira: 7 TAPÍS (mida, bastidor, unió, costures, ordre, resultat). A la vista: les parts, les costures en taronja i l'ordre.\n\nProva: mou les costures perquè no tallin cap flor, i EXPORTA TOTES LES PARTS.",
+  "en": "A 45 x 45 cm tapestry on one cloth: the design is cut into hoop-sized parts, with toothed seams and registration crosses to line them up.\n\nLook at: 7 TAPESTRY (size, hoop, joining, seams, order, result). On the preview: the parts, the seams in orange and the order.\n\nTry: move the seams so they miss the flowers, and EXPORT ALL PARTS.",
+  "title": {
+   "ca": "Tapís en una sola tela",
+   "en": "Tapestry on one cloth"
+  }
+ },
+ "22_flowers_tapestry_panels_turned": {
+  "ca": "Tapís de 42 x 42 cm en plafons separats, amb el bastidor girat 90 graus: cada part es cus en una tela pròpia i després s'uneixen.\n\nMira: 7 TAPÍS > \"Plafons separats\" i \"Direcció del bastidor: girat\".\n\nProva: \"Automàtica\" per veure quina direcció dona menys parts.",
+  "en": "A 42 x 42 cm tapestry in separate panels, with the hoop turned 90 degrees: each part on its own cloth, joined afterwards.\n\nLook at: 7 TAPESTRY > \"Separate panels\" and \"Hoop direction: turned\".\n\nTry: \"Automatic\" to see which direction gives fewer parts.",
+  "title": {
+   "ca": "Tapís en plafons, bastidor girat",
+   "en": "Tapestry in panels, hoop turned"
+  }
+ },
+ "23_hand_embroidery_line_styles": {
+  "ca": "Estils de línia de brodat a mà: cada línia de la capa Línies té un estil: punt enrere, punt de tija, cadeneta, nusos francesos i línia peluda.\n\nMira: clica una línia i ves a 3 PUNTS > RECTE > \"Estil de línia\" i \"Amplada de l'estil\".\n\nProva: els nusos francesos amb més o menys espai entre nusos.",
+  "en": "Hand-embroidery line styles: each line of the Lines layer has a style: backstitch, stem stitch, chain, French knots and hairy line.\n\nLook at: click a line and go to 3 STITCHES > RUN > \"Line style\" and \"Style width\".\n\nTry: French knots with more or less space between knots.",
+  "title": {
+   "ca": "Estils de línia de brodat a mà",
+   "en": "Hand-embroidery line styles"
+  }
+ },
+ "24_fine_satin_lines": {
+  "ca": "Línies fines de satí (0,8 mm): la capa Línies es cus tota en satí, amb una amplada fixa.\n\nMira: 3 PUNTS > GENERAL: \"Contorns com a: columna de satí\" i \"Amplada del satí\".\n\nProva: per sota de 0,8 mm el satí ja no llueix; aleshores fes servir punt recte triple.",
+  "en": "Fine satin lines (0.8 mm): the Lines layer is all sewn in satin, at a fixed width.\n\nLook at: 3 STITCHES > GENERAL: \"Strokes as: satin column\" and \"Satin width\".\n\nTry: under 0.8 mm satin no longer shines; use a triple running stitch then.",
+  "title": {
+   "ca": "Línies fines de satí",
+   "en": "Fine satin lines"
+  }
+ },
+ "25_simplified_to_save_time": {
+  "ca": "Simplificat al 50 %: el mateix dibuix amb menys puntades (files més separades i puntades més llargues), per brodar més de pressa.\n\nMira: 6 BRODA > MÀQUINA > \"Simplifica\". L'informe diu quantes puntades i minuts estalvies (posa-ho a 0 un cop per comparar).\n\nProva: valors alts deixen els emplenats més oberts.",
+  "en": "Simplified at 50 %: the same drawing with fewer stitches (rows further apart, longer stitches), to sew faster.\n\nLook at: 6 SEW > MACHINE > \"Simplify\". The report says how many stitches and minutes you save (set it to 0 once to compare).\n\nTry: high values leave the fills more open.",
+  "title": {
+   "ca": "Simplificat per guanyar temps",
+   "en": "Simplified to save time"
+  }
+ },
+ "26_motif_and_floral_fills": {
+  "ca": "Emplenats decoratius: una garlanda floral (tiges, fulles i flors) i motius petits escampats dins les formes.\n\nMira: 3 PUNTS > EMPLENAT, tipus \"Floral\" i \"Motius\" (forma, mida, espai).\n\nProva: el motiu \"Barreja\" o les estrelles.",
+  "en": "Decorative fills: a floral vine (stems, leaves and flowers) and small motifs scattered inside the shapes.\n\nLook at: 3 STITCHES > FILL, types \"Floral\" and \"Motifs\" (shape, size, gap).\n\nTry: the \"Mixed\" motif or stars.",
+  "title": {
+   "ca": "Emplenats de motius i florals",
+   "en": "Motif and floral fills"
+  }
+ },
+ "27_applique": {
+  "ca": "Aplicació: en lloc d'omplir les formes amb fil, s'hi cus un tros de tela. La màquina cus el contorn, s'atura perquè posis la tela, la fixa, s'atura perquè la retallis i en cobreix la vora amb satí.\n\nMira: 3 PUNTS > GENERAL, \"Aplicació\" i l'amplada del satí de la vora.\n\nProva: imprimeix el full de treball per tallar els trossos de tela a mida.",
+  "en": "Appliqué: instead of filling the shapes with thread, a piece of cloth is sewn on. The machine sews the outline, stops so you lay the cloth, tacks it down, stops so you trim it, and covers the edge with satin.\n\nLook at: 3 STITCHES > GENERAL, \"Appliqué\" and the width of the cover satin.\n\nTry: print the worksheet to cut the cloth pieces to size.",
+  "title": {
+   "ca": "Aplicació de tela",
+   "en": "Appliqué"
+  }
+ },
+ "28_radial_fans": {
+  "ca": "Canvia l’obertura del ventall i el radi central a Punts → Tramat. Els raigs addicionals comencen més lluny del centre. Comprova la densitat abans de brodar.",
+  "en": "Change Fan sweep and Open centre under Stitches → Hatch. The centre is left clear and more rays start farther out. Check the density view before sewing.",
+  "title": {
+   "ca": "Ventalls radials",
+   "en": "Radial fans"
+  }
+ },
+ "29_tile_study": {
+  "ca": "Prova els mòduls a Punts → Tramat. En un projecte SVG fes clic dret en una forma per capturar un contorn propi. Prova de reflectir els mòduls i de desplaçar les files.",
+  "en": "Try the repeat units in Stitches → Hatch. Right-click a shape in an SVG project to capture a custom outline for that project. Try alternating the mirror and changing the row offset.",
+  "title": {
+   "ca": "Nusos repetits",
+   "en": "Repeating knots"
+  }
+ },
+ "30_guided_lines": {
+  "ca": "Cinc alçades donen forma a cada línia. Prova els controls a Punts → Tot en un. També pots triar la corba guia com a forma de fila al tatami i al satí.",
+  "en": "Five heights shape every line. Try the controls in Stitches → All in one. The same guide is available as a row shape in tatami and satin fills.",
+  "title": {
+   "ca": "Tramat amb guia",
+   "en": "Guided hatching"
+  }
+ },
+ "31_turning_satin": {
+  "ca": "Ves a Disseny → Disseny. Arrossega una parella de punts de colors per modelar les guies. Mantén els costats separats i comprova les corbes a la vista de densitat.",
+  "en": "Go to Design → Design. Drag a pair of coloured dots to shape the rails. Keep the two sides apart and check the inside of bends in Density view.",
+  "title": {
+   "ca": "Satí amb guies",
+   "en": "Turning satin"
+  }
+ },
+ "32_curved_letters": {
+  "ca": "Tria Disseny → Disseny per editar el text i la línia de base. Les lletres fan servir els contorns de la font del sistema. Prova una paraula curta i comprova els traços fins.",
+  "en": "Choose Design → Design to edit the text and baseline. The letters use system font outlines. Try a short word and check the narrow strokes before sewing.",
+  "title": {
+   "ca": "Lletres corbes",
+   "en": "Curved lettering"
+  }
+ },
+ "33_tatami_card": {
+  "ca": "Comparació de nou quadrats. Les columnes fan servir el 80%, 100% i 120% de la separació triada. Les files giren els punts −30°, 0° i +30°. Anota el teixit i el resultat aquí.",
+  "en": "A comparison of nine squares. Columns use 80%, 100% and 120% of the chosen row spacing. Rows turn the stitch direction by −30°, 0° and +30°. Record the fabric and results in these notes.",
+  "title": {
+   "ca": "Calibratge del tatami",
+   "en": "Tatami calibration"
+  }
+ }
+}
